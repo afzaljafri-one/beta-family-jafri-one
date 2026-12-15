@@ -4,90 +4,131 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Interactive Family Flowchart (All 583 Members) — Shajra Beta</title>
+  <title>Interactive Family Map (All 583 Members) — Shajra Beta</title>
   <link rel="stylesheet" href="../styles.css?v=20261215b" />
   <style>
-    body { margin: 0; background: #fbf7ee; color: #1e293b; font-family: Inter, system-ui, sans-serif; }
-    .fc-beta-bar { background: #92400e; color: #fef3c7; text-align: center; font-size: 12px; font-weight: 700; padding: 5px 12px; border-bottom: 1px solid #d97706; }
-    .fc-header { background: #0f2342; color: #fff; padding: 12px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; border-bottom: 2px solid #c89b3c; position: sticky; top: 0; z-index: 50; }
-    .fc-title { font-family: 'Playfair Display', Georgia, serif; font-size: 1.15rem; font-weight: 700; color: #f7e3a1; margin: 0; }
-    .fc-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-    .fc-search { padding: 7px 12px; border-radius: 999px; border: 1.5px solid #c89b3c; background: #fff; color: #0f2342; font-size: 13px; min-width: 210px; }
-    .fc-btn { padding: 6px 12px; border-radius: 999px; border: 1px solid #c89b3c; background: #16325c; color: #fef3c7; font-size: 12px; font-weight: 600; cursor: pointer; text-decoration: none; }
-    .fc-btn:hover, .fc-btn.active { background: #c89b3c; color: #0f2342; }
-    .fc-filters { background: #f3ead6; padding: 10px 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; border-bottom: 1px solid #e2d5b5; }
-    .fc-pill { padding: 5px 11px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #0f2342; font-size: 12px; font-weight: 600; cursor: pointer; }
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #fbf7ee; color: #1e293b; font-family: Inter, system-ui, sans-serif; }
+    .fc-shell { display: flex; flex-direction: column; height: 100vh; }
+    .fc-beta-bar { background: #92400e; color: #fef3c7; text-align: center; font-size: 12px; font-weight: 700; padding: 4px 12px; border-bottom: 1px solid #d97706; flex-shrink: 0; }
+    .fc-header { background: #0f2342; color: #fff; padding: 10px 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; border-bottom: 2px solid #c89b3c; flex-shrink: 0; }
+    .fc-title { font-family: 'Playfair Display', Georgia, serif; font-size: 1.1rem; font-weight: 700; color: #f7e3a1; margin: 0; }
+    .fc-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+    .fc-search { padding: 6px 12px; border-radius: 999px; border: 1.5px solid #c89b3c; background: #fff; color: #0f2342; font-size: 13px; min-width: 190px; }
+    .fc-btn { padding: 5px 11px; border-radius: 999px; border: 1px solid #c89b3c; background: #16325c; color: #fef3c7; font-size: 12px; font-weight: 600; cursor: pointer; text-decoration: none; }
+    .fc-btn:hover { background: #c89b3c; color: #0f2342; }
+    .fc-filters { background: #f3ead6; padding: 8px 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; border-bottom: 1px solid #e2d5b5; flex-shrink: 0; }
+    .fc-pill { padding: 4px 10px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #0f2342; font-size: 11.5px; font-weight: 600; cursor: pointer; }
     .fc-pill.active { background: #0f2342; color: #f7e3a1; border-color: #0f2342; }
     .fc-stats { margin-left: auto; font-size: 12px; color: #475569; font-weight: 600; }
-    .fc-viewport { width: 100%; overflow: auto; padding: 20px; box-sizing: border-box; min-height: calc(100vh - 150px); }
-    .fc-canvas { transform-origin: top left; display: inline-block; min-width: 100%; }
-    /* Tree CSS with clean orthogonal flowchart connectors */
-    .tf-tree ul { padding-top: 20px; position: relative; display: flex; justify-content: center; margin: 0; padding-left: 0; list-style: none; }
-    .tf-tree li { text-align: center; list-style-type: none; position: relative; padding: 20px 6px 0 6px; }
-    .tf-tree li::before, .tf-tree li::after { content: ''; position: absolute; top: 0; right: 50%; border-top: 2px solid #94a3b8; width: 50%; height: 20px; }
+
+    /* Google Maps-style Pan/Zoom Viewport */
+    .fc-viewport { position: relative; flex: 1; overflow: hidden; cursor: grab; background-image: radial-gradient(#d6c7a9 1px, transparent 1px); background-size: 24px 24px; user-select: none; }
+    .fc-viewport.dragging { cursor: grabbing; }
+    .fc-canvas { position: absolute; top: 0; left: 0; transform-origin: 0 0; will-change: transform; padding: 40px; }
+
+    /* Floating Map HUD */
+    .fc-hud { position: absolute; right: 16px; bottom: 16px; z-index: 40; display: flex; flex-direction: column; gap: 6px; background: rgba(15,35,66,0.92); color: #fff; padding: 10px 12px; border-radius: 12px; border: 1.5px solid #c89b3c; box-shadow: 0 8px 24px rgba(0,0,0,0.2); font-size: 11.5px; }
+    .fc-hud-row { display: flex; align-items: center; gap: 6px; justify-content: center; }
+    .fc-lod-badge { text-align: center; font-weight: 700; color: #f7e3a1; font-size: 11px; }
+
+    /* Tree CSS with clean orthogonal connectors */
+    .tf-tree ul { padding-top: 22px; position: relative; display: flex; justify-content: center; margin: 0; padding-left: 0; list-style: none; }
+    .tf-tree li { text-align: center; list-style-type: none; position: relative; padding: 22px 6px 0 6px; }
+    .tf-tree li::before, .tf-tree li::after { content: ''; position: absolute; top: 0; right: 50%; border-top: 2px solid #94a3b8; width: 50%; height: 22px; }
     .tf-tree li::after { right: auto; left: 50%; border-left: 2px solid #94a3b8; }
     .tf-tree li:only-child::after, .tf-tree li:only-child::before { display: none; }
     .tf-tree li:only-child { padding-top: 0; }
     .tf-tree li:first-child::before, .tf-tree li:last-child::after { border: 0 none; }
     .tf-tree li:last-child::before { border-right: 2px solid #94a3b8; border-radius: 0 5px 0 0; }
     .tf-tree li:first-child::after { border-radius: 5px 0 0 0; }
-    .tf-tree ul ul::before { content: ''; position: absolute; top: 0; left: 50%; border-left: 2px solid #94a3b8; width: 0; height: 20px; }
-    .tf-node { display: inline-block; background: #fffdf7; border: 2px solid #0f2342; border-radius: 10px; padding: 8px 10px; min-width: 145px; max-width: 205px; box-shadow: 0 2px 6px rgba(15,35,66,0.08); text-align: left; position: relative; transition: transform 0.15s; }
-    .tf-node:hover { transform: translateY(-2px); box-shadow: 0 6px 14px rgba(15,35,66,0.16); z-index: 5; }
+    .tf-tree ul ul::before { content: ''; position: absolute; top: 0; left: 50%; border-left: 2px solid #94a3b8; width: 0; height: 22px; }
+
+    .tf-node { display: inline-block; background: #fffdf7; border: 2px solid #0f2342; border-radius: 10px; padding: 8px 11px; min-width: 155px; max-width: 230px; box-shadow: 0 2px 6px rgba(15,35,66,0.08); text-align: left; position: relative; }
     .tf-node.branch-Origins { border-color: #92400e; background: #fffbeb; }
     .tf-node.branch-A { border-color: #991b1b; background: #fef2f2; }
     .tf-node.branch-B { border-color: #065f46; background: #ecfdf5; }
     .tf-node.branch-C { border-color: #9a3412; background: #fff7ed; }
     .tf-node.branch-Sadiq, .tf-node.branch-Ahl { border-color: #5b21b6; background: #f5f3ff; }
     .tf-node.highlight { outline: 4px solid #f59e0b; background: #fef08a !important; }
+
     .tf-gen { font-size: 10px; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: 0.04em; display: flex; justify-content: space-between; gap: 4px; }
-    .tf-name { font-size: 12.5px; font-weight: 700; color: #0f2342; margin: 3px 0 2px; line-height: 1.25; }
+    .tf-name { font-size: 13px; font-weight: 700; color: #0f2342; margin: 3px 0 2px; line-height: 1.25; }
     .tf-name a { color: inherit; text-decoration: none; }
     .tf-name a:hover { text-decoration: underline; }
     .tf-ur { font-size: 12px; color: #475569; direction: rtl; font-family: 'Noto Naskh Arabic', serif; }
     .tf-spouse { font-size: 11px; color: #7c2d12; margin-top: 4px; padding-top: 4px; border-top: 1px dashed #cbd5e1; }
+    .tf-detail { font-size: 10.5px; color: #334155; margin-top: 5px; padding-top: 5px; border-top: 1px solid #e2e8f0; line-height: 1.35; }
+    .tf-detail-link { display: inline-block; margin-top: 4px; font-weight: 700; color: #1d4ed8; text-decoration: none; }
     .tf-toggle { margin-top: 5px; font-size: 10.5px; font-weight: 700; padding: 2px 7px; border-radius: 999px; border: 1px solid #cbd5e1; background: #f8fafc; color: #0f2342; cursor: pointer; }
     .tf-collapsed > ul { display: none; }
+
+    /* Google Maps Semantic Zoom Levels (LOD) */
+    .lod-overview .tf-ur,
+    .lod-overview .tf-spouse,
+    .lod-overview .tf-detail { display: none; }
+    .lod-overview .tf-node { min-width: 120px; padding: 6px 8px; }
+
+    .lod-medium .tf-detail { display: none; }
+
+    .lod-street .tf-detail { display: block; }
   </style>
 </head>
 <body>
-  <div class="fc-beta-bar">
-    🧪 BETA RESEARCH FLOWCHART (beta.family.jafri.one/flowchart/) — Complete Interactive Tree · Live site family.jafri.one is untouched
-  </div>
-  <header class="fc-header">
-    <div>
-      <h1 class="fc-title">🌳 Complete Family Flowchart (Beta · 583 Members)</h1>
+  <div class="fc-shell">
+    <div class="fc-beta-bar">
+      🧪 BETA FAMILY MAP (beta.family.jafri.one/flowchart/) — Drag to Pan · Scroll/Pinch to Zoom · Zoom In for Full Details!
     </div>
-    <div class="fc-controls">
-      <input type="search" id="fcSearch" class="fc-search" placeholder="Find any member..." />
-      <button type="button" id="fcExpandAll" class="fc-btn">Expand All</button>
-      <button type="button" id="fcCollapseDeep" class="fc-btn">Collapse Gen 10+</button>
-      <button type="button" id="fcZoomOut" class="fc-btn">−</button>
-      <button type="button" id="fcZoomReset" class="fc-btn">100%</button>
-      <button type="button" id="fcZoomIn" class="fc-btn">+</button>
-      <a href="../" class="fc-btn">← Back to Storybook</a>
+    <header class="fc-header">
+      <h1 class="fc-title">🗺️ Interactive Family Flowchart Map (Beta · 583 Members)</h1>
+      <div class="fc-controls">
+        <input type="search" id="fcSearch" class="fc-search" placeholder="Find & fly to member..." />
+        <button type="button" id="fcExpandAll" class="fc-btn">Expand All</button>
+        <button type="button" id="fcCollapseDeep" class="fc-btn">Reset Tree</button>
+        <a href="../" class="fc-btn">← Back to Storybook</a>
+      </div>
+    </header>
+    <div class="fc-filters" id="fcFilters">
+      <button type="button" class="fc-pill active" data-root="G_IBRAHEEM">Full Origins + Trunk + A/B/C</button>
+      <button type="button" class="fc-pill" data-root="G1_ALI_COL">Hasanid &amp; Ahl al-Bayt</button>
+      <button type="button" class="fc-pill" data-root="G5_HUB">Ja'far al-Sadiq's Other Branches</button>
+      <button type="button" class="fc-pill" data-root="K_31">Trunk (Ibraheem–Shair Ali)</button>
+      <button type="button" class="fc-pill" data-root="K_39.1">Branch A (Sarfaraz Ali)</button>
+      <button type="button" class="fc-pill" data-root="K_39.2">Branch B (Asad Ali)</button>
+      <button type="button" class="fc-pill" data-root="K_39.3">Branch C (Aleemun-nisa)</button>
+      <span class="fc-stats" id="fcStats">Loading...</span>
     </div>
-  </header>
-  <div class="fc-filters" id="fcFilters">
-    <button type="button" class="fc-pill active" data-root="G_IBRAHEEM">Full Origins + Trunk + A/B/C</button>
-    <button type="button" class="fc-pill" data-root="G1_ALI_COL">Hasanid &amp; Ahl al-Bayt</button>
-    <button type="button" class="fc-pill" data-root="G5_HUB">Ja'far al-Sadiq's Other Branches</button>
-    <button type="button" class="fc-pill" data-root="K_31">Trunk (Ibraheem–Shair Ali)</button>
-    <button type="button" class="fc-pill" data-root="K_39.1">Branch A (Sarfaraz Ali)</button>
-    <button type="button" class="fc-pill" data-root="K_39.2">Branch B (Asad Ali)</button>
-    <button type="button" class="fc-pill" data-root="K_39.3">Branch C (Aleemun-nisa)</button>
-    <span class="fc-stats" id="fcStats">Loading...</span>
+
+    <main class="fc-viewport" id="fcViewport">
+      <div class="fc-canvas tf-tree lod-medium" id="fcCanvas">Loading complete map...</div>
+      <div class="fc-hud">
+        <div class="fc-lod-badge" id="fcLodBadge">🔍 Medium View (90%)</div>
+        <div class="fc-hud-row">
+          <button type="button" id="fcZoomOut" class="fc-btn">−</button>
+          <button type="button" id="fcZoomReset" class="fc-btn">Fit</button>
+          <button type="button" id="fcZoomIn" class="fc-btn">+</button>
+        </div>
+        <div style="color:#cbd5e1;font-size:10px;text-align:center;">Drag to pan · Wheel to zoom</div>
+      </div>
+    </main>
   </div>
-  <main class="fc-viewport">
-    <div class="fc-canvas tf-tree" id="fcCanvas">Loading complete flowchart...</div>
-  </main>
 
   <script>
     let MODEL = null;
     let childrenMap = new Map();
     let spousesMap = new Map();
-    let zoom = 1;
     let currentRoot = 'G_IBRAHEEM';
+
+    // Pan & Zoom state (Google Maps style)
+    let scale = 0.9;
+    let panX = 0;
+    let panY = 20;
+    let isDragging = false;
+    let dragStartX = 0;
+    let dragStartY = 0;
+
+    const viewport = document.getElementById('fcViewport');
+    const canvas = document.getElementById('fcCanvas');
+    const lodBadge = document.getElementById('fcLodBadge');
 
     function esc(s) {
       return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
@@ -102,6 +143,30 @@
       if (b.includes('Ahl')) return 'branch-Ahl';
       if (b.includes('Origins')) return 'branch-Origins';
       return '';
+    }
+
+    function updateTransform() {
+      canvas.style.transform = `translate(${panX}px, ${panY}px) scale(${scale})`;
+      canvas.classList.remove('lod-overview', 'lod-medium', 'lod-street');
+      const pct = Math.round(scale * 100);
+      if (scale < 0.6) {
+        canvas.classList.add('lod-overview');
+        lodBadge.textContent = `🛰️ Bird's-Eye (${pct}%)`;
+      } else if (scale < 1.0) {
+        canvas.classList.add('lod-medium');
+        lodBadge.textContent = `🏘️ Branch View (${pct}%)`;
+      } else {
+        canvas.classList.add('lod-street');
+        lodBadge.textContent = `🔎 Full Detail (${pct}%)`;
+      }
+    }
+
+    function centerRoot() {
+      const vw = viewport.clientWidth;
+      const cw = canvas.scrollWidth * scale;
+      panX = Math.max(20, (vw - cw) / 2);
+      panY = 20;
+      updateTransform();
     }
 
     function buildMaps() {
@@ -126,7 +191,6 @@
           }
         }
       }
-      // Fallback for canonicalParentUid if not in marriages
       for (const ind of Object.values(MODEL.individuals)) {
         if (!ind.isCanonical) continue;
         const p = ind.canonicalParentUid || ind.fatherUid;
@@ -151,6 +215,11 @@
       const collapseDefault = currentRoot === 'G_IBRAHEEM' && depth > 14 && kids.length > 0;
       const cls = `tf-node ${branchClass(p.originBranch)}`;
       const link = p.slug ? `../p/${encodeURIComponent(p.slug)}/` : '#';
+      const detailParts = [
+        p.originBranch ? `Branch: ${p.originBranch}` : '',
+        p.verificationStatus ? `Status: ${p.verificationStatus}` : '',
+        p.notes ? p.notes : ''
+      ].filter(Boolean);
       const childrenHtml = kids.length ? `<ul>${kids.map(c => renderNode(c, visited, depth + 1)).join('')}</ul>` : '';
       return `
         <li class="${collapseDefault ? 'tf-collapsed' : ''}" data-uid="${esc(uid)}" data-name="${esc((p.name + ' ' + (p.ur || '')).toLowerCase())}">
@@ -159,6 +228,10 @@
             <div class="tf-name"><a href="${link}" target="_blank" rel="noopener">${esc(p.name)}</a></div>
             ${p.ur ? `<div class="tf-ur">${esc(p.ur)}</div>` : ''}
             ${spouses.length ? `<div class="tf-spouse">♥ ${esc(spouses.join(' · '))}</div>` : ''}
+            <div class="tf-detail">
+              ${detailParts.map(d => `<div>${esc(d)}</div>`).join('')}
+              ${p.slug ? `<a href="${link}" target="_blank" rel="noopener" class="tf-detail-link">Open Full Profile →</a>` : ''}
+            </div>
             ${kids.length ? `<button type="button" class="tf-toggle" data-toggle="1">${collapseDefault ? `▶ Expand (${kids.length})` : `▼ ${kids.length} child${kids.length > 1 ? 'ren' : ''}`}</button>` : ''}
           </div>
           ${childrenHtml}
@@ -169,12 +242,61 @@
     function renderRoot(rootUid) {
       currentRoot = rootUid;
       const visited = new Set();
-      const html = `<ul>${renderNode(rootUid, visited, 0)}</ul>`;
-      document.getElementById('fcCanvas').innerHTML = html;
-      document.getElementById('fcStats').textContent = `Showing ${visited.size} connected nodes from this root (Total in Beta: ${MODEL.meta.canonicalIndividuals})`;
+      canvas.innerHTML = `<ul>${renderNode(rootUid, visited, 0)}</ul>`;
+      document.getElementById('fcStats').textContent = `Showing ${visited.size} nodes (Total in Beta: ${MODEL.meta.canonicalIndividuals})`;
+      requestAnimationFrame(centerRoot);
     }
 
-    document.getElementById('fcCanvas').addEventListener('click', (e) => {
+    // Panning (Mouse & Touch)
+    viewport.addEventListener('mousedown', (e) => {
+      if (e.target.closest('a, button, input')) return;
+      isDragging = true;
+      viewport.classList.add('dragging');
+      dragStartX = e.clientX - panX;
+      dragStartY = e.clientY - panY;
+    });
+    window.addEventListener('mousemove', (e) => {
+      if (!isDragging) return;
+      panX = e.clientX - dragStartX;
+      panY = e.clientY - dragStartY;
+      updateTransform();
+    });
+    window.addEventListener('mouseup', () => {
+      isDragging = false;
+      viewport.classList.remove('dragging');
+    });
+
+    // Touch pan
+    viewport.addEventListener('touchstart', (e) => {
+      if (e.touches.length !== 1 || e.target.closest('a, button')) return;
+      isDragging = true;
+      dragStartX = e.touches[0].clientX - panX;
+      dragStartY = e.touches[0].clientY - panY;
+    }, { passive: true });
+    viewport.addEventListener('touchmove', (e) => {
+      if (!isDragging || e.touches.length !== 1) return;
+      panX = e.touches[0].clientX - dragStartX;
+      panY = e.touches[0].clientY - dragStartY;
+      updateTransform();
+    }, { passive: true });
+    viewport.addEventListener('touchend', () => { isDragging = false; });
+
+    // Wheel Zoom around cursor (Google Maps behavior)
+    viewport.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      const rect = viewport.getBoundingClientRect();
+      const mx = e.clientX - rect.left;
+      const my = e.clientY - rect.top;
+      const prevScale = scale;
+      const factor = e.deltaY < 0 ? 1.12 : 0.89;
+      scale = Math.min(1.8, Math.max(0.22, +(scale * factor).toFixed(3)));
+      panX = mx - (mx - panX) * (scale / prevScale);
+      panY = my - (my - panY) * (scale / prevScale);
+      updateTransform();
+    }, { passive: false });
+
+    // Expand/Collapse node
+    canvas.addEventListener('click', (e) => {
       const btn = e.target.closest('[data-toggle="1"]');
       if (!btn) return;
       const li = btn.closest('li');
@@ -183,11 +305,13 @@
       btn.textContent = collapsed ? `▶ Expand (${count})` : `▼ ${count} child${count > 1 ? 'ren' : ''}`;
     });
 
+    // Filter pills
     document.getElementById('fcFilters').addEventListener('click', (e) => {
       const pill = e.target.closest('.fc-pill');
       if (!pill) return;
       document.querySelectorAll('.fc-pill').forEach(x => x.classList.remove('active'));
       pill.classList.add('active');
+      scale = 0.9;
       renderRoot(pill.dataset.root);
     });
 
@@ -201,16 +325,15 @@
     });
 
     document.getElementById('fcCollapseDeep').addEventListener('click', () => {
+      scale = 0.9;
       renderRoot(currentRoot);
     });
 
-    function applyZoom() {
-      document.getElementById('fcCanvas').style.transform = `scale(${zoom})`;
-    }
-    document.getElementById('fcZoomIn').addEventListener('click', () => { zoom = Math.min(1.6, +(zoom + 0.15).toFixed(2)); applyZoom(); });
-    document.getElementById('fcZoomOut').addEventListener('click', () => { zoom = Math.max(0.35, +(zoom - 0.15).toFixed(2)); applyZoom(); });
-    document.getElementById('fcZoomReset').addEventListener('click', () => { zoom = 1; applyZoom(); });
+    document.getElementById('fcZoomIn').addEventListener('click', () => { scale = Math.min(1.8, +(scale * 1.2).toFixed(2)); updateTransform(); });
+    document.getElementById('fcZoomOut').addEventListener('click', () => { scale = Math.max(0.22, +(scale * 0.83).toFixed(2)); updateTransform(); });
+    document.getElementById('fcZoomReset').addEventListener('click', () => { scale = 0.9; centerRoot(); });
 
+    // Search & Fly To Member (zooms in to Street Detail!)
     document.getElementById('fcSearch').addEventListener('input', (e) => {
       const q = e.target.value.trim().toLowerCase();
       document.querySelectorAll('.tf-node.highlight').forEach(n => n.classList.remove('highlight'));
@@ -230,7 +353,13 @@
         const box = match.querySelector(':scope > .tf-node');
         if (box) {
           box.classList.add('highlight');
-          box.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'center' });
+          scale = 1.15;
+          updateTransform();
+          const boxRect = box.getBoundingClientRect();
+          const vpRect = viewport.getBoundingClientRect();
+          panX += (vpRect.left + vpRect.width / 2) - (boxRect.left + boxRect.width / 2);
+          panY += (vpRect.top + vpRect.height / 2) - (boxRect.top + boxRect.height / 2);
+          updateTransform();
         }
       }
     });
