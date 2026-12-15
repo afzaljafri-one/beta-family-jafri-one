@@ -14,7 +14,7 @@
       "uid": "G_IBRAHEEM",
       "isCanonical": true,
       "lineageId": "-22",
-      "name": "Hazrat Ibraheem (AS) [Beta · Grade A]",
+      "name": "Hazrat Ibraheem (AS)",
       "ur": "حضرت ابراہیم علیہ السلام",
       "gender": "male",
       "generation": -22,
@@ -25,13 +25,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Nasab & Shajra Preface Slide 3",
       "notes": "[Beta Research Extension] Prophet Abraham (AS); explicitly cited in Shajra Preface Slide 3 & Ibn Hisham / Ibn al-Kalbi.",
-      "slug": "hazrat-ibraheem-as-beta-grade-a-22"
+      "slug": "hazrat-ibraheem-as-22"
     },
     "G_ISMAIL_AS": {
       "uid": "G_ISMAIL_AS",
       "isCanonical": true,
       "lineageId": "-21",
-      "name": "Hazrat Ismaeel (AS) [Beta · Grade A]",
+      "name": "Hazrat Ismaeel (AS)",
       "ur": "حضرت اسماعیل علیہ السلام",
       "gender": "male",
       "generation": -21,
@@ -42,13 +42,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Nasab & Shajra Preface Slide 3",
       "notes": "[Beta Research Extension] Prophet Ishmael (AS); explicitly cited in Shajra Preface Slide 3.",
-      "slug": "hazrat-ismaeel-as-beta-grade-a-21"
+      "slug": "hazrat-ismaeel-as-21"
     },
     "G_ADNAN": {
       "uid": "G_ADNAN",
       "isCanonical": true,
       "lineageId": "-20",
-      "name": "Adnan [Beta · Grade B]",
+      "name": "Adnan",
       "ur": "عدنان",
       "gender": "male",
       "generation": -20,
@@ -59,13 +59,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Nasab & Shajra Preface Slide 3",
       "notes": "[Beta Research Extension] Eponymous ancestor of Northern (Adnanite) Arabs; intervening generations between Ismail and Adnan vary in classical sources.",
-      "slug": "adnan-beta-grade-b-20"
+      "slug": "adnan-20"
     },
     "G_MAADD": {
       "uid": "G_MAADD",
       "isCanonical": true,
       "lineageId": "-19",
-      "name": "Ma'add ibn Adnan [Beta · Grade B]",
+      "name": "Ma'add ibn Adnan",
       "ur": "معد بن عدنان",
       "gender": "male",
       "generation": -19,
@@ -76,13 +76,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Nasab & Shajra Preface Slide 3",
       "notes": "[Beta Research Extension] Ibn al-Kalbi, Jamharat al-Nasab (OpenITI).",
-      "slug": "ma-add-ibn-adnan-beta-grade-b-19"
+      "slug": "ma-add-ibn-adnan-19"
     },
     "G_NIZAR": {
       "uid": "G_NIZAR",
       "isCanonical": true,
       "lineageId": "-18",
-      "name": "Nizar ibn Ma'add [Beta · Grade B]",
+      "name": "Nizar ibn Ma'add",
       "ur": "نزار بن معد",
       "gender": "male",
       "generation": -18,
@@ -93,13 +93,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Nasab & Shajra Preface Slide 3",
       "notes": "[Beta Research Extension] Ibn al-Kalbi, Jamharat al-Nasab.",
-      "slug": "nizar-ibn-ma-add-beta-grade-b-18"
+      "slug": "nizar-ibn-ma-add-18"
     },
     "G_MUDAR": {
       "uid": "G_MUDAR",
       "isCanonical": true,
       "lineageId": "-17",
-      "name": "Mudar ibn Nizar [Beta · Grade B]",
+      "name": "Mudar ibn Nizar",
       "ur": "مضر بن نزار",
       "gender": "male",
       "generation": -17,
@@ -110,13 +110,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Nasab & Shajra Preface Slide 3",
       "notes": "[Beta Research Extension] Ibn al-Kalbi, Jamharat al-Nasab.",
-      "slug": "mudar-ibn-nizar-beta-grade-b-17"
+      "slug": "mudar-ibn-nizar-17"
     },
     "G_ILYAS": {
       "uid": "G_ILYAS",
       "isCanonical": true,
       "lineageId": "-16",
-      "name": "Ilyas ibn Mudar [Beta · Grade B]",
+      "name": "Ilyas ibn Mudar",
       "ur": "الیاس بن مضر",
       "gender": "male",
       "generation": -16,
@@ -127,13 +127,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Nasab & Shajra Preface Slide 3",
       "notes": "[Beta Research Extension] Ibn al-Kalbi, Jamharat al-Nasab.",
-      "slug": "ilyas-ibn-mudar-beta-grade-b-16"
+      "slug": "ilyas-ibn-mudar-16"
     },
     "G_MUDRIKAH": {
       "uid": "G_MUDRIKAH",
       "isCanonical": true,
       "lineageId": "-15",
-      "name": "Mudrikah ibn Ilyas [Beta · Grade B]",
+      "name": "Mudrikah ibn Ilyas",
       "ur": "مدرکہ بن الیاس",
       "gender": "male",
       "generation": -15,
@@ -144,13 +144,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Nasab & Shajra Preface Slide 3",
       "notes": "[Beta Research Extension] Ibn al-Kalbi, Jamharat al-Nasab.",
-      "slug": "mudrikah-ibn-ilyas-beta-grade-b-15"
+      "slug": "mudrikah-ibn-ilyas-15"
     },
     "G_KHUZAYMAH": {
       "uid": "G_KHUZAYMAH",
       "isCanonical": true,
       "lineageId": "-14",
-      "name": "Khuzaymah ibn Mudrikah [Beta · Grade B]",
+      "name": "Khuzaymah ibn Mudrikah",
       "ur": "خزیمہ بن مدرکہ",
       "gender": "male",
       "generation": -14,
@@ -161,13 +161,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Nasab & Shajra Preface Slide 3",
       "notes": "[Beta Research Extension] Ibn al-Kalbi, Jamharat al-Nasab.",
-      "slug": "khuzaymah-ibn-mudrikah-beta-grade-b-14"
+      "slug": "khuzaymah-ibn-mudrikah-14"
     },
     "G_KINANAH": {
       "uid": "G_KINANAH",
       "isCanonical": true,
       "lineageId": "-13",
-      "name": "Kinanah ibn Khuzaymah [Beta · Grade B]",
+      "name": "Kinanah ibn Khuzaymah",
       "ur": "کنانہ بن خزیمہ",
       "gender": "male",
       "generation": -13,
@@ -178,13 +178,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Nasab & Shajra Preface Slide 3",
       "notes": "[Beta Research Extension] Ancestor of Banu Kinanah.",
-      "slug": "kinanah-ibn-khuzaymah-beta-grade-b-13"
+      "slug": "kinanah-ibn-khuzaymah-13"
     },
     "G_NADR": {
       "uid": "G_NADR",
       "isCanonical": true,
       "lineageId": "-12",
-      "name": "Al-Nadr ibn Kinanah [Beta · Grade B]",
+      "name": "Al-Nadr ibn Kinanah",
       "ur": "النضر بن کنانہ",
       "gender": "male",
       "generation": -12,
@@ -195,13 +195,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Nasab & Shajra Preface Slide 3",
       "notes": "[Beta Research Extension] Ibn Hisham, al-Sirah al-Nabawiyyah.",
-      "slug": "al-nadr-ibn-kinanah-beta-grade-b-12"
+      "slug": "al-nadr-ibn-kinanah-12"
     },
     "G_MALIK": {
       "uid": "G_MALIK",
       "isCanonical": true,
       "lineageId": "-11",
-      "name": "Malik ibn al-Nadr [Beta · Grade B]",
+      "name": "Malik ibn al-Nadr",
       "ur": "مالک بن النضر",
       "gender": "male",
       "generation": -11,
@@ -212,13 +212,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Nasab & Shajra Preface Slide 3",
       "notes": "[Beta Research Extension] Ibn Hisham, al-Sirah al-Nabawiyyah.",
-      "slug": "malik-ibn-al-nadr-beta-grade-b-11"
+      "slug": "malik-ibn-al-nadr-11"
     },
     "G_FIHR": {
       "uid": "G_FIHR",
       "isCanonical": true,
       "lineageId": "-10",
-      "name": "Fihr ibn Malik (Quraysh) [Beta · Grade B]",
+      "name": "Fihr ibn Malik (Quraysh)",
       "ur": "فہر بن مالک (قریش)",
       "gender": "male",
       "generation": -10,
@@ -229,13 +229,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Nasab & Shajra Preface Slide 3",
       "notes": "[Beta Research Extension] Eponymous ancestor of the Quraysh tribe.",
-      "slug": "fihr-ibn-malik-quraysh-beta-grade-b-10"
+      "slug": "fihr-ibn-malik-quraysh-10"
     },
     "G_GHALIB": {
       "uid": "G_GHALIB",
       "isCanonical": true,
       "lineageId": "-9",
-      "name": "Ghalib ibn Fihr [Beta · Grade B]",
+      "name": "Ghalib ibn Fihr",
       "ur": "غالب بن فہر",
       "gender": "male",
       "generation": -9,
@@ -246,13 +246,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Nasab & Shajra Preface Slide 3",
       "notes": "[Beta Research Extension] Ibn Hisham, al-Sirah al-Nabawiyyah.",
-      "slug": "ghalib-ibn-fihr-beta-grade-b-9"
+      "slug": "ghalib-ibn-fihr-9"
     },
     "G_LUAYY": {
       "uid": "G_LUAYY",
       "isCanonical": true,
       "lineageId": "-8",
-      "name": "Lu'ayy ibn Ghalib [Beta · Grade B]",
+      "name": "Lu'ayy ibn Ghalib",
       "ur": "لؤی بن غالب",
       "gender": "male",
       "generation": -8,
@@ -263,13 +263,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Nasab & Shajra Preface Slide 3",
       "notes": "[Beta Research Extension] Ibn Hisham, al-Sirah al-Nabawiyyah.",
-      "slug": "lu-ayy-ibn-ghalib-beta-grade-b-8"
+      "slug": "lu-ayy-ibn-ghalib-8"
     },
     "G_KAB": {
       "uid": "G_KAB",
       "isCanonical": true,
       "lineageId": "-7",
-      "name": "Ka'b ibn Lu'ayy [Beta · Grade B]",
+      "name": "Ka'b ibn Lu'ayy",
       "ur": "کعب بن لؤی",
       "gender": "male",
       "generation": -7,
@@ -280,13 +280,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Nasab & Shajra Preface Slide 3",
       "notes": "[Beta Research Extension] Ibn Hisham, al-Sirah al-Nabawiyyah.",
-      "slug": "ka-b-ibn-lu-ayy-beta-grade-b-7"
+      "slug": "ka-b-ibn-lu-ayy-7"
     },
     "G_MURRAH": {
       "uid": "G_MURRAH",
       "isCanonical": true,
       "lineageId": "-6",
-      "name": "Murrah ibn Ka'b [Beta · Grade B]",
+      "name": "Murrah ibn Ka'b",
       "ur": "مرہ بن کعب",
       "gender": "male",
       "generation": -6,
@@ -297,13 +297,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Nasab & Shajra Preface Slide 3",
       "notes": "[Beta Research Extension] Ibn Hisham, al-Sirah al-Nabawiyyah.",
-      "slug": "murrah-ibn-ka-b-beta-grade-b-6"
+      "slug": "murrah-ibn-ka-b-6"
     },
     "G_KILAB": {
       "uid": "G_KILAB",
       "isCanonical": true,
       "lineageId": "-5",
-      "name": "Kilab ibn Murrah (c. 373–435 CE) [Beta · Grade B]",
+      "name": "Kilab ibn Murrah (c. 373–435 CE)",
       "ur": "کلاب بن مرہ",
       "gender": "male",
       "generation": -5,
@@ -314,13 +314,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Nasab & Shajra Preface Slide 3",
       "notes": "[Beta Research Extension] c. 373–435 CE, Mecca. Father of Qusayy ibn Kilab (shajjra.com MIT & Ibn Hisham).",
-      "slug": "kilab-ibn-murrah-c-373-435-ce-beta-grade-b-5"
+      "slug": "kilab-ibn-murrah-c-373-435-ce-5"
     },
     "G_M5": {
       "uid": "G_M5",
       "isCanonical": true,
       "lineageId": "-4",
-      "name": "Qusayy ibn Kilab [Beta · Grade B]",
+      "name": "Qusayy ibn Kilab",
       "ur": "قصی بن کلاب",
       "gender": "male",
       "generation": -4,
@@ -331,13 +331,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Classical Ansab (Ibn al-Kalbi, Ibn Hazm)",
       "notes": "[Beta Research Extension — Grade B] c. 400–480 CE, Mecca. Unifier of Quraysh. Sources: Ibn al-Kalbi (Jamharat al-Nasab), Ibn Hazm (Jamharat Ansab al-Arab), shajjra.com (MIT).",
-      "slug": "qusayy-ibn-kilab-beta-grade-b-4"
+      "slug": "qusayy-ibn-kilab-4"
     },
     "G_M4": {
       "uid": "G_M4",
       "isCanonical": true,
       "lineageId": "-3",
-      "name": "Abd Manaf ibn Qusayy [Beta · Grade B]",
+      "name": "Abd Manaf ibn Qusayy",
       "ur": "عبد مناف بن قصی",
       "gender": "male",
       "generation": -3,
@@ -348,13 +348,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Classical Ansab (Ibn al-Kalbi, al-Zubayri)",
       "notes": "[Beta Research Extension — Grade B] c. 430–480 CE, Mecca. Sources: Ibn al-Kalbi (Jamharat al-Nasab), al-Zubayri (Nasab Quraysh), shajjra.com (MIT).",
-      "slug": "abd-manaf-ibn-qusayy-beta-grade-b-3"
+      "slug": "abd-manaf-ibn-qusayy-3"
     },
     "G_M3": {
       "uid": "G_M3",
       "isCanonical": true,
       "lineageId": "-2",
-      "name": "Hashim ibn Abd Manaf [Beta · Grade A]",
+      "name": "Hashim ibn Abd Manaf",
       "ur": "ہاشم بن عبد مناف",
       "gender": "male",
       "generation": -2,
@@ -365,13 +365,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Primary Classical Historiography & Wikidata Q553241 (CC0)",
       "notes": "[Beta Research Extension — Grade A] c. 464–497 CE, Mecca/Gaza. Eponymous ancestor of Banu Hashim. Sources: Wikidata Q553241, Ibn al-Kalbi, al-Zubayri.",
-      "slug": "hashim-ibn-abd-manaf-beta-grade-a-2"
+      "slug": "hashim-ibn-abd-manaf-2"
     },
     "G_M2": {
       "uid": "G_M2",
       "isCanonical": true,
       "lineageId": "-1",
-      "name": "Abd al-Muttalib ibn Hashim [Beta · Grade A]",
+      "name": "Abd al-Muttalib ibn Hashim",
       "ur": "عبد المطلب بن ہاشم",
       "gender": "male",
       "generation": -1,
@@ -382,13 +382,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Shajra Preface Slide 2 & Wikidata Q380479 (CC0)",
       "notes": "[Beta Research Extension — Grade A] c. 497–578 CE, Mecca. Chief of Banu Hashim; explicitly named in Shajra Preface Slide 2.",
-      "slug": "abd-al-muttalib-ibn-hashim-beta-grade-a-1"
+      "slug": "abd-al-muttalib-ibn-hashim-1"
     },
     "G_M1": {
       "uid": "G_M1",
       "isCanonical": true,
       "lineageId": "0",
-      "name": "Hazrat Abu Talib ibn Abd al-Muttalib [Beta · Grade A]",
+      "name": "Hazrat Abu Talib ibn Abd al-Muttalib",
       "ur": "حضرت ابو طالب بن عبد المطلب",
       "gender": "male",
       "generation": 0,
@@ -399,13 +399,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Shajra Preface Slide 2 & Wikidata Q297913 (CC0)",
       "notes": "[Beta Research Extension — Grade A] c. 535–619 CE, Mecca. Father of Hazrat Ali (RA); explicitly named in Shajra Preface Slide 2.",
-      "slug": "hazrat-abu-talib-ibn-abd-al-muttalib-beta-grade-a-0"
+      "slug": "hazrat-abu-talib-ibn-abd-al-muttalib-0"
     },
     "G_M1_SP": {
       "uid": "G_M1_SP",
       "isCanonical": false,
       "lineageId": null,
-      "name": "Fatimah bint Asad [Beta · Grade A]",
+      "name": "Fatimah bint Asad",
       "ur": "فاطمہ بنت اسد",
       "gender": "female",
       "generation": 0,
@@ -422,7 +422,7 @@
       "uid": "G1_SP",
       "isCanonical": false,
       "lineageId": null,
-      "name": "Syeda Fatimah al-Zahra (RA) (605–632 CE) [Beta · Grade A]",
+      "name": "Syeda Fatimah al-Zahra (RA) (605–632 CE)",
       "ur": "سیدہ فاطمۃ الزہرا",
       "gender": "female",
       "generation": 1,
@@ -439,7 +439,7 @@
       "uid": "G3_SP",
       "isCanonical": false,
       "lineageId": null,
-      "name": "Fatimah bint al-Hasan [Beta · Grade B]",
+      "name": "Fatimah bint al-Hasan",
       "ur": "فاطمہ بنت الحسن",
       "gender": "female",
       "generation": 3,
@@ -456,7 +456,7 @@
       "uid": "G4_SP",
       "isCanonical": false,
       "lineageId": null,
-      "name": "Umm Farwah bint al-Qasim [Beta · Grade B]",
+      "name": "Umm Farwah bint al-Qasim",
       "ur": "ام فروہ بنت القاسم",
       "gender": "female",
       "generation": 4,
@@ -473,7 +473,7 @@
       "uid": "G5_SP",
       "isCanonical": false,
       "lineageId": null,
-      "name": "Hamidah al-Barbariyyah [Beta · Grade B]",
+      "name": "Hamidah al-Barbariyyah",
       "ur": "حمیدہ خاتون",
       "gender": "female",
       "generation": 5,
@@ -12213,7 +12213,7 @@
       "uid": "G5_HUB",
       "isCanonical": true,
       "lineageId": "5.COL",
-      "name": "Imam Jafar al-Sadiq — Other Descendant Branches [Beta]",
+      "name": "Imam Jafar al-Sadiq — Other Descendant Branches",
       "ur": "امام جعفر صادق — دیگر شاخیں",
       "gender": "male",
       "generation": 5,
@@ -12224,13 +12224,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Ansab (Umdat al-Talib, Kitab al-Irshad) & Wikidata Q170046",
       "notes": "[Beta Research Extension — Grade A/B] Collateral branches of Imam Jafar al-Sadiq (RA) (d. 765 CE) alongside Imam Musa al-Kadhim (G6). Includes Ali al-Uraydi (Ba Alawi / Uraydi Jafri), Ismail (Ismaili / Fatimid), Ishaq al-Mutamin, Muhammad al-Dibaj, and Abdullah al-Aftah.",
-      "slug": "imam-jafar-al-sadiq-other-descendant-branches-beta-5-col"
+      "slug": "imam-jafar-al-sadiq-other-descendant-branches-5-col"
     },
     "G6_URAYDI": {
       "uid": "G6_URAYDI",
       "isCanonical": true,
       "lineageId": "6.U",
-      "name": "Ali al-Uraydi ibn Jafar [Beta · Grade B]",
+      "name": "Ali al-Uraydi ibn Jafar",
       "ur": "علی العریضی بن جعفر",
       "gender": "male",
       "generation": 6,
@@ -12241,13 +12241,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Wikidata Q4725296 (CC0) & Umdat al-Talib",
       "notes": "[Beta Research Extension — Grade B] d. 835 CE, al-Urayd near Medina. Progenitor of the Ba Alawi Sadaat (predominantly Sunni Shafii in Yemen/Indonesia/East Africa/Kerala) and Uraydi/Baghdadi Jafri lines.",
-      "slug": "ali-al-uraydi-ibn-jafar-beta-grade-b-6-u"
+      "slug": "ali-al-uraydi-ibn-jafar-6-u"
     },
     "G7_NAQIB": {
       "uid": "G7_NAQIB",
       "isCanonical": true,
       "lineageId": "7.U",
-      "name": "Muhammad al-Naqib ibn Ali al-Uraydi [Beta · Grade B]",
+      "name": "Muhammad al-Naqib ibn Ali al-Uraydi",
       "ur": "محمد النقیب بن علی العریضی",
       "gender": "male",
       "generation": 7,
@@ -12258,13 +12258,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Umdat al-Talib & Ba Alawi Ansab",
       "notes": "[Beta Research Extension — Grade B] 9th c. CE, Basra/Medina. Son of Ali al-Uraydi.",
-      "slug": "muhammad-al-naqib-ibn-ali-al-uraydi-beta-grade-b-7-u"
+      "slug": "muhammad-al-naqib-ibn-ali-al-uraydi-7-u"
     },
     "G8_RUMI": {
       "uid": "G8_RUMI",
       "isCanonical": true,
       "lineageId": "8.U",
-      "name": "Isa al-Rumi ibn Muhammad [Beta · Grade B]",
+      "name": "Isa al-Rumi ibn Muhammad",
       "ur": "عیسیٰ الرومی بن محمد",
       "gender": "male",
       "generation": 8,
@@ -12275,13 +12275,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Umdat al-Talib & Ba Alawi Ansab",
       "notes": "[Beta Research Extension — Grade B] 9th–10th c. CE, Basra. Father of Ahmad al-Muhajir.",
-      "slug": "isa-al-rumi-ibn-muhammad-beta-grade-b-8-u"
+      "slug": "isa-al-rumi-ibn-muhammad-8-u"
     },
     "G9_MUHAJIR": {
       "uid": "G9_MUHAJIR",
       "isCanonical": true,
       "lineageId": "9.U",
-      "name": "Ahmad al-Muhajir (873–956 CE) [Beta · Grade B]",
+      "name": "Ahmad al-Muhajir (873–956 CE)",
       "ur": "احمد المہاجر",
       "gender": "male",
       "generation": 9,
@@ -12292,13 +12292,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Classical Hadhramaut & Ba Alawi Chronicles",
       "notes": "[Beta Research Extension — Grade B] 873–956 CE. Migrated from Basra (Iraq) to Hadhramaut (Yemen). Ancestor of the global Ba Alawi Sadaat (Al-Jufri/Al-Jifri, Al-Attas, Al-Haddad, Al-Aidarus) continuing to the 21st century.",
-      "slug": "ahmad-al-muhajir-873-956-ce-beta-grade-b-9-u"
+      "slug": "ahmad-al-muhajir-873-956-ce-9-u"
     },
     "G6_ISMAIL": {
       "uid": "G6_ISMAIL",
       "isCanonical": true,
       "lineageId": "6.I",
-      "name": "Ismail ibn Jafar al-Mubarak [Beta · Grade A]",
+      "name": "Ismail ibn Jafar al-Mubarak",
       "ur": "اسماعیل بن جعفر المبارک",
       "gender": "male",
       "generation": 6,
@@ -12309,13 +12309,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Wikidata Q1650217 (CC0) & Kitab al-Irshad",
       "notes": "[Beta Research Extension — Grade A] c. 721–755/762 CE. Eldest brother of Musa al-Kadhim from Fatimah bint al-Husayn al-Athram. Eponymous Imam of the Ismaili branch.",
-      "slug": "ismail-ibn-jafar-al-mubarak-beta-grade-a-6-i"
+      "slug": "ismail-ibn-jafar-al-mubarak-6-i"
     },
     "G7_MUH_ISMAIL": {
       "uid": "G7_MUH_ISMAIL",
       "isCanonical": true,
       "lineageId": "7.I",
-      "name": "Muhammad ibn Ismail [Beta · Grade B]",
+      "name": "Muhammad ibn Ismail",
       "ur": "محمد بن اسماعیل",
       "gender": "male",
       "generation": 7,
@@ -12326,13 +12326,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Classical Ismaili & Historiographical Sources",
       "notes": "[Beta Research Extension — Grade B] Late 8th c. CE. Ancestor of the Fatimid Caliphs (al-Mahdi Billah 909 CE, al-Muizz 969 CE) and modern Nizari Ismaili Imams.",
-      "slug": "muhammad-ibn-ismail-beta-grade-b-7-i"
+      "slug": "muhammad-ibn-ismail-7-i"
     },
     "G6_ISHAQ": {
       "uid": "G6_ISHAQ",
       "isCanonical": true,
       "lineageId": "6.Q",
-      "name": "Ishaq al-Mutamin ibn Jafar [Beta · Grade B]",
+      "name": "Ishaq al-Mutamin ibn Jafar",
       "ur": "اسحاق المؤتمن بن جعفر",
       "gender": "male",
       "generation": 6,
@@ -12343,13 +12343,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Wikidata Q18595520 (CC0) & Umdat al-Talib",
       "notes": "[Beta Research Extension — Grade B] Hadith scholar; married Sayyidah Nafisah (great-granddaughter of Imam Hasan, buried in Cairo). Descendants in Egypt, Hejaz & Persia.",
-      "slug": "ishaq-al-mutamin-ibn-jafar-beta-grade-b-6-q"
+      "slug": "ishaq-al-mutamin-ibn-jafar-6-q"
     },
     "G6_ISHAQ_SP": {
       "uid": "G6_ISHAQ_SP",
       "isCanonical": false,
       "lineageId": null,
-      "name": "Sayyidah Nafisah bint al-Hasan [Beta · Grade A]",
+      "name": "Sayyidah Nafisah bint al-Hasan",
       "ur": "سیدہ نفیسہ",
       "gender": "female",
       "generation": 6,
@@ -12366,7 +12366,7 @@
       "uid": "G6_DIBAJ",
       "isCanonical": true,
       "lineageId": "6.D",
-      "name": "Muhammad al-Dibaj ibn Jafar [Beta · Grade B]",
+      "name": "Muhammad al-Dibaj ibn Jafar",
       "ur": "محمد الدیباج بن جعفر",
       "gender": "male",
       "generation": 6,
@@ -12377,13 +12377,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Wikidata Q85989653 (CC0) & Umdat al-Talib",
       "notes": "[Beta Research Extension — Grade B] d. 818 CE, buried in Jurjan (Iran). Children: Qasim, Ali, Yahya, Muhammad.",
-      "slug": "muhammad-al-dibaj-ibn-jafar-beta-grade-b-6-d"
+      "slug": "muhammad-al-dibaj-ibn-jafar-6-d"
     },
     "G6_AFTAH": {
       "uid": "G6_AFTAH",
       "isCanonical": true,
       "lineageId": "6.A",
-      "name": "Abdullah al-Aftah ibn Jafar [Beta · Grade A]",
+      "name": "Abdullah al-Aftah ibn Jafar",
       "ur": "عبد اللہ الافطح بن جعفر",
       "gender": "male",
       "generation": 6,
@@ -12394,13 +12394,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Wikidata Q12223477 (CC0) & Kitab al-Irshad",
       "notes": "[Beta Research Extension — Grade A] 700–766 CE. Eldest surviving son at Jafar al-Sadiq's death; father of Muhammad ibn Abdullah.",
-      "slug": "abdullah-al-aftah-ibn-jafar-beta-grade-a-6-a"
+      "slug": "abdullah-al-aftah-ibn-jafar-6-a"
     },
     "G6_ABBAS": {
       "uid": "G6_ABBAS",
       "isCanonical": true,
       "lineageId": "6.B",
-      "name": "Al-Abbas ibn Jafar [Beta · Grade B]",
+      "name": "Al-Abbas ibn Jafar",
       "ur": "العباس بن جعفر",
       "gender": "male",
       "generation": 6,
@@ -12411,13 +12411,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Wikidata Q18595529 (CC0)",
       "notes": "[Beta Research Extension — Grade B] Documented son of Imam Jafar al-Sadiq.",
-      "slug": "al-abbas-ibn-jafar-beta-grade-b-6-b"
+      "slug": "al-abbas-ibn-jafar-6-b"
     },
     "G10_UBAYD": {
       "uid": "G10_UBAYD",
       "isCanonical": true,
       "lineageId": "10.U",
-      "name": "Ubaydullah ibn Ahmad al-Muhajir [Beta · Grade B]",
+      "name": "Ubaydullah ibn Ahmad al-Muhajir",
       "ur": "عبید اللہ بن احمد المہاجر",
       "gender": "male",
       "generation": 10,
@@ -12428,13 +12428,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Ba Alawi Ansab & Wikidata",
       "notes": "[Beta Research Extension] d. 993 CE, Hadhramaut. Son of Ahmad al-Muhajir.",
-      "slug": "ubaydullah-ibn-ahmad-al-muhajir-beta-grade-b-10-u"
+      "slug": "ubaydullah-ibn-ahmad-al-muhajir-10-u"
     },
     "G11_ALAWI1": {
       "uid": "G11_ALAWI1",
       "isCanonical": true,
       "lineageId": "11.U",
-      "name": "Alawi al-Awwal ibn Ubaydullah [Beta · Grade B]",
+      "name": "Alawi al-Awwal ibn Ubaydullah",
       "ur": "علوی اول بن عبید اللہ",
       "gender": "male",
       "generation": 11,
@@ -12445,13 +12445,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Ba Alawi Ansab & Wikidata",
       "notes": "[Beta Research Extension] First of the lineage born in Hadhramaut; eponym of Ba Alawi Sadaat.",
-      "slug": "alawi-al-awwal-ibn-ubaydullah-beta-grade-b-11-u"
+      "slug": "alawi-al-awwal-ibn-ubaydullah-11-u"
     },
     "G12_SAWMA": {
       "uid": "G12_SAWMA",
       "isCanonical": true,
       "lineageId": "12.U",
-      "name": "Muhammad Sahib al-Sawma'ah [Beta · Grade B]",
+      "name": "Muhammad Sahib al-Sawma'ah",
       "ur": "محمد صاحب الصومعہ",
       "gender": "male",
       "generation": 12,
@@ -12462,13 +12462,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Ba Alawi Ansab & Wikidata",
       "notes": "[Beta Research Extension] Hadhramaut, Yemen.",
-      "slug": "muhammad-sahib-al-sawma-ah-beta-grade-b-12-u"
+      "slug": "muhammad-sahib-al-sawma-ah-12-u"
     },
     "G13_ALAWI2": {
       "uid": "G13_ALAWI2",
       "isCanonical": true,
       "lineageId": "13.U",
-      "name": "Alawi al-Thani ibn Muhammad [Beta · Grade B]",
+      "name": "Alawi al-Thani ibn Muhammad",
       "ur": "علوی ثانی بن محمد",
       "gender": "male",
       "generation": 13,
@@ -12479,13 +12479,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Ba Alawi Ansab & Wikidata",
       "notes": "[Beta Research Extension] Hadhramaut, Yemen.",
-      "slug": "alawi-al-thani-ibn-muhammad-beta-grade-b-13-u"
+      "slug": "alawi-al-thani-ibn-muhammad-13-u"
     },
     "G14_KHALI": {
       "uid": "G14_KHALI",
       "isCanonical": true,
       "lineageId": "14.U",
-      "name": "Ali Khali Qasam [Beta · Grade B]",
+      "name": "Ali Khali Qasam",
       "ur": "علی خالع قسم",
       "gender": "male",
       "generation": 14,
@@ -12496,13 +12496,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Ba Alawi Ansab & Wikidata",
       "notes": "[Beta Research Extension] d. 1134 CE, Tarim, Yemen.",
-      "slug": "ali-khali-qasam-beta-grade-b-14-u"
+      "slug": "ali-khali-qasam-14-u"
     },
     "G15_MIRBAT": {
       "uid": "G15_MIRBAT",
       "isCanonical": true,
       "lineageId": "15.U",
-      "name": "Muhammad Sahib Mirbat [Beta · Grade B]",
+      "name": "Muhammad Sahib Mirbat",
       "ur": "محمد صاحب مرباط",
       "gender": "male",
       "generation": 15,
@@ -12513,13 +12513,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Ba Alawi Ansab & Wikidata",
       "notes": "[Beta Research Extension] d. 1161 CE, Mirbat, Oman.",
-      "slug": "muhammad-sahib-mirbat-beta-grade-b-15-u"
+      "slug": "muhammad-sahib-mirbat-15-u"
     },
     "G16_ALI_FAQIH": {
       "uid": "G16_ALI_FAQIH",
       "isCanonical": true,
       "lineageId": "16.U",
-      "name": "Ali ibn Muhammad Sahib Mirbat [Beta · Grade B]",
+      "name": "Ali ibn Muhammad Sahib Mirbat",
       "ur": "علی بن محمد صاحب مرباط",
       "gender": "male",
       "generation": 16,
@@ -12530,13 +12530,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Ba Alawi Ansab & Wikidata",
       "notes": "[Beta Research Extension] Tarim, Yemen.",
-      "slug": "ali-ibn-muhammad-sahib-mirbat-beta-grade-b-16-u"
+      "slug": "ali-ibn-muhammad-sahib-mirbat-16-u"
     },
     "G17_FAQIH": {
       "uid": "G17_FAQIH",
       "isCanonical": true,
       "lineageId": "17.U",
-      "name": "Muhammad al-Faqih al-Muqaddam (1179–1255 CE) [Beta · Grade A]",
+      "name": "Muhammad al-Faqih al-Muqaddam (1179–1255 CE)",
       "ur": "محمد الفقیہ المقدم",
       "gender": "male",
       "generation": 17,
@@ -12547,13 +12547,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Ba Alawi Ansab & Wikidata",
       "notes": "[Beta Research Extension] 1179–1255 CE, Tarim, Yemen. Founder of the Ba Alawi Sufi order; ancestor of Al-Jufri, Al-Attas, Al-Haddad, and Al-Aidarus families (Wikidata Q14933250).",
-      "slug": "muhammad-al-faqih-al-muqaddam-1179-1255-ce-beta-grade-a-17-u"
+      "slug": "muhammad-al-faqih-al-muqaddam-1179-1255-ce-17-u"
     },
     "G7_BAGHDADI": {
       "uid": "G7_BAGHDADI",
       "isCanonical": true,
       "lineageId": "7.U2",
-      "name": "Syed Muhammad Baghdadi [Beta · Grade E]",
+      "name": "Syed Muhammad Baghdadi",
       "ur": "سید محمد بغدادی",
       "gender": "male",
       "generation": 7,
@@ -12564,13 +12564,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade E — GitHub jafri-genealogy_tree (uncited)",
       "notes": "[Beta Research Extension — Grade E] From syedmoazzamjafri5/jafri-genealogy_tree (Sadaat-e-Jafari, Gujrat PK).",
-      "slug": "syed-muhammad-baghdadi-beta-grade-e-7-u2"
+      "slug": "syed-muhammad-baghdadi-7-u2"
     },
     "G8_BAGHDADI": {
       "uid": "G8_BAGHDADI",
       "isCanonical": true,
       "lineageId": "8.U2",
-      "name": "Syed Hassan Baghdadi [Beta · Grade E]",
+      "name": "Syed Hassan Baghdadi",
       "ur": "سید حسن بغدادی",
       "gender": "male",
       "generation": 8,
@@ -12581,13 +12581,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade E — GitHub jafri-genealogy_tree",
       "notes": "[Beta Research Extension — Grade E] From syedmoazzamjafri5/jafri-genealogy_tree.",
-      "slug": "syed-hassan-baghdadi-beta-grade-e-8-u2"
+      "slug": "syed-hassan-baghdadi-8-u2"
     },
     "G9_MISARI": {
       "uid": "G9_MISARI",
       "isCanonical": true,
       "lineageId": "9.U2",
-      "name": "Syed Abdullah Misari [Beta · Grade E]",
+      "name": "Syed Abdullah Misari",
       "ur": "سید عبد اللہ مصری",
       "gender": "male",
       "generation": 9,
@@ -12598,13 +12598,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade E — GitHub jafri-genealogy_tree",
       "notes": "[Beta Research Extension — Grade E] From syedmoazzamjafri5/jafri-genealogy_tree.",
-      "slug": "syed-abdullah-misari-beta-grade-e-9-u2"
+      "slug": "syed-abdullah-misari-9-u2"
     },
     "G10_KHWARIZMI": {
       "uid": "G10_KHWARIZMI",
       "isCanonical": true,
       "lineageId": "10.U2",
-      "name": "Syed Muhammad Khwarizmi [Beta · Grade E]",
+      "name": "Syed Muhammad Khwarizmi",
       "ur": "سید محمد خوارزمی",
       "gender": "male",
       "generation": 10,
@@ -12615,13 +12615,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade E — GitHub jafri-genealogy_tree",
       "notes": "[Beta Research Extension — Grade E] Ancestor of Gujrat Sadaat-e-Jafari line.",
-      "slug": "syed-muhammad-khwarizmi-beta-grade-e-10-u2"
+      "slug": "syed-muhammad-khwarizmi-10-u2"
     },
     "G11_MAHDI": {
       "uid": "G11_MAHDI",
       "isCanonical": true,
       "lineageId": "11.I",
-      "name": "Abdullah al-Mahdi Billah (873–934 CE) [Beta · Grade A]",
+      "name": "Abdullah al-Mahdi Billah (873–934 CE)",
       "ur": "عبد اللہ المہدی باللہ",
       "gender": "male",
       "generation": 11,
@@ -12632,13 +12632,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Classical Historiography & Wikidata",
       "notes": "[Beta Research Extension] 873–934 CE. 1st Fatimid Caliph (Wikidata Q307629); preceded by concealed Imams Abdullah al-Akbar, Ahmad, and al-Husayn.",
-      "slug": "abdullah-al-mahdi-billah-873-934-ce-beta-grade-a-11-i"
+      "slug": "abdullah-al-mahdi-billah-873-934-ce-11-i"
     },
     "G12_QAIM": {
       "uid": "G12_QAIM",
       "isCanonical": true,
       "lineageId": "12.I",
-      "name": "Al-Qa'im Bi-Amrillah (893–946 CE) [Beta · Grade A]",
+      "name": "Al-Qa'im Bi-Amrillah (893–946 CE)",
       "ur": "القائم بامر اللہ",
       "gender": "male",
       "generation": 12,
@@ -12649,13 +12649,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Classical Historiography & Wikidata",
       "notes": "[Beta Research Extension] 893–946 CE. 2nd Fatimid Caliph (Wikidata Q293549).",
-      "slug": "al-qa-im-bi-amrillah-893-946-ce-beta-grade-a-12-i"
+      "slug": "al-qa-im-bi-amrillah-893-946-ce-12-i"
     },
     "G13_MANSUR": {
       "uid": "G13_MANSUR",
       "isCanonical": true,
       "lineageId": "13.I",
-      "name": "Al-Mansur bi-Nasr Allah (913–953 CE) [Beta · Grade A]",
+      "name": "Al-Mansur bi-Nasr Allah (913–953 CE)",
       "ur": "المنصور بنصر اللہ",
       "gender": "male",
       "generation": 13,
@@ -12666,13 +12666,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Classical Historiography & Wikidata",
       "notes": "[Beta Research Extension] 913–953 CE. 3rd Fatimid Caliph.",
-      "slug": "al-mansur-bi-nasr-allah-913-953-ce-beta-grade-a-13-i"
+      "slug": "al-mansur-bi-nasr-allah-913-953-ce-13-i"
     },
     "G14_MUIZZ": {
       "uid": "G14_MUIZZ",
       "isCanonical": true,
       "lineageId": "14.I",
-      "name": "Al-Mu'izz li-Din Allah (932–975 CE) [Beta · Grade A]",
+      "name": "Al-Mu'izz li-Din Allah (932–975 CE)",
       "ur": "المعز لدین اللہ",
       "gender": "male",
       "generation": 14,
@@ -12683,13 +12683,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Classical Historiography & Wikidata",
       "notes": "[Beta Research Extension] 932–975 CE. 4th Fatimid Caliph; founded Cairo in 969 CE (Wikidata Q335443).",
-      "slug": "al-mu-izz-li-din-allah-932-975-ce-beta-grade-a-14-i"
+      "slug": "al-mu-izz-li-din-allah-932-975-ce-14-i"
     },
     "G15_AZIZ": {
       "uid": "G15_AZIZ",
       "isCanonical": true,
       "lineageId": "15.I",
-      "name": "Al-Aziz Billah (955–996 CE) [Beta · Grade A]",
+      "name": "Al-Aziz Billah (955–996 CE)",
       "ur": "العزیز باللہ",
       "gender": "male",
       "generation": 15,
@@ -12700,13 +12700,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Classical Historiography & Wikidata",
       "notes": "[Beta Research Extension] 955–996 CE. 5th Fatimid Caliph.",
-      "slug": "al-aziz-billah-955-996-ce-beta-grade-a-15-i"
+      "slug": "al-aziz-billah-955-996-ce-15-i"
     },
     "G16_HAKIM": {
       "uid": "G16_HAKIM",
       "isCanonical": true,
       "lineageId": "16.I",
-      "name": "Al-Hakim bi-Amr Allah (985–1021 CE) [Beta · Grade A]",
+      "name": "Al-Hakim bi-Amr Allah (985–1021 CE)",
       "ur": "الحاکم بامر اللہ",
       "gender": "male",
       "generation": 16,
@@ -12717,13 +12717,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Classical Historiography & Wikidata",
       "notes": "[Beta Research Extension] 985–1021 CE. 6th Fatimid Caliph.",
-      "slug": "al-hakim-bi-amr-allah-985-1021-ce-beta-grade-a-16-i"
+      "slug": "al-hakim-bi-amr-allah-985-1021-ce-16-i"
     },
     "G17_ZAHIR": {
       "uid": "G17_ZAHIR",
       "isCanonical": true,
       "lineageId": "17.I",
-      "name": "Al-Zahir li-I'zaz Din Allah (1005–1036 CE) [Beta · Grade A]",
+      "name": "Al-Zahir li-I'zaz Din Allah (1005–1036 CE)",
       "ur": "الظاہر لاعزاز دین اللہ",
       "gender": "male",
       "generation": 17,
@@ -12734,13 +12734,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Classical Historiography & Wikidata",
       "notes": "[Beta Research Extension] 1005–1036 CE. 7th Fatimid Caliph.",
-      "slug": "al-zahir-li-i-zaz-din-allah-1005-1036-ce-beta-grade-a-17-i"
+      "slug": "al-zahir-li-i-zaz-din-allah-1005-1036-ce-17-i"
     },
     "G18_MUSTANSIR": {
       "uid": "G18_MUSTANSIR",
       "isCanonical": true,
       "lineageId": "18.I",
-      "name": "Al-Mustansir Billah (1029–1094 CE) [Beta · Grade A]",
+      "name": "Al-Mustansir Billah (1029–1094 CE)",
       "ur": "المستنصر باللہ",
       "gender": "male",
       "generation": 18,
@@ -12751,13 +12751,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Classical Historiography & Wikidata",
       "notes": "[Beta Research Extension] 1029–1094 CE. 8th Fatimid Caliph (Wikidata Q284619).",
-      "slug": "al-mustansir-billah-1029-1094-ce-beta-grade-a-18-i"
+      "slug": "al-mustansir-billah-1029-1094-ce-18-i"
     },
     "G19_NIZAR": {
       "uid": "G19_NIZAR",
       "isCanonical": true,
       "lineageId": "19.I",
-      "name": "Nizar ibn al-Mustansir (1045–1095 CE) [Beta · Grade A]",
+      "name": "Nizar ibn al-Mustansir (1045–1095 CE)",
       "ur": "نزار بن المستنصر",
       "gender": "male",
       "generation": 19,
@@ -12768,13 +12768,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Classical Historiography & Wikidata",
       "notes": "[Beta Research Extension] 1045–1095 CE. Progenitor of the Nizari Ismaili line (Wikidata Q2634332).",
-      "slug": "nizar-ibn-al-mustansir-1045-1095-ce-beta-grade-a-19-i"
+      "slug": "nizar-ibn-al-mustansir-1045-1095-ce-19-i"
     },
     "G46_AK1": {
       "uid": "G46_AK1",
       "isCanonical": true,
       "lineageId": "46.I",
-      "name": "Hasan Ali Shah, Aga Khan I (1804–1881 CE) [Beta · Grade A]",
+      "name": "Hasan Ali Shah, Aga Khan I (1804–1881 CE)",
       "ur": "حسن علی شاہ آغا خان اول",
       "gender": "male",
       "generation": 46,
@@ -12785,13 +12785,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Classical Historiography & Wikidata",
       "notes": "[Beta Research Extension] 1804–1881 CE. 46th Nizari Imam (intervening Alamut & Persian Imams not listed individually).",
-      "slug": "hasan-ali-shah-aga-khan-i-1804-1881-ce-beta-grade-a-46-i"
+      "slug": "hasan-ali-shah-aga-khan-i-1804-1881-ce-46-i"
     },
     "G47_AK2": {
       "uid": "G47_AK2",
       "isCanonical": true,
       "lineageId": "47.I",
-      "name": "Aqa Ali Shah, Aga Khan II (1830–1885 CE) [Beta · Grade A]",
+      "name": "Aqa Ali Shah, Aga Khan II (1830–1885 CE)",
       "ur": "آقا علی شاہ آغا خان دوم",
       "gender": "male",
       "generation": 47,
@@ -12802,13 +12802,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Classical Historiography & Wikidata",
       "notes": "[Beta Research Extension] 1830–1885 CE. 47th Nizari Imam.",
-      "slug": "aqa-ali-shah-aga-khan-ii-1830-1885-ce-beta-grade-a-47-i"
+      "slug": "aqa-ali-shah-aga-khan-ii-1830-1885-ce-47-i"
     },
     "G48_AK3": {
       "uid": "G48_AK3",
       "isCanonical": true,
       "lineageId": "48.I",
-      "name": "Sir Sultan Mahomed Shah, Aga Khan III (1877–1957 CE) [Beta · Grade A]",
+      "name": "Sir Sultan Mahomed Shah, Aga Khan III (1877–1957 CE)",
       "ur": "سر سلطان محمد شاہ آغا خان سوم",
       "gender": "male",
       "generation": 48,
@@ -12819,13 +12819,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Classical Historiography & Wikidata",
       "notes": "[Beta Research Extension] 1877–1957 CE. 48th Nizari Imam.",
-      "slug": "sir-sultan-mahomed-shah-aga-khan-iii-1877-1957-ce-beta-grade-a-48-i"
+      "slug": "sir-sultan-mahomed-shah-aga-khan-iii-1877-1957-ce-48-i"
     },
     "G49_AK4": {
       "uid": "G49_AK4",
       "isCanonical": true,
       "lineageId": "49.I",
-      "name": "Prince Karim al-Husayni, Aga Khan IV (1936–2025 CE) [Beta · Grade A]",
+      "name": "Prince Karim al-Husayni, Aga Khan IV (1936–2025 CE)",
       "ur": "پرنس کریم الحسینی آغا خان چہارم",
       "gender": "male",
       "generation": 49,
@@ -12836,13 +12836,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Classical Historiography & Wikidata",
       "notes": "[Beta Research Extension] 1936–2025 CE. 49th Nizari Imam (Wikidata Q311793).",
-      "slug": "prince-karim-al-husayni-aga-khan-iv-1936-2025-ce-beta-grade-a-49-i"
+      "slug": "prince-karim-al-husayni-aga-khan-iv-1936-2025-ce-49-i"
     },
     "G7_RIDHA": {
       "uid": "G7_RIDHA",
       "isCanonical": true,
       "lineageId": "7.R",
-      "name": "Imam Ali al-Ridha (766–818 CE) [Beta · Grade A]",
+      "name": "Imam Ali al-Ridha (766–818 CE)",
       "ur": "امام علی الرضا",
       "gender": "male",
       "generation": 7,
@@ -12853,13 +12853,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Twelver & Naqvi History",
       "notes": "[Beta Research Extension] 766–818 CE. 8th Twelver Imam; son of Imam Moosa Kaazim (Wikidata Q25105).",
-      "slug": "imam-ali-al-ridha-766-818-ce-beta-grade-a-7-r"
+      "slug": "imam-ali-al-ridha-766-818-ce-7-r"
     },
     "G8_JAWAD": {
       "uid": "G8_JAWAD",
       "isCanonical": true,
       "lineageId": "8.R",
-      "name": "Imam Muhammad al-Taqi al-Jawad (811–835 CE) [Beta · Grade A]",
+      "name": "Imam Muhammad al-Taqi al-Jawad (811–835 CE)",
       "ur": "امام محمد تقی الجواد",
       "gender": "male",
       "generation": 8,
@@ -12870,13 +12870,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Twelver & Naqvi History",
       "notes": "[Beta Research Extension] 811–835 CE. 9th Twelver Imam (Wikidata Q25088).",
-      "slug": "imam-muhammad-al-taqi-al-jawad-811-835-ce-beta-grade-a-8-r"
+      "slug": "imam-muhammad-al-taqi-al-jawad-811-835-ce-8-r"
     },
     "G9_HADI": {
       "uid": "G9_HADI",
       "isCanonical": true,
       "lineageId": "9.R",
-      "name": "Imam Ali al-Naqi al-Hadi (828–868 CE) [Beta · Grade A]",
+      "name": "Imam Ali al-Naqi al-Hadi (828–868 CE)",
       "ur": "امام علی نقی الہادی",
       "gender": "male",
       "generation": 9,
@@ -12887,13 +12887,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Twelver & Naqvi History",
       "notes": "[Beta Research Extension] 828–868 CE. 10th Twelver Imam.",
-      "slug": "imam-ali-al-naqi-al-hadi-828-868-ce-beta-grade-a-9-r"
+      "slug": "imam-ali-al-naqi-al-hadi-828-868-ce-9-r"
     },
     "G10_ASKARI": {
       "uid": "G10_ASKARI",
       "isCanonical": true,
       "lineageId": "10.R",
-      "name": "Imam Hasan al-Askari (846–874 CE) [Beta · Grade A]",
+      "name": "Imam Hasan al-Askari (846–874 CE)",
       "ur": "امام حسن عسکری",
       "gender": "male",
       "generation": 10,
@@ -12904,13 +12904,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Twelver & Naqvi History",
       "notes": "[Beta Research Extension] 846–874 CE. 11th Twelver Imam.",
-      "slug": "imam-hasan-al-askari-846-874-ce-beta-grade-a-10-r"
+      "slug": "imam-hasan-al-askari-846-874-ce-10-r"
     },
     "G11_MAHDI12": {
       "uid": "G11_MAHDI12",
       "isCanonical": true,
       "lineageId": "11.R",
-      "name": "Imam Muhammad al-Mahdi (AS) [Beta · Grade A]",
+      "name": "Imam Muhammad al-Mahdi (AS)",
       "ur": "امام محمد المہدی",
       "gender": "male",
       "generation": 11,
@@ -12921,13 +12921,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Twelver & Naqvi History",
       "notes": "[Beta Research Extension] 12th Twelver Imam.",
-      "slug": "imam-muhammad-al-mahdi-as-beta-grade-a-11-r"
+      "slug": "imam-muhammad-al-mahdi-as-11-r"
     },
     "G10_JAFAR_ZAKI": {
       "uid": "G10_JAFAR_ZAKI",
       "isCanonical": true,
       "lineageId": "10.R2",
-      "name": "Sayyid Jafar al-Zaki (Sani) [Beta · Grade B]",
+      "name": "Sayyid Jafar al-Zaki (Sani)",
       "ur": "سید جعفر الزکی",
       "gender": "male",
       "generation": 10,
@@ -12938,13 +12938,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Twelver & Naqvi History",
       "notes": "[Beta Research Extension] Son of Imam Ali al-Naqi; ancestor of Naqvi Bukhari & Shah Wilayat Amroha lineages.",
-      "slug": "sayyid-jafar-al-zaki-sani-beta-grade-b-10-r2"
+      "slug": "sayyid-jafar-al-zaki-sani-10-r2"
     },
     "G20_BUKHARI": {
       "uid": "G20_BUKHARI",
       "isCanonical": true,
       "lineageId": "20.R2",
-      "name": "Jalaluddin Surkh-Posh Bukhari (1199–1291 CE) [Beta · Grade B]",
+      "name": "Jalaluddin Surkh-Posh Bukhari (1199–1291 CE)",
       "ur": "سید جلال الدین سرخ پوش بخاری",
       "gender": "male",
       "generation": 20,
@@ -12955,13 +12955,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Twelver & Naqvi History",
       "notes": "[Beta Research Extension] 1199–1291 CE, Uch Sharif. Progenitor of Naqvi Bukhari Sayyids (intervening generations in Bukhari/Naqvi archives).",
-      "slug": "jalaluddin-surkh-posh-bukhari-1199-1291-ce-beta-grade-b-20-r2"
+      "slug": "jalaluddin-surkh-posh-bukhari-1199-1291-ce-20-r2"
     },
     "G6_KAZIM_COL": {
       "uid": "G6_KAZIM_COL",
       "isCanonical": true,
       "lineageId": "6.K",
-      "name": "Imam Musa al-Kadhim — Ridhawi & Naqvi Line [Beta]",
+      "name": "Imam Musa al-Kadhim — Ridhawi & Naqvi Line",
       "ur": "امام موسیٰ کاظم — رضوی و نقوی شاخ",
       "gender": "male",
       "generation": 6,
@@ -12972,13 +12972,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Wikidata Q315031",
       "notes": "[Beta Research Extension] Shows Imam Musa al-Kadhim's eldest son Imam Ali al-Ridha (8th Imam -> Naqvi Bukhari line) alongside your canonical Syed Abdullah (G7) line.",
-      "slug": "imam-musa-al-kadhim-ridhawi-naqvi-line-beta-6-k"
+      "slug": "imam-musa-al-kadhim-ridhawi-naqvi-line-6-k"
     },
     "G50_AK5": {
       "uid": "G50_AK5",
       "isCanonical": true,
       "lineageId": "50.I",
-      "name": "Prince Rahim Al-Hussaini, Aga Khan V (b. 1971) [Beta · Grade A]",
+      "name": "Prince Rahim Al-Hussaini, Aga Khan V (b. 1971)",
       "ur": "پرنس رحیم الحسینی آغا خان پنجم",
       "gender": "male",
       "generation": 50,
@@ -12989,13 +12989,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Public Historical Record",
       "notes": "[Beta Research Extension] b. 1971. 50th Nizari Ismaili Imam (2025–present). Wikipedia/Wikidata.",
-      "slug": "prince-rahim-al-hussaini-aga-khan-v-b-1971-beta-grade-a-50-i"
+      "slug": "prince-rahim-al-hussaini-aga-khan-v-b-1971-50-i"
     },
     "G50_ZAHRA": {
       "uid": "G50_ZAHRA",
       "isCanonical": true,
       "lineageId": "50.I2",
-      "name": "Princess Zahra Aga Khan (b. 1970) [Beta · Grade A]",
+      "name": "Princess Zahra Aga Khan (b. 1970)",
       "ur": "پرنسز زہرا آغا خان",
       "gender": "male",
       "generation": 50,
@@ -13006,13 +13006,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Public Historical Record",
       "notes": "[Beta Research Extension] b. 1970. Daughter of Aga Khan IV.",
-      "slug": "princess-zahra-aga-khan-b-1970-beta-grade-a-50-i2"
+      "slug": "princess-zahra-aga-khan-b-1970-50-i2"
     },
     "G50_HUSSAIN": {
       "uid": "G50_HUSSAIN",
       "isCanonical": true,
       "lineageId": "50.I3",
-      "name": "Prince Hussain Aga Khan (b. 1974) [Beta · Grade A]",
+      "name": "Prince Hussain Aga Khan (b. 1974)",
       "ur": "پرنس حسین آغا خان",
       "gender": "male",
       "generation": 50,
@@ -13023,13 +13023,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Public Historical Record",
       "notes": "[Beta Research Extension] b. 1974. Son of Aga Khan IV.",
-      "slug": "prince-hussain-aga-khan-b-1974-beta-grade-a-50-i3"
+      "slug": "prince-hussain-aga-khan-b-1974-50-i3"
     },
     "G50_ALY": {
       "uid": "G50_ALY",
       "isCanonical": true,
       "lineageId": "50.I4",
-      "name": "Prince Aly Muhammad Aga Khan (b. 2000) [Beta · Grade A]",
+      "name": "Prince Aly Muhammad Aga Khan (b. 2000)",
       "ur": "پرنس علی محمد آغا خان",
       "gender": "male",
       "generation": 50,
@@ -13040,13 +13040,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Public Historical Record",
       "notes": "[Beta Research Extension] b. 2000. Son of Aga Khan IV.",
-      "slug": "prince-aly-muhammad-aga-khan-b-2000-beta-grade-a-50-i4"
+      "slug": "prince-aly-muhammad-aga-khan-b-2000-50-i4"
     },
     "G18_ALAWI_GH": {
       "uid": "G18_ALAWI_GH",
       "isCanonical": true,
       "lineageId": "18.U",
-      "name": "Alawi al-Ghuyur ibn Muhammad [Beta · Grade B]",
+      "name": "Alawi al-Ghuyur ibn Muhammad",
       "ur": "علوی الغیور بن محمد",
       "gender": "male",
       "generation": 18,
@@ -13057,13 +13057,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Ba Alawi Historiography & Wikipedia",
       "notes": "[Beta Research Extension] Son of al-Faqih al-Muqaddam; Tarim, Yemen.",
-      "slug": "alawi-al-ghuyur-ibn-muhammad-beta-grade-b-18-u"
+      "slug": "alawi-al-ghuyur-ibn-muhammad-18-u"
     },
     "G19_ALI_BA": {
       "uid": "G19_ALI_BA",
       "isCanonical": true,
       "lineageId": "19.U",
-      "name": "Ali ibn Alawi al-Ghuyur [Beta · Grade B]",
+      "name": "Ali ibn Alawi al-Ghuyur",
       "ur": "علی بن علوی الغیور",
       "gender": "male",
       "generation": 19,
@@ -13074,13 +13074,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Ba Alawi Historiography & Wikipedia",
       "notes": "[Beta Research Extension] Tarim, Yemen.",
-      "slug": "ali-ibn-alawi-al-ghuyur-beta-grade-b-19-u"
+      "slug": "ali-ibn-alawi-al-ghuyur-19-u"
     },
     "G20_MAWLA": {
       "uid": "G20_MAWLA",
       "isCanonical": true,
       "lineageId": "20.U",
-      "name": "Muhammad Mawla al-Dawilah (d. 1364 CE) [Beta · Grade B]",
+      "name": "Muhammad Mawla al-Dawilah (d. 1364 CE)",
       "ur": "محمد مولی الدویلہ",
       "gender": "male",
       "generation": 20,
@@ -13091,13 +13091,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Ba Alawi Historiography & Wikipedia",
       "notes": "[Beta Research Extension] 1305–1364 CE, Tarim, Yemen.",
-      "slug": "muhammad-mawla-al-dawilah-d-1364-ce-beta-grade-b-20-u"
+      "slug": "muhammad-mawla-al-dawilah-d-1364-ce-20-u"
     },
     "G21_SAQQAF": {
       "uid": "G21_SAQQAF",
       "isCanonical": true,
       "lineageId": "21.U",
-      "name": "Abdurrahman al-Saqqaf (1338–1416 CE) [Beta · Grade B]",
+      "name": "Abdurrahman al-Saqqaf (1338–1416 CE)",
       "ur": "عبد الرحمن السقاف",
       "gender": "male",
       "generation": 21,
@@ -13108,13 +13108,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Ba Alawi Historiography & Wikipedia",
       "notes": "[Beta Research Extension] 1338–1416 CE, Tarim, Yemen. Eponym of the Al-Saqqaf (Alsagoff) clan.",
-      "slug": "abdurrahman-al-saqqaf-1338-1416-ce-beta-grade-b-21-u"
+      "slug": "abdurrahman-al-saqqaf-1338-1416-ce-21-u"
     },
     "G22_SAKRAN": {
       "uid": "G22_SAKRAN",
       "isCanonical": true,
       "lineageId": "22.U",
-      "name": "Abu Bakr al-Sakran (d. 1418 CE) [Beta · Grade B]",
+      "name": "Abu Bakr al-Sakran (d. 1418 CE)",
       "ur": "ابو بکر السکران",
       "gender": "male",
       "generation": 22,
@@ -13125,13 +13125,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Ba Alawi Historiography & Wikipedia",
       "notes": "[Beta Research Extension] Tarim, Yemen.",
-      "slug": "abu-bakr-al-sakran-d-1418-ce-beta-grade-b-22-u"
+      "slug": "abu-bakr-al-sakran-d-1418-ce-22-u"
     },
     "G23_AIDARUS": {
       "uid": "G23_AIDARUS",
       "isCanonical": true,
       "lineageId": "23.U",
-      "name": "Abdullah al-Aidarus (1408–1461 CE) [Beta · Grade B]",
+      "name": "Abdullah al-Aidarus (1408–1461 CE)",
       "ur": "عبد اللہ العیدروس",
       "gender": "male",
       "generation": 23,
@@ -13142,13 +13142,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Ba Alawi Historiography & Wikipedia",
       "notes": "[Beta Research Extension] 1408–1461 CE, Tarim, Yemen. Eponym of the Al-Aidarus clan (prominent in Yemen, Indonesia & Surat/Gujarat, India).",
-      "slug": "abdullah-al-aidarus-1408-1461-ce-beta-grade-b-23-u"
+      "slug": "abdullah-al-aidarus-1408-1461-ce-23-u"
     },
     "G23_ALI_SK": {
       "uid": "G23_ALI_SK",
       "isCanonical": true,
       "lineageId": "23.U2",
-      "name": "Ali ibn Abu Bakr al-Sakran (1415–1490 CE) [Beta · Grade B]",
+      "name": "Ali ibn Abu Bakr al-Sakran (1415–1490 CE)",
       "ur": "علی بن ابو بکر السکران",
       "gender": "male",
       "generation": 23,
@@ -13159,13 +13159,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Ba Alawi Historiography & Wikipedia",
       "notes": "[Beta Research Extension] Author of al-Burqah al-Mushiqah; Tarim, Yemen.",
-      "slug": "ali-ibn-abu-bakr-al-sakran-1415-1490-ce-beta-grade-b-23-u2"
+      "slug": "ali-ibn-abu-bakr-al-sakran-1415-1490-ce-23-u2"
     },
     "G29_HADDAD": {
       "uid": "G29_HADDAD",
       "isCanonical": true,
       "lineageId": "29.U",
-      "name": "Imam Abdullah ibn Alawi al-Haddad (1634–1720 CE) [Beta · Grade A]",
+      "name": "Imam Abdullah ibn Alawi al-Haddad (1634–1720 CE)",
       "ur": "امام عبد اللہ بن علوی الحداد",
       "gender": "male",
       "generation": 29,
@@ -13176,13 +13176,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Ba Alawi Historiography & Wikipedia",
       "notes": "[Beta Research Extension] 1634–1720 CE, Tarim, Yemen. Renowned Ba Alawi scholar; author of Ratib al-Haddad (intervening Ba Alawi generations).",
-      "slug": "imam-abdullah-ibn-alawi-al-haddad-1634-1720-ce-beta-grade-a-29-u"
+      "slug": "imam-abdullah-ibn-alawi-al-haddad-1634-1720-ce-29-u"
     },
     "G21_AHMAD_KABIR": {
       "uid": "G21_AHMAD_KABIR",
       "isCanonical": true,
       "lineageId": "21.R2",
-      "name": "Syed Ahmad Kabir Bukhari [Beta · Grade B]",
+      "name": "Syed Ahmad Kabir Bukhari",
       "ur": "سید احمد کبیر بخاری",
       "gender": "male",
       "generation": 21,
@@ -13193,13 +13193,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B/CC0 — Uch Sharif & HF SaadatGenealogy",
       "notes": "[Beta Research Extension] Uch Sharif. Son of Jalaluddin Surkh-Posh Bukhari.",
-      "slug": "syed-ahmad-kabir-bukhari-beta-grade-b-21-r2"
+      "slug": "syed-ahmad-kabir-bukhari-21-r2"
     },
     "G22_JAHANIYAN": {
       "uid": "G22_JAHANIYAN",
       "isCanonical": true,
       "lineageId": "22.R2",
-      "name": "Makhdoom Jahaniyan Jahangasht (1308–1384 CE) [Beta · Grade A]",
+      "name": "Makhdoom Jahaniyan Jahangasht (1308–1384 CE)",
       "ur": "مخدوم جہانیاں جہاں گشت",
       "gender": "male",
       "generation": 22,
@@ -13210,13 +13210,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B/CC0 — Uch Sharif & HF SaadatGenealogy",
       "notes": "[Beta Research Extension] 1308–1384 CE, Uch Sharif. Famous Suhrawardi saint (Wikipedia/CC0 HF SaadatGenealogy).",
-      "slug": "makhdoom-jahaniyan-jahangasht-1308-1384-ce-beta-grade-a-22-r2"
+      "slug": "makhdoom-jahaniyan-jahangasht-1308-1384-ce-22-r2"
     },
     "G22_RAJU_QATTAL": {
       "uid": "G22_RAJU_QATTAL",
       "isCanonical": true,
       "lineageId": "22.R3",
-      "name": "Syed Sadruddin Raju Qattal (1310–1424 CE) [Beta · Grade B]",
+      "name": "Syed Sadruddin Raju Qattal (1310–1424 CE)",
       "ur": "سید صدر الدین راجو قتال",
       "gender": "male",
       "generation": 22,
@@ -13227,13 +13227,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B/CC0 — Uch Sharif & HF SaadatGenealogy",
       "notes": "[Beta Research Extension] 1310–1424 CE, Uch Sharif. Younger brother of Makhdoom Jahaniyan.",
-      "slug": "syed-sadruddin-raju-qattal-1310-1424-ce-beta-grade-b-22-r3"
+      "slug": "syed-sadruddin-raju-qattal-1310-1424-ce-22-r3"
     },
     "G28_AMEER_SHAH": {
       "uid": "G28_AMEER_SHAH",
       "isCanonical": true,
       "lineageId": "28.R2",
-      "name": "Syed Ameer Ali Shah (Aal-e-Ameer) [Beta · Grade E/CC0]",
+      "name": "Syed Ameer Ali Shah (Aal-e-Ameer)",
       "ur": "سید امیر علی شاہ",
       "gender": "male",
       "generation": 28,
@@ -13244,13 +13244,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B/CC0 — Uch Sharif & HF SaadatGenealogy",
       "notes": "[Beta Research Extension] Progenitor of Aal-e-Ameer & Aal-e-Nafees Naqvi Bukhari branch (CC0 Hugging Face SaadatGenealogy / Zenodo 19451925; intervening Uch Sharif generations).",
-      "slug": "syed-ameer-ali-shah-aal-e-ameer-beta-grade-e-cc0-28-r2"
+      "slug": "syed-ameer-ali-shah-aal-e-ameer-28-r2"
     },
     "G1_ALI_COL": {
       "uid": "G1_ALI_COL",
       "isCanonical": true,
       "lineageId": "1.COL",
-      "name": "Hazrat Ali (RA) — Hasanid & Other Sons [Beta]",
+      "name": "Hazrat Ali (RA) — Hasanid & Other Sons",
       "ur": "حضرت علی — سادات حسنی و دیگر شاخیں",
       "gender": "male",
       "generation": 1,
@@ -13261,13 +13261,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Classical Historiography",
       "notes": "[Beta Research Extension] Sibling lines of Imam Hussain (G2): Imam Hasan ibn Ali, Hazrat Abbas ibn Ali, and Muhammad ibn al-Hanafiyyah.",
-      "slug": "hazrat-ali-ra-hasanid-other-sons-beta-1-col"
+      "slug": "hazrat-ali-ra-hasanid-other-sons-1-col"
     },
     "G2_HASAN": {
       "uid": "G2_HASAN",
       "isCanonical": true,
       "lineageId": "2.H",
-      "name": "Hazrat Imam Hasan ibn Ali (624–670 CE) [Beta · Grade A]",
+      "name": "Hazrat Imam Hasan ibn Ali (624–670 CE)",
       "ur": "حضرت امام حسن بن علی",
       "gender": "male",
       "generation": 2,
@@ -13278,13 +13278,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Shajra Preface Slide 3 & Wikidata",
       "notes": "[Beta Research Extension] Born 15 Dec 624 CE, Medina; d. 9 Mar 670 CE. Progenitor of Hasani Sayyids.",
-      "slug": "hazrat-imam-hasan-ibn-ali-624-670-ce-beta-grade-a-2-h"
+      "slug": "hazrat-imam-hasan-ibn-ali-624-670-ce-2-h"
     },
     "G2_ABBAS": {
       "uid": "G2_ABBAS",
       "isCanonical": true,
       "lineageId": "2.AB",
-      "name": "Hazrat Abbas ibn Ali (Alamdar, 647–680 CE) [Beta · Grade A]",
+      "name": "Hazrat Abbas ibn Ali (Alamdar, 647–680 CE)",
       "ur": "حضرت عباس بن علی (علمدار)",
       "gender": "male",
       "generation": 2,
@@ -13295,13 +13295,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Classical Historiography",
       "notes": "[Beta Research Extension] 647–680 CE, Karbala. Standard-bearer of Karbala.",
-      "slug": "hazrat-abbas-ibn-ali-alamdar-647-680-ce-beta-grade-a-2-ab"
+      "slug": "hazrat-abbas-ibn-ali-alamdar-647-680-ce-2-ab"
     },
     "G2_HANAFIYYAH": {
       "uid": "G2_HANAFIYYAH",
       "isCanonical": true,
       "lineageId": "2.AL",
-      "name": "Muhammad ibn al-Hanafiyyah (637–700 CE) [Beta · Grade A]",
+      "name": "Muhammad ibn al-Hanafiyyah (637–700 CE)",
       "ur": "محمد بن الحنفیہ",
       "gender": "male",
       "generation": 2,
@@ -13312,13 +13312,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Shajra Preface Slide 2 & Classical Sources",
       "notes": "[Beta Research Extension] 637–700 CE. Son of Hazrat Ali (RA); progenitor of Alawi (non-Fatimid) lineages noted on Slide 2.",
-      "slug": "muhammad-ibn-al-hanafiyyah-637-700-ce-beta-grade-a-2-al"
+      "slug": "muhammad-ibn-al-hanafiyyah-637-700-ce-2-al"
     },
     "G3_HASAN_MUTHANNA": {
       "uid": "G3_HASAN_MUTHANNA",
       "isCanonical": true,
       "lineageId": "3.H",
-      "name": "Hasan al-Muthanna ibn Hasan [Beta · Grade A]",
+      "name": "Hasan al-Muthanna ibn Hasan",
       "ur": "حسن المثنیٰ بن حسن",
       "gender": "male",
       "generation": 3,
@@ -13329,13 +13329,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Umdat al-Talib",
       "notes": "[Beta Research Extension] Son of Imam Hasan; married Fatimah bint al-Husayn.",
-      "slug": "hasan-al-muthanna-ibn-hasan-beta-grade-a-3-h"
+      "slug": "hasan-al-muthanna-ibn-hasan-3-h"
     },
     "G4_ABDULLAH_MAHD": {
       "uid": "G4_ABDULLAH_MAHD",
       "isCanonical": true,
       "lineageId": "4.H",
-      "name": "Abdullah al-Mahd ibn Hasan [Beta · Grade A]",
+      "name": "Abdullah al-Mahd ibn Hasan",
       "ur": "عبد اللہ المحض",
       "gender": "male",
       "generation": 4,
@@ -13346,13 +13346,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Umdat al-Talib",
       "notes": "[Beta Research Extension] Ancestor of Idrisids, Sharifs of Mecca, and Qadiri/Gilani Sayyids.",
-      "slug": "abdullah-al-mahd-ibn-hasan-beta-grade-a-4-h"
+      "slug": "abdullah-al-mahd-ibn-hasan-4-h"
     },
     "G5_IDRIS_I": {
       "uid": "G5_IDRIS_I",
       "isCanonical": true,
       "lineageId": "5.H1",
-      "name": "Idris I of Morocco (d. 791 CE) [Beta · Grade A]",
+      "name": "Idris I of Morocco (d. 791 CE)",
       "ur": "ادریس اول (مراکش)",
       "gender": "male",
       "generation": 5,
@@ -13363,13 +13363,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Classical History & Wikidata",
       "notes": "[Beta Research Extension] Founder of the Idrisid Dynasty of Morocco (788 CE).",
-      "slug": "idris-i-of-morocco-d-791-ce-beta-grade-a-5-h1"
+      "slug": "idris-i-of-morocco-d-791-ce-5-h1"
     },
     "G5_MUSA_JAWN": {
       "uid": "G5_MUSA_JAWN",
       "isCanonical": true,
       "lineageId": "5.H2",
-      "name": "Musa al-Jawn ibn Abdullah [Beta · Grade B]",
+      "name": "Musa al-Jawn ibn Abdullah",
       "ur": "موسیٰ الجون",
       "gender": "male",
       "generation": 5,
@@ -13380,13 +13380,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Umdat al-Talib",
       "notes": "[Beta Research Extension] Ancestor of Sharifs of Mecca & Abdul Qadir Gilani.",
-      "slug": "musa-al-jawn-ibn-abdullah-beta-grade-b-5-h2"
+      "slug": "musa-al-jawn-ibn-abdullah-5-h2"
     },
     "G14_GILANI": {
       "uid": "G14_GILANI",
       "isCanonical": true,
       "lineageId": "14.H2",
-      "name": "Shaykh Abdul Qadir al-Jilani (1077–1166 CE) [Beta · Grade A]",
+      "name": "Shaykh Abdul Qadir al-Jilani (1077–1166 CE)",
       "ur": "شیخ عبد القادر جیلانی",
       "gender": "male",
       "generation": 14,
@@ -13397,13 +13397,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Classical Biographical Dictionaries",
       "notes": "[Beta Research Extension] 1077–1166 CE, Baghdad. Founder of Qadiriyyah order; progenitor of Gilani/Jilani Sayyids (intervening Hasani generations).",
-      "slug": "shaykh-abdul-qadir-al-jilani-1077-1166-ce-beta-grade-a-14-h2"
+      "slug": "shaykh-abdul-qadir-al-jilani-1077-1166-ce-14-h2"
     },
     "G16_QATADAH": {
       "uid": "G16_QATADAH",
       "isCanonical": true,
       "lineageId": "16.H2",
-      "name": "Qatadah ibn Idris (Sharifs of Mecca, d. 1220 CE) [Beta · Grade A]",
+      "name": "Qatadah ibn Idris (Sharifs of Mecca, d. 1220 CE)",
       "ur": "قتادہ بن ادریس (شریف مکہ)",
       "gender": "male",
       "generation": 16,
@@ -13414,13 +13414,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Meccan Chronicles & Wikidata",
       "notes": "[Beta Research Extension] d. 1220 CE. Founder of the Banu Qatadah Sharifs of Mecca (Hashemite dynasty, intervening Hasani generations).",
-      "slug": "qatadah-ibn-idris-sharifs-of-mecca-d-1220-ce-beta-grade-a-16-h2"
+      "slug": "qatadah-ibn-idris-sharifs-of-mecca-d-1220-ce-16-h2"
     },
     "G19_MUSTALI": {
       "uid": "G19_MUSTALI",
       "isCanonical": true,
       "lineageId": "19.I2",
-      "name": "Al-Musta'li Billah (1074–1101 CE) [Beta · Grade A]",
+      "name": "Al-Musta'li Billah (1074–1101 CE)",
       "ur": "المستعلی باللہ",
       "gender": "male",
       "generation": 19,
@@ -13431,13 +13431,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Fatimid History & Wikidata",
       "notes": "[Beta Research Extension] 9th Fatimid Caliph; Mustali/Tayyibi Bohra line.",
-      "slug": "al-musta-li-billah-1074-1101-ce-beta-grade-a-19-i2"
+      "slug": "al-musta-li-billah-1074-1101-ce-19-i2"
     },
     "G20_AMIR": {
       "uid": "G20_AMIR",
       "isCanonical": true,
       "lineageId": "20.I2",
-      "name": "Al-Amir bi-Ahkam Allah (1096–1130 CE) [Beta · Grade A]",
+      "name": "Al-Amir bi-Ahkam Allah (1096–1130 CE)",
       "ur": "الآمر باحکام اللہ",
       "gender": "male",
       "generation": 20,
@@ -13448,13 +13448,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade A — Fatimid History",
       "notes": "[Beta Research Extension] 10th Fatimid Caliph.",
-      "slug": "al-amir-bi-ahkam-allah-1096-1130-ce-beta-grade-a-20-i2"
+      "slug": "al-amir-bi-ahkam-allah-1096-1130-ce-20-i2"
     },
     "G21_TAYYIB": {
       "uid": "G21_TAYYIB",
       "isCanonical": true,
       "lineageId": "21.I2",
-      "name": "Al-Tayyib Abi'l-Qasim (21st Tayyibi Imam) [Beta · Grade B]",
+      "name": "Al-Tayyib Abi'l-Qasim (21st Tayyibi Imam)",
       "ur": "الطیب ابو القاسم",
       "gender": "male",
       "generation": 21,
@@ -13465,13 +13465,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Tayyibi / Bohra Tradition",
       "notes": "[Beta Research Extension] 21st Tayyibi Ismaili Imam; followed by Dai al-Mutlaq (Dawoodi/Sulaymani Bohra).",
-      "slug": "al-tayyib-abi-l-qasim-21st-tayyibi-imam-beta-grade-b-21-i2"
+      "slug": "al-tayyib-abi-l-qasim-21st-tayyibi-imam-21-i2"
     },
     "G22_JUFRI": {
       "uid": "G22_JUFRI",
       "isCanonical": true,
       "lineageId": "22.U2",
-      "name": "Abu Bakr al-Jufri (Al-Jufri / Al-Jifri Clan) [Beta · Grade B]",
+      "name": "Abu Bakr al-Jufri (Al-Jufri / Al-Jifri Clan)",
       "ur": "ابو بکر الجفری",
       "gender": "male",
       "generation": 22,
@@ -13482,13 +13482,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Ba Alawi Ansab",
       "notes": "[Beta Research Extension] Progenitor of the Al-Jufri / Al-Jifri clan (e.g. Habib Ali al-Jifri).",
-      "slug": "abu-bakr-al-jufri-al-jufri-al-jifri-clan-beta-grade-b-22-u2"
+      "slug": "abu-bakr-al-jufri-al-jufri-al-jifri-clan-22-u2"
     },
     "G28_ATTAS": {
       "uid": "G28_ATTAS",
       "isCanonical": true,
       "lineageId": "28.U2",
-      "name": "Umar ibn Abdurrahman al-Attas (1584–1661 CE) [Beta · Grade B]",
+      "name": "Umar ibn Abdurrahman al-Attas (1584–1661 CE)",
       "ur": "عمر بن عبد الرحمن العطاس",
       "gender": "male",
       "generation": 28,
@@ -13499,13 +13499,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Ba Alawi Historiography",
       "notes": "[Beta Research Extension] Progenitor of the Al-Attas clan (e.g. Syed Muhammad Naquib al-Attas).",
-      "slug": "umar-ibn-abdurrahman-al-attas-1584-1661-ce-beta-grade-b-28-u2"
+      "slug": "umar-ibn-abdurrahman-al-attas-1584-1661-ce-28-u2"
     },
     "G20_AZMATKHAN": {
       "uid": "G20_AZMATKHAN",
       "isCanonical": true,
       "lineageId": "20.U3",
-      "name": "Abdul Malik Azmatkhan (Wali Songo Ancestor) [Beta · Grade B]",
+      "name": "Abdul Malik Azmatkhan (Wali Songo Ancestor)",
       "ur": "عبد الملک عظمت خان",
       "gender": "male",
       "generation": 20,
@@ -13516,13 +13516,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Southeast Asian Islamic Chronicles",
       "notes": "[Beta Research Extension] Uncle of al-Faqih al-Muqaddam; ancestor of the Wali Songo (Sunan Ampel 1401–1481 & Sunan Gunung Jati 1448–1568) in Java, Indonesia.",
-      "slug": "abdul-malik-azmatkhan-wali-songo-ancestor-beta-grade-b-20-u3"
+      "slug": "abdul-malik-azmatkhan-wali-songo-ancestor-20-u3"
     },
     "G20_SHAH_WILAYAT": {
       "uid": "G20_SHAH_WILAYAT",
       "isCanonical": true,
       "lineageId": "20.R3",
-      "name": "Syed Sharfuddin Shah Wilayat (Amroha, c. 1270–1381 CE) [Beta · Grade B]",
+      "name": "Syed Sharfuddin Shah Wilayat (Amroha, c. 1270–1381 CE)",
       "ur": "سید شرف الدین شاہ ولایت امروہوی",
       "gender": "male",
       "generation": 20,
@@ -13533,13 +13533,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Tareeq Sadaat-e-Amroha (1934)",
       "notes": "[Beta Research Extension] Settled in Amroha; progenitor of Amroha's Naqvi al-Wasiti Sadat (intervening Wasit/Sabzevar generations).",
-      "slug": "syed-sharfuddin-shah-wilayat-amroha-c-1270-1381-ce-beta-grade-b-20-r3"
+      "slug": "syed-sharfuddin-shah-wilayat-amroha-c-1270-1381-ce-20-r3"
     },
     "G21_MIR_ALI_BAZURG": {
       "uid": "G21_MIR_ALI_BAZURG",
       "isCanonical": true,
       "lineageId": "21.R3",
-      "name": "Qazi Syed Mir Ali Bazurg (1st Qazi of Amroha) [Beta · Grade B]",
+      "name": "Qazi Syed Mir Ali Bazurg (1st Qazi of Amroha)",
       "ur": "قاضی سید میر علی بزرگ",
       "gender": "male",
       "generation": 21,
@@ -13550,13 +13550,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Tareeq Sadaat-e-Amroha (1934)",
       "notes": "[Beta Research Extension] Eldest son of Shah Wilayat; appointed Qazi of Amroha by the Sultan of Delhi.",
-      "slug": "qazi-syed-mir-ali-bazurg-1st-qazi-of-amroha-beta-grade-b-21-r3"
+      "slug": "qazi-syed-mir-ali-bazurg-1st-qazi-of-amroha-21-r3"
     },
     "G7_D_QASIM": {
       "uid": "G7_D_QASIM",
       "isCanonical": true,
       "lineageId": "7.D1",
-      "name": "Al-Qasim ibn Muhammad al-Dibaj [Beta · Grade B]",
+      "name": "Al-Qasim ibn Muhammad al-Dibaj",
       "ur": "القاسم بن محمد الدیباج",
       "gender": "male",
       "generation": 7,
@@ -13567,13 +13567,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Umdat al-Talib",
       "notes": "[Beta Research Extension] Documented son of Muhammad al-Dibaj in Umdat al-Talib.",
-      "slug": "al-qasim-ibn-muhammad-al-dibaj-beta-grade-b-7-d1"
+      "slug": "al-qasim-ibn-muhammad-al-dibaj-7-d1"
     },
     "G7_D_ALI": {
       "uid": "G7_D_ALI",
       "isCanonical": true,
       "lineageId": "7.D2",
-      "name": "Ali ibn Muhammad al-Dibaj [Beta · Grade B]",
+      "name": "Ali ibn Muhammad al-Dibaj",
       "ur": "علی بن محمد الدیباج",
       "gender": "male",
       "generation": 7,
@@ -13584,13 +13584,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Umdat al-Talib",
       "notes": "[Beta Research Extension] Documented son of Muhammad al-Dibaj in Umdat al-Talib.",
-      "slug": "ali-ibn-muhammad-al-dibaj-beta-grade-b-7-d2"
+      "slug": "ali-ibn-muhammad-al-dibaj-7-d2"
     },
     "G7_D_YAHYA": {
       "uid": "G7_D_YAHYA",
       "isCanonical": true,
       "lineageId": "7.D3",
-      "name": "Yahya ibn Muhammad al-Dibaj [Beta · Grade B]",
+      "name": "Yahya ibn Muhammad al-Dibaj",
       "ur": "یحییٰ بن محمد الدیباج",
       "gender": "male",
       "generation": 7,
@@ -13601,13 +13601,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Umdat al-Talib",
       "notes": "[Beta Research Extension] Documented son of Muhammad al-Dibaj in Umdat al-Talib.",
-      "slug": "yahya-ibn-muhammad-al-dibaj-beta-grade-b-7-d3"
+      "slug": "yahya-ibn-muhammad-al-dibaj-7-d3"
     },
     "G7_Q_JAFAR": {
       "uid": "G7_Q_JAFAR",
       "isCanonical": true,
       "lineageId": "7.Q1",
-      "name": "Jafar ibn Ishaq al-Mutamin [Beta · Grade B]",
+      "name": "Jafar ibn Ishaq al-Mutamin",
       "ur": "جعفر بن اسحاق المؤتمن",
       "gender": "male",
       "generation": 7,
@@ -13618,13 +13618,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Umdat al-Talib",
       "notes": "[Beta Research Extension] Documented son of Ishaq al-Mutamin in Umdat al-Talib.",
-      "slug": "jafar-ibn-ishaq-al-mutamin-beta-grade-b-7-q1"
+      "slug": "jafar-ibn-ishaq-al-mutamin-7-q1"
     },
     "G7_Q_QASIM": {
       "uid": "G7_Q_QASIM",
       "isCanonical": true,
       "lineageId": "7.Q2",
-      "name": "Al-Qasim ibn Ishaq al-Mutamin [Beta · Grade B]",
+      "name": "Al-Qasim ibn Ishaq al-Mutamin",
       "ur": "القاسم بن اسحاق المؤتمن",
       "gender": "male",
       "generation": 7,
@@ -13635,13 +13635,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Umdat al-Talib",
       "notes": "[Beta Research Extension] Documented son of Ishaq al-Mutamin in Umdat al-Talib.",
-      "slug": "al-qasim-ibn-ishaq-al-mutamin-beta-grade-b-7-q2"
+      "slug": "al-qasim-ibn-ishaq-al-mutamin-7-q2"
     },
     "G7_AWK_COL": {
       "uid": "G7_AWK_COL",
       "isCanonical": true,
       "lineageId": "7.K2",
-      "name": "Syed Abdullah al-Awkalani — Umdat al-Talib & Katkoi Kazmi Parallels [Beta]",
+      "name": "Syed Abdullah al-Awkalani — Umdat al-Talib & Katkoi Kazmi Parallels",
       "ur": "سید عبد اللہ العوكلاني — شواہد عمدة الطالب و کاظمی امروہہ",
       "gender": "male",
       "generation": 7,
@@ -13652,13 +13652,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B/F — Umdat al-Talib & Shajrat-e-Sadat-e-Amroha (1960)",
       "notes": "[Beta Reference Branch] Parallel to canonical G7 (Syed Abdullah). Shows (1) Umdat al-Talib's documented sons Musa & Muhammad, and (2) the separate Katkoi Amroha Kazmi line from the 1960 Karachi book (pp. 155–156).",
-      "slug": "syed-abdullah-al-awkalani-umdat-al-talib-katkoi-kazmi-parallels-beta-7-k2"
+      "slug": "syed-abdullah-al-awkalani-umdat-al-talib-katkoi-kazmi-parallels-7-k2"
     },
     "G8_AWK_MUSA": {
       "uid": "G8_AWK_MUSA",
       "isCanonical": true,
       "lineageId": "8.AW1",
-      "name": "Musa ibn Abdullah al-Awkalani [Beta · Grade B]",
+      "name": "Musa ibn Abdullah al-Awkalani",
       "ur": "موسیٰ بن عبد اللہ العوكلاني",
       "gender": "male",
       "generation": 8,
@@ -13669,13 +13669,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Umdat al-Talib & Sirr al-Silsila",
       "notes": "[Beta Reference] Nisibin, Iraq. Umdat al-Talib & Abu Nasr al-Bukhari state Abdullah al-Awkalani's surviving progeny continued primarily through Musa.",
-      "slug": "musa-ibn-abdullah-al-awkalani-beta-grade-b-8-aw1"
+      "slug": "musa-ibn-abdullah-al-awkalani-8-aw1"
     },
     "G9_AWK_MUH_M": {
       "uid": "G9_AWK_MUH_M",
       "isCanonical": true,
       "lineageId": "9.AW1",
-      "name": "Muhammad ibn Musa al-Awkalani [Beta · Grade B]",
+      "name": "Muhammad ibn Musa al-Awkalani",
       "ur": "محمد بن موسیٰ العوكلاني",
       "gender": "male",
       "generation": 9,
@@ -13686,13 +13686,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Umdat al-Talib",
       "notes": "[Beta Reference] Nisibin, Iraq. Father of Jafar al-Aswad (Zanqah).",
-      "slug": "muhammad-ibn-musa-al-awkalani-beta-grade-b-9-aw1"
+      "slug": "muhammad-ibn-musa-al-awkalani-9-aw1"
     },
     "G10_ZANQAH": {
       "uid": "G10_ZANQAH",
       "isCanonical": true,
       "lineageId": "10.AW1",
-      "name": "Jafar al-Aswad (Zanqah) ibn Muhammad [Beta · Grade B]",
+      "name": "Jafar al-Aswad (Zanqah) ibn Muhammad",
       "ur": "جعفر الاسود (زنقاح)",
       "gender": "male",
       "generation": 10,
@@ -13703,13 +13703,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Umdat al-Talib",
       "notes": "[Beta Reference] Progenitor of Banu Zanqah & Ibn al-Umariyya (Umdat al-Talib).",
-      "slug": "jafar-al-aswad-zanqah-ibn-muhammad-beta-grade-b-10-aw1"
+      "slug": "jafar-al-aswad-zanqah-ibn-muhammad-10-aw1"
     },
     "G8_AWK_MUH": {
       "uid": "G8_AWK_MUH",
       "isCanonical": true,
       "lineageId": "8.AW2",
-      "name": "Muhammad ibn Abdullah al-Awkalani [Beta · Grade B]",
+      "name": "Muhammad ibn Abdullah al-Awkalani",
       "ur": "محمد بن عبد اللہ العوكلاني",
       "gender": "male",
       "generation": 8,
@@ -13720,13 +13720,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Umdat al-Talib & al-Majdi",
       "notes": "[Beta Reference] Second documented son of Abdullah al-Awkalani; descendant line in Ramla (al-Umari).",
-      "slug": "muhammad-ibn-abdullah-al-awkalani-beta-grade-b-8-aw2"
+      "slug": "muhammad-ibn-abdullah-al-awkalani-8-aw2"
     },
     "G8_KATKOI_JAFAR": {
       "uid": "G8_KATKOI_JAFAR",
       "isCanonical": true,
       "lineageId": "8.KZ",
-      "name": "Syed Jafar (Katkoi Amroha Kazmi line) [Beta · Grade C]",
+      "name": "Syed Jafar (Katkoi Amroha Kazmi line)",
       "ur": "سید جعفر (سادات کاظمی امروہہ)",
       "gender": "male",
       "generation": 8,
@@ -13737,13 +13737,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade C — Shajrat-e-Sadat-e-Amroha (1960, p. 155)",
       "notes": "[Beta Reference — Separate Amroha Kazmi Family] Listed at Gen 8 after Abdullah in the Katkoi Amroha Kazmi shajra (distinct from canonical G8 Syed Hamam).",
-      "slug": "syed-jafar-katkoi-amroha-kazmi-line-beta-grade-c-8-kz"
+      "slug": "syed-jafar-katkoi-amroha-kazmi-line-8-kz"
     },
     "G22_MIR_DOST": {
       "uid": "G22_MIR_DOST",
       "isCanonical": true,
       "lineageId": "22.KZ",
-      "name": "Mir Dost Marvi (Humayun Era) [Beta · Grade C]",
+      "name": "Mir Dost Marvi (Humayun Era)",
       "ur": "میر دوست مروی",
       "gender": "male",
       "generation": 22,
@@ -13754,13 +13754,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade C — Shajrat-e-Sadat-e-Amroha (1960, p. 155)",
       "notes": "[Beta Reference] Came to India with Emperor Humayun (1530–1556 CE); intervening Katkoi Kazmi generations in 1960 book.",
-      "slug": "mir-dost-marvi-humayun-era-beta-grade-c-22-kz"
+      "slug": "mir-dost-marvi-humayun-era-22-kz"
     },
     "G23_KHWAJA_HUSAIN": {
       "uid": "G23_KHWAJA_HUSAIN",
       "isCanonical": true,
       "lineageId": "23.KZ",
-      "name": "Khwaja Husain (Akbar Era, 994 AH Farman) [Beta · Grade C]",
+      "name": "Khwaja Husain (Akbar Era, 994 AH Farman)",
       "ur": "خواجہ حسین",
       "gender": "male",
       "generation": 23,
@@ -13771,13 +13771,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade C — Shajrat-e-Sadat-e-Amroha (1960, p. 155)",
       "notes": "[Beta Reference] 994 AH Mughal farman cited in 1960 book (p. 155).",
-      "slug": "khwaja-husain-akbar-era-994-ah-farman-beta-grade-c-23-kz"
+      "slug": "khwaja-husain-akbar-era-994-ah-farman-23-kz"
     },
     "G34_MIR_ASHRAF": {
       "uid": "G34_MIR_ASHRAF",
       "isCanonical": true,
       "lineageId": "34.KZ",
-      "name": "Mir Muhammad Ashraf (Katkoi, Amroha) [Beta · Grade C]",
+      "name": "Mir Muhammad Ashraf (Katkoi, Amroha)",
       "ur": "میر محمد اشرف (کٹکوئی امروہہ)",
       "gender": "male",
       "generation": 34,
@@ -13788,13 +13788,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade C — Shajrat-e-Sadat-e-Amroha (1960, p. 155)",
       "notes": "[Beta Reference] Settled in Amroha during the reign of Muhammad Shah (18th c.); intervening generations in 1960 book.",
-      "slug": "mir-muhammad-ashraf-katkoi-amroha-beta-grade-c-34-kz"
+      "slug": "mir-muhammad-ashraf-katkoi-amroha-34-kz"
     },
     "G6_CHILLA_RAJAH": {
       "uid": "G6_CHILLA_RAJAH",
       "isCanonical": true,
       "lineageId": "6.JF2",
-      "name": "Syed Rajah Ismail (Mohalla Chilla Amroha Jafri) [Beta · Grade F]",
+      "name": "Syed Rajah Ismail (Mohalla Chilla Amroha Jafri)",
       "ur": "سید راجہ اسماعیل (سادات جعفری محلہ چلہ امروہہ)",
       "gender": "male",
       "generation": 6,
@@ -13805,13 +13805,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade F — Shajrat-e-Sadat-e-Amroha (1960, p. 153 — Author Flagged)",
       "notes": "[Beta Reference — Separate Amroha Jafri Family] Listed in 1960 Karachi book (p. 153) under Imam Jafar Sadiq; the 1960 author Molvi Syed Basheer Hasan explicitly flagged unusual Indianized names (e.g. Rajah) in this chart.",
-      "slug": "syed-rajah-ismail-mohalla-chilla-amroha-jafri-beta-grade-f-6-jf2"
+      "slug": "syed-rajah-ismail-mohalla-chilla-amroha-jafri-6-jf2"
     },
     "G44_WAZIR_ALI": {
       "uid": "G44_WAZIR_ALI",
       "isCanonical": true,
       "lineageId": "44.JF2",
-      "name": "Syed Wazir Ali bin Syed Babar Ali (Mohalla Chilla, Amroha) [Beta · Grade C]",
+      "name": "Syed Wazir Ali bin Syed Babar Ali (Mohalla Chilla, Amroha)",
       "ur": "سید وزیر علی بن سید ببر علی",
       "gender": "male",
       "generation": 44,
@@ -13822,13 +13822,13 @@
       "sourcePages": [],
       "verificationStatus": "Grade C — Shajrat-e-Sadat-e-Amroha (1960, p. 153)",
       "notes": "[Beta Reference] Moved from Moradabad and settled in Mohalla Chilla, Amroha (intervening generations in 1960 book p. 153).",
-      "slug": "syed-wazir-ali-bin-syed-babar-ali-mohalla-chilla-amroha-beta-grade-c-44-jf2"
+      "slug": "syed-wazir-ali-bin-syed-babar-ali-mohalla-chilla-amroha-44-jf2"
     },
     "G2_ALI_ABDULLAH": {
       "uid": "G2_ALI_ABDULLAH",
       "isCanonical": true,
       "lineageId": "2.A",
-      "name": "Abdullah ibn Ali ibn Abi Talib (d. 680 CE) [Beta · Grade A]",
+      "name": "Abdullah ibn Ali ibn Abi Talib (d. 680 CE)",
       "ur": "عبداللہ بن علی",
       "gender": "male",
       "generation": 2,
@@ -13839,13 +13839,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Hazrat Ali & Umm al-Banin; martyred at Karbala (680 CE). Source: Wikipedia (Ali / Alids), Kitab al-Irshad.",
-      "slug": "abdullah-ibn-ali-ibn-abi-talib-d-680-ce-beta-grade-a-2-a"
+      "slug": "abdullah-ibn-ali-ibn-abi-talib-d-680-ce-2-a"
     },
     "G2_ALI_JAFAR": {
       "uid": "G2_ALI_JAFAR",
       "isCanonical": true,
       "lineageId": "2.A",
-      "name": "Ja'far ibn Ali ibn Abi Talib (d. 680 CE) [Beta · Grade A]",
+      "name": "Ja'far ibn Ali ibn Abi Talib (d. 680 CE)",
       "ur": "جعفر بن علی",
       "gender": "male",
       "generation": 2,
@@ -13856,13 +13856,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Hazrat Ali & Umm al-Banin; martyred at Karbala (680 CE). Source: Wikipedia (Ali / Alids), Kitab al-Irshad.",
-      "slug": "ja-far-ibn-ali-ibn-abi-talib-d-680-ce-beta-grade-a-2-a"
+      "slug": "ja-far-ibn-ali-ibn-abi-talib-d-680-ce-2-a"
     },
     "G2_ALI_UTHMAN": {
       "uid": "G2_ALI_UTHMAN",
       "isCanonical": true,
       "lineageId": "2.A",
-      "name": "Uthman ibn Ali ibn Abi Talib (d. 680 CE) [Beta · Grade A]",
+      "name": "Uthman ibn Ali ibn Abi Talib (d. 680 CE)",
       "ur": "عثمان بن علی",
       "gender": "male",
       "generation": 2,
@@ -13873,13 +13873,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Hazrat Ali & Umm al-Banin; martyred at Karbala (680 CE). Source: Wikipedia (Ali / Alids), Kitab al-Irshad.",
-      "slug": "uthman-ibn-ali-ibn-abi-talib-d-680-ce-beta-grade-a-2-a"
+      "slug": "uthman-ibn-ali-ibn-abi-talib-d-680-ce-2-a"
     },
     "G2_ALI_UBAYD": {
       "uid": "G2_ALI_UBAYD",
       "isCanonical": true,
       "lineageId": "2.A",
-      "name": "Ubayd Allah ibn Ali ibn Abi Talib [Beta · Grade A]",
+      "name": "Ubayd Allah ibn Ali ibn Abi Talib",
       "ur": "عبیداللہ بن علی",
       "gender": "male",
       "generation": 2,
@@ -13890,13 +13890,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Hazrat Ali & Layla bint Mas'ud. Source: Wikipedia (Ali / Alids).",
-      "slug": "ubayd-allah-ibn-ali-ibn-abi-talib-beta-grade-a-2-a"
+      "slug": "ubayd-allah-ibn-ali-ibn-abi-talib-2-a"
     },
     "G2_ALI_ABUBAKR": {
       "uid": "G2_ALI_ABUBAKR",
       "isCanonical": true,
       "lineageId": "2.A",
-      "name": "Abu Bakr ibn Ali ibn Abi Talib (d. 680 CE) [Beta · Grade A]",
+      "name": "Abu Bakr ibn Ali ibn Abi Talib (d. 680 CE)",
       "ur": "ابوبکر بن علی",
       "gender": "male",
       "generation": 2,
@@ -13907,13 +13907,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Hazrat Ali & Layla bint Mas'ud; martyred at Karbala (680 CE). Source: Wikipedia (Ali / Alids).",
-      "slug": "abu-bakr-ibn-ali-ibn-abi-talib-d-680-ce-beta-grade-a-2-a"
+      "slug": "abu-bakr-ibn-ali-ibn-abi-talib-d-680-ce-2-a"
     },
     "G2_ALI_UMAR": {
       "uid": "G2_ALI_UMAR",
       "isCanonical": true,
       "lineageId": "2.A",
-      "name": "Umar ibn Ali al-Atraf [Beta · Grade A]",
+      "name": "Umar ibn Ali al-Atraf",
       "ur": "عمر الاطرف بن علی",
       "gender": "male",
       "generation": 2,
@@ -13924,13 +13924,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Hazrat Ali & al-Sahba bint Rabi'ah. Source: Wikipedia (Ali / Alids).",
-      "slug": "umar-ibn-ali-al-atraf-beta-grade-a-2-a"
+      "slug": "umar-ibn-ali-al-atraf-2-a"
     },
     "G2_ALI_YAHYA": {
       "uid": "G2_ALI_YAHYA",
       "isCanonical": true,
       "lineageId": "2.A",
-      "name": "Yahya ibn Ali ibn Abi Talib [Beta · Grade A]",
+      "name": "Yahya ibn Ali ibn Abi Talib",
       "ur": "یحییٰ بن علی",
       "gender": "male",
       "generation": 2,
@@ -13941,13 +13941,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Hazrat Ali & Asma bint Umais. Source: Wikipedia (Ali / Alids).",
-      "slug": "yahya-ibn-ali-ibn-abi-talib-beta-grade-a-2-a"
+      "slug": "yahya-ibn-ali-ibn-abi-talib-2-a"
     },
     "G2_ALI_MUHAMMAD_ASGHAR": {
       "uid": "G2_ALI_MUHAMMAD_ASGHAR",
       "isCanonical": true,
       "lineageId": "2.A",
-      "name": "Muhammad al-Asghar ibn Ali [Beta · Grade A]",
+      "name": "Muhammad al-Asghar ibn Ali",
       "ur": "محمد الاصغر بن علی",
       "gender": "male",
       "generation": 2,
@@ -13958,13 +13958,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Hazrat Ali recorded in classical Ansab & Wikipedia (Ali).",
-      "slug": "muhammad-al-asghar-ibn-ali-beta-grade-a-2-a"
+      "slug": "muhammad-al-asghar-ibn-ali-2-a"
     },
     "G2_ALI_MUHSIN": {
       "uid": "G2_ALI_MUHSIN",
       "isCanonical": true,
       "lineageId": "2.A",
-      "name": "Muhsin ibn Ali [Beta · Grade A]",
+      "name": "Muhsin ibn Ali",
       "ur": "محسن بن علی",
       "gender": "male",
       "generation": 2,
@@ -13975,13 +13975,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Infant son of Hazrat Ali & Fatimah bint Muhammad. Source: Wikipedia (Ali).",
-      "slug": "muhsin-ibn-ali-beta-grade-a-2-a"
+      "slug": "muhsin-ibn-ali-2-a"
     },
     "G2_ALI_ZAYNAB": {
       "uid": "G2_ALI_ZAYNAB",
       "isCanonical": true,
       "lineageId": "2.A",
-      "name": "Sayyidah Zaynab bint Ali (626–682 CE) [Beta · Grade A]",
+      "name": "Sayyidah Zaynab bint Ali (626–682 CE)",
       "ur": "زینب بنت علی",
       "gender": "female",
       "generation": 2,
@@ -13992,13 +13992,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Daughter of Hazrat Ali & Fatimah bint Muhammad; heroine of Karbala. Source: Wikipedia (Zaynab bint Ali).",
-      "slug": "sayyidah-zaynab-bint-ali-626-682-ce-beta-grade-a-2-a"
+      "slug": "sayyidah-zaynab-bint-ali-626-682-ce-2-a"
     },
     "G2_ALI_KULTHUM": {
       "uid": "G2_ALI_KULTHUM",
       "isCanonical": true,
       "lineageId": "2.A",
-      "name": "Umm Kulthum bint Ali [Beta · Grade A]",
+      "name": "Umm Kulthum bint Ali",
       "ur": "ام کلثوم بنت علی",
       "gender": "female",
       "generation": 2,
@@ -14009,13 +14009,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Daughter of Hazrat Ali & Fatimah bint Muhammad. Source: Wikipedia (Umm Kulthum bint Ali).",
-      "slug": "umm-kulthum-bint-ali-beta-grade-a-2-a"
+      "slug": "umm-kulthum-bint-ali-2-a"
     },
     "G3_HASAN_ZAYD": {
       "uid": "G3_HASAN_ZAYD",
       "isCanonical": true,
       "lineageId": "3.H",
-      "name": "Zayd ibn Hasan (d. c. 738 CE) [Beta · Grade A]",
+      "name": "Zayd ibn Hasan (d. c. 738 CE)",
       "ur": "زید بن حسن",
       "gender": "male",
       "generation": 3,
@@ -14026,13 +14026,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Prominent son of Imam Hasan ibn Ali; ancestor of Hasanid governor line. Source: Wikipedia (Hasan ibn Ali).",
-      "slug": "zayd-ibn-hasan-d-c-738-ce-beta-grade-a-3-h"
+      "slug": "zayd-ibn-hasan-d-c-738-ce-3-h"
     },
     "G3_HASAN_QASIM": {
       "uid": "G3_HASAN_QASIM",
       "isCanonical": true,
       "lineageId": "3.H",
-      "name": "Qasim ibn Hasan (666–680 CE) [Beta · Grade A]",
+      "name": "Qasim ibn Hasan (666–680 CE)",
       "ur": "قاسم بن حسن",
       "gender": "male",
       "generation": 3,
@@ -14043,13 +14043,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Hasan ibn Ali; martyred at Karbala (680 CE). Source: Wikipedia (Qasim ibn Hasan).",
-      "slug": "qasim-ibn-hasan-666-680-ce-beta-grade-a-3-h"
+      "slug": "qasim-ibn-hasan-666-680-ce-3-h"
     },
     "G3_HASAN_ABUBAKR": {
       "uid": "G3_HASAN_ABUBAKR",
       "isCanonical": true,
       "lineageId": "3.H",
-      "name": "Abu Bakr ibn Hasan (d. 680 CE) [Beta · Grade A]",
+      "name": "Abu Bakr ibn Hasan (d. 680 CE)",
       "ur": "ابوبکر بن حسن",
       "gender": "male",
       "generation": 3,
@@ -14060,13 +14060,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Hasan ibn Ali; martyred at Karbala. Source: Wikipedia (Hasan ibn Ali).",
-      "slug": "abu-bakr-ibn-hasan-d-680-ce-beta-grade-a-3-h"
+      "slug": "abu-bakr-ibn-hasan-d-680-ce-3-h"
     },
     "G3_HASAN_ABDULLAH": {
       "uid": "G3_HASAN_ABDULLAH",
       "isCanonical": true,
       "lineageId": "3.H",
-      "name": "Abdullah ibn Hasan (d. 680 CE) [Beta · Grade A]",
+      "name": "Abdullah ibn Hasan (d. 680 CE)",
       "ur": "عبداللہ بن حسن",
       "gender": "male",
       "generation": 3,
@@ -14077,13 +14077,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Hasan ibn Ali; martyred at Karbala. Source: Wikipedia (Hasan ibn Ali).",
-      "slug": "abdullah-ibn-hasan-d-680-ce-beta-grade-a-3-h"
+      "slug": "abdullah-ibn-hasan-d-680-ce-3-h"
     },
     "G3_HASAN_AMR": {
       "uid": "G3_HASAN_AMR",
       "isCanonical": true,
       "lineageId": "3.H",
-      "name": "Amr ibn Hasan [Beta · Grade A]",
+      "name": "Amr ibn Hasan",
       "ur": "عمرو بن حسن",
       "gender": "male",
       "generation": 3,
@@ -14094,13 +14094,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Hasan ibn Ali recorded in Kitab al-Irshad & Wikipedia.",
-      "slug": "amr-ibn-hasan-beta-grade-a-3-h"
+      "slug": "amr-ibn-hasan-3-h"
     },
     "G3_HASAN_TALHA": {
       "uid": "G3_HASAN_TALHA",
       "isCanonical": true,
       "lineageId": "3.H",
-      "name": "Talha ibn Hasan [Beta · Grade A]",
+      "name": "Talha ibn Hasan",
       "ur": "طلحہ بن حسن",
       "gender": "male",
       "generation": 3,
@@ -14111,13 +14111,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Hasan ibn Ali recorded in Kitab al-Irshad & Wikipedia.",
-      "slug": "talha-ibn-hasan-beta-grade-a-3-h"
+      "slug": "talha-ibn-hasan-3-h"
     },
     "G3_HASAN_UMM_HUSAYN": {
       "uid": "G3_HASAN_UMM_HUSAYN",
       "isCanonical": true,
       "lineageId": "3.H",
-      "name": "Umm al-Husayn bint Hasan [Beta · Grade A]",
+      "name": "Umm al-Husayn bint Hasan",
       "ur": "ام الحسین بنت حسن",
       "gender": "female",
       "generation": 3,
@@ -14128,13 +14128,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Daughter of Imam Hasan ibn Ali. Source: Wikipedia (Hasan ibn Ali).",
-      "slug": "umm-al-husayn-bint-hasan-beta-grade-a-3-h"
+      "slug": "umm-al-husayn-bint-hasan-3-h"
     },
     "G4_HASAN_IBN_ZAYD": {
       "uid": "G4_HASAN_IBN_ZAYD",
       "isCanonical": true,
       "lineageId": "4.H",
-      "name": "Hasan ibn Zayd ibn Hasan (d. 784 CE) [Beta · Grade A]",
+      "name": "Hasan ibn Zayd ibn Hasan (d. 784 CE)",
       "ur": "حسن بن زید بن حسن",
       "gender": "male",
       "generation": 4,
@@ -14145,13 +14145,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Abbasid Governor of Medina; son of Zayd ibn Hasan. Source: Wikipedia (Hasan ibn Zayd).",
-      "slug": "hasan-ibn-zayd-ibn-hasan-d-784-ce-beta-grade-a-4-h"
+      "slug": "hasan-ibn-zayd-ibn-hasan-d-784-ce-4-h"
     },
     "G4_HASAN_MUTHALLATH": {
       "uid": "G4_HASAN_MUTHALLATH",
       "isCanonical": true,
       "lineageId": "4.H",
-      "name": "Hasan al-Muthallath ibn Hasan al-Muthanna [Beta · Grade A]",
+      "name": "Hasan al-Muthallath ibn Hasan al-Muthanna",
       "ur": "حسن مثلث",
       "gender": "male",
       "generation": 4,
@@ -14162,13 +14162,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Hasan al-Muthanna & Fatimah bint al-Husayn. Source: Wikipedia (Hasan al-Muthanna).",
-      "slug": "hasan-al-muthallath-ibn-hasan-al-muthanna-beta-grade-a-4-h"
+      "slug": "hasan-al-muthallath-ibn-hasan-al-muthanna-4-h"
     },
     "G4_IBRAHIM_GHAMR": {
       "uid": "G4_IBRAHIM_GHAMR",
       "isCanonical": true,
       "lineageId": "4.H",
-      "name": "Ibrahim al-Ghamr ibn Hasan al-Muthanna [Beta · Grade A]",
+      "name": "Ibrahim al-Ghamr ibn Hasan al-Muthanna",
       "ur": "ابراہیم الغمر",
       "gender": "male",
       "generation": 4,
@@ -14179,13 +14179,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Hasan al-Muthanna & Fatimah bint al-Husayn. Source: Wikipedia (Hasan al-Muthanna).",
-      "slug": "ibrahim-al-ghamr-ibn-hasan-al-muthanna-beta-grade-a-4-h"
+      "slug": "ibrahim-al-ghamr-ibn-hasan-al-muthanna-4-h"
     },
     "G2_HUSAYN_COL": {
       "uid": "G2_HUSAYN_COL",
       "isCanonical": true,
       "lineageId": "2.HS",
-      "name": "Hazrat Imam Hussain (RA) — Other Children [Beta · Grade A]",
+      "name": "Hazrat Imam Hussain (RA) — Other Children",
       "ur": "امام حسین — دیگر اولاد",
       "gender": "male",
       "generation": 2,
@@ -14196,13 +14196,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Research hub linking documented sons & daughters of Imam Hussain (RA) alongside Imam Zainul Abidin (RA). Source: Wikipedia (Husayn ibn Ali).",
-      "slug": "hazrat-imam-hussain-ra-other-children-beta-grade-a-2-hs"
+      "slug": "hazrat-imam-hussain-ra-other-children-2-hs"
     },
     "G3_ALI_AKBAR": {
       "uid": "G3_ALI_AKBAR",
       "isCanonical": true,
       "lineageId": "3.HS",
-      "name": "Ali al-Akbar ibn Husayn (d. 680 CE) [Beta · Grade A]",
+      "name": "Ali al-Akbar ibn Husayn (d. 680 CE)",
       "ur": "علی اکبر بن حسین",
       "gender": "male",
       "generation": 3,
@@ -14213,13 +14213,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Eldest son of Imam Husayn; martyred at Karbala (680 CE). Source: Wikipedia (Ali al-Akbar ibn Husayn).",
-      "slug": "ali-al-akbar-ibn-husayn-d-680-ce-beta-grade-a-3-hs"
+      "slug": "ali-al-akbar-ibn-husayn-d-680-ce-3-hs"
     },
     "G3_ALI_ASGHAR": {
       "uid": "G3_ALI_ASGHAR",
       "isCanonical": true,
       "lineageId": "3.HS",
-      "name": "Ali al-Asghar (Abdullah) ibn Husayn (680 CE) [Beta · Grade A]",
+      "name": "Ali al-Asghar (Abdullah) ibn Husayn (680 CE)",
       "ur": "علی اصغر بن حسین",
       "gender": "male",
       "generation": 3,
@@ -14230,13 +14230,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Infant son of Imam Husayn; martyred at Karbala (680 CE). Source: Wikipedia (Ali al-Asghar ibn Husayn).",
-      "slug": "ali-al-asghar-abdullah-ibn-husayn-680-ce-beta-grade-a-3-hs"
+      "slug": "ali-al-asghar-abdullah-ibn-husayn-680-ce-3-hs"
     },
     "G3_SAKINA": {
       "uid": "G3_SAKINA",
       "isCanonical": true,
       "lineageId": "3.HS",
-      "name": "Sakina (Sukayna) bint Husayn (d. 735 CE) [Beta · Grade A]",
+      "name": "Sakina (Sukayna) bint Husayn (d. 735 CE)",
       "ur": "سکینہ بنت حسین",
       "gender": "female",
       "generation": 3,
@@ -14247,13 +14247,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Daughter of Imam Husayn ibn Ali. Source: Wikipedia (Sukayna bint Husayn).",
-      "slug": "sakina-sukayna-bint-husayn-d-735-ce-beta-grade-a-3-hs"
+      "slug": "sakina-sukayna-bint-husayn-d-735-ce-3-hs"
     },
     "G3_FATIMA_SUGHRA": {
       "uid": "G3_FATIMA_SUGHRA",
       "isCanonical": true,
       "lineageId": "3.HS",
-      "name": "Fatimah al-Sughra bint Husayn [Beta · Grade A]",
+      "name": "Fatimah al-Sughra bint Husayn",
       "ur": "فاطمہ صغریٰ بنت حسین",
       "gender": "female",
       "generation": 3,
@@ -14264,13 +14264,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Daughter of Imam Husayn ibn Ali. Source: Wikipedia (Husayn ibn Ali).",
-      "slug": "fatimah-al-sughra-bint-husayn-beta-grade-a-3-hs"
+      "slug": "fatimah-al-sughra-bint-husayn-3-hs"
     },
     "G3_RUQAYYA": {
       "uid": "G3_RUQAYYA",
       "isCanonical": true,
       "lineageId": "3.HS",
-      "name": "Ruqayya bint Husayn [Beta · Grade A]",
+      "name": "Ruqayya bint Husayn",
       "ur": "رقیہ بنت حسین",
       "gender": "female",
       "generation": 3,
@@ -14281,13 +14281,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Daughter of Imam Husayn ibn Ali. Source: Wikipedia (Husayn ibn Ali).",
-      "slug": "ruqayya-bint-husayn-beta-grade-a-3-hs"
+      "slug": "ruqayya-bint-husayn-3-hs"
     },
     "G3_JAFAR_HUSAYN": {
       "uid": "G3_JAFAR_HUSAYN",
       "isCanonical": true,
       "lineageId": "3.HS",
-      "name": "Ja'far ibn Husayn [Beta · Grade A]",
+      "name": "Ja'far ibn Husayn",
       "ur": "جعفر بن حسین",
       "gender": "male",
       "generation": 3,
@@ -14298,13 +14298,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Husayn ibn Ali. Source: Wikipedia (Husayn ibn Ali).",
-      "slug": "ja-far-ibn-husayn-beta-grade-a-3-hs"
+      "slug": "ja-far-ibn-husayn-3-hs"
     },
     "G3_ZAYN_COL": {
       "uid": "G3_ZAYN_COL",
       "isCanonical": true,
       "lineageId": "3.Z",
-      "name": "Imam Zainul Abidin (RA) — Other Children [Beta · Grade A]",
+      "name": "Imam Zainul Abidin (RA) — Other Children",
       "ur": "امام زین العابدین — دیگر اولاد",
       "gender": "male",
       "generation": 3,
@@ -14315,13 +14315,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Research hub linking documented children of Imam Zainul Abidin (RA), including Zayd ibn Ali (Zaydiyyah). Source: Wikipedia (Zayn al-Abidin).",
-      "slug": "imam-zainul-abidin-ra-other-children-beta-grade-a-3-z"
+      "slug": "imam-zainul-abidin-ra-other-children-3-z"
     },
     "G4_ZAYD_ALI": {
       "uid": "G4_ZAYD_ALI",
       "isCanonical": true,
       "lineageId": "4.Z",
-      "name": "Zayd ibn Ali (695–740 CE) [Beta · Grade A]",
+      "name": "Zayd ibn Ali (695–740 CE)",
       "ur": "زید بن علی",
       "gender": "male",
       "generation": 4,
@@ -14332,13 +14332,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Zainul Abidin; eponymous founder of the Zaydiyyah branch. Source: Wikipedia (Zayd ibn Ali).",
-      "slug": "zayd-ibn-ali-695-740-ce-beta-grade-a-4-z"
+      "slug": "zayd-ibn-ali-695-740-ce-4-z"
     },
     "G4_UMAR_ASHRAF": {
       "uid": "G4_UMAR_ASHRAF",
       "isCanonical": true,
       "lineageId": "4.Z",
-      "name": "Umar al-Ashraf ibn Ali [Beta · Grade A]",
+      "name": "Umar al-Ashraf ibn Ali",
       "ur": "عمر الاشرف بن علی",
       "gender": "male",
       "generation": 4,
@@ -14349,13 +14349,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Zainul Abidin. Source: Wikipedia (Zayn al-Abidin).",
-      "slug": "umar-al-ashraf-ibn-ali-beta-grade-a-4-z"
+      "slug": "umar-al-ashraf-ibn-ali-4-z"
     },
     "G4_ABDULLAH_BAHIR": {
       "uid": "G4_ABDULLAH_BAHIR",
       "isCanonical": true,
       "lineageId": "4.Z",
-      "name": "Abdullah al-Bahir ibn Ali [Beta · Grade A]",
+      "name": "Abdullah al-Bahir ibn Ali",
       "ur": "عبداللہ الباہر بن علی",
       "gender": "male",
       "generation": 4,
@@ -14366,13 +14366,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Zainul Abidin. Source: Wikipedia (Zayn al-Abidin).",
-      "slug": "abdullah-al-bahir-ibn-ali-beta-grade-a-4-z"
+      "slug": "abdullah-al-bahir-ibn-ali-4-z"
     },
     "G4_HUSAYN_ASGHAR": {
       "uid": "G4_HUSAYN_ASGHAR",
       "isCanonical": true,
       "lineageId": "4.Z",
-      "name": "Al-Husayn al-Asghar ibn Ali [Beta · Grade A]",
+      "name": "Al-Husayn al-Asghar ibn Ali",
       "ur": "حسین الاصغر بن علی",
       "gender": "male",
       "generation": 4,
@@ -14383,13 +14383,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Zainul Abidin. Source: Wikipedia (Zayn al-Abidin).",
-      "slug": "al-husayn-al-asghar-ibn-ali-beta-grade-a-4-z"
+      "slug": "al-husayn-al-asghar-ibn-ali-4-z"
     },
     "G4_KHADIJAH_ZAYN": {
       "uid": "G4_KHADIJAH_ZAYN",
       "isCanonical": true,
       "lineageId": "4.Z",
-      "name": "Khadijah bint Ali ibn Husayn [Beta · Grade A]",
+      "name": "Khadijah bint Ali ibn Husayn",
       "ur": "خدیجہ بنت علی",
       "gender": "female",
       "generation": 4,
@@ -14400,13 +14400,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Daughter of Imam Zainul Abidin. Source: Wikipedia (Zayn al-Abidin).",
-      "slug": "khadijah-bint-ali-ibn-husayn-beta-grade-a-4-z"
+      "slug": "khadijah-bint-ali-ibn-husayn-4-z"
     },
     "G5_YAHYA_ZAYD": {
       "uid": "G5_YAHYA_ZAYD",
       "isCanonical": true,
       "lineageId": "5.Z",
-      "name": "Yahya ibn Zayd (d. 743 CE) [Beta · Grade A]",
+      "name": "Yahya ibn Zayd (d. 743 CE)",
       "ur": "یحییٰ بن زید",
       "gender": "male",
       "generation": 5,
@@ -14417,13 +14417,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Zayd ibn Ali; Zaydi Imam in Khorasan. Source: Wikipedia (Yahya ibn Zayd).",
-      "slug": "yahya-ibn-zayd-d-743-ce-beta-grade-a-5-z"
+      "slug": "yahya-ibn-zayd-d-743-ce-5-z"
     },
     "G5_ISA_ZAYD": {
       "uid": "G5_ISA_ZAYD",
       "isCanonical": true,
       "lineageId": "5.Z",
-      "name": "Isa Mu'tam al-Ashbal ibn Zayd [Beta · Grade A]",
+      "name": "Isa Mu'tam al-Ashbal ibn Zayd",
       "ur": "عیسیٰ بن زید",
       "gender": "male",
       "generation": 5,
@@ -14434,13 +14434,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Zayd ibn Ali. Source: Wikipedia (Zayd ibn Ali).",
-      "slug": "isa-mu-tam-al-ashbal-ibn-zayd-beta-grade-a-5-z"
+      "slug": "isa-mu-tam-al-ashbal-ibn-zayd-5-z"
     },
     "G5_HASAN_ZAYD": {
       "uid": "G5_HASAN_ZAYD",
       "isCanonical": true,
       "lineageId": "5.Z",
-      "name": "Hasan ibn Zayd ibn Ali [Beta · Grade A]",
+      "name": "Hasan ibn Zayd ibn Ali",
       "ur": "حسن بن زید بن علی",
       "gender": "male",
       "generation": 5,
@@ -14451,13 +14451,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Zayd ibn Ali. Source: Wikipedia (Zayd ibn Ali).",
-      "slug": "hasan-ibn-zayd-ibn-ali-beta-grade-a-5-z"
+      "slug": "hasan-ibn-zayd-ibn-ali-5-z"
     },
     "G5_HUSAYN_ZAYD": {
       "uid": "G5_HUSAYN_ZAYD",
       "isCanonical": true,
       "lineageId": "5.Z",
-      "name": "Husayn ibn Zayd ibn Ali [Beta · Grade A]",
+      "name": "Husayn ibn Zayd ibn Ali",
       "ur": "حسین بن زید بن علی",
       "gender": "male",
       "generation": 5,
@@ -14468,13 +14468,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Zayd ibn Ali. Source: Wikipedia (Zayd ibn Ali).",
-      "slug": "husayn-ibn-zayd-ibn-ali-beta-grade-a-5-z"
+      "slug": "husayn-ibn-zayd-ibn-ali-5-z"
     },
     "G4_BAQIR_COL": {
       "uid": "G4_BAQIR_COL",
       "isCanonical": true,
       "lineageId": "4.BQ",
-      "name": "Imam Mohammad Baqir (RA) — Other Children [Beta · Grade A]",
+      "name": "Imam Mohammad Baqir (RA) — Other Children",
       "ur": "امام محمد باقر — دیگر اولاد",
       "gender": "male",
       "generation": 4,
@@ -14485,13 +14485,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Research hub linking documented children of Imam Muhammad al-Baqir alongside Imam Jafar al-Sadiq. Source: Wikipedia (Muhammad al-Baqir).",
-      "slug": "imam-mohammad-baqir-ra-other-children-beta-grade-a-4-bq"
+      "slug": "imam-mohammad-baqir-ra-other-children-4-bq"
     },
     "G5_BAQIR_IBRAHIM": {
       "uid": "G5_BAQIR_IBRAHIM",
       "isCanonical": true,
       "lineageId": "5.BQ",
-      "name": "Ibrahim ibn Muhammad al-Baqir [Beta · Grade A]",
+      "name": "Ibrahim ibn Muhammad al-Baqir",
       "ur": "ابراہیم بن محمد الباقر",
       "gender": "male",
       "generation": 5,
@@ -14502,13 +14502,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Muhammad al-Baqir. Source: Wikipedia (Muhammad al-Baqir).",
-      "slug": "ibrahim-ibn-muhammad-al-baqir-beta-grade-a-5-bq"
+      "slug": "ibrahim-ibn-muhammad-al-baqir-5-bq"
     },
     "G5_BAQIR_UBAYD": {
       "uid": "G5_BAQIR_UBAYD",
       "isCanonical": true,
       "lineageId": "5.BQ",
-      "name": "Ubayd Allah ibn Muhammad al-Baqir [Beta · Grade A]",
+      "name": "Ubayd Allah ibn Muhammad al-Baqir",
       "ur": "عبیداللہ بن محمد الباقر",
       "gender": "male",
       "generation": 5,
@@ -14519,13 +14519,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Muhammad al-Baqir. Source: Wikipedia (Muhammad al-Baqir).",
-      "slug": "ubayd-allah-ibn-muhammad-al-baqir-beta-grade-a-5-bq"
+      "slug": "ubayd-allah-ibn-muhammad-al-baqir-5-bq"
     },
     "G5_BAQIR_ABDULLAH": {
       "uid": "G5_BAQIR_ABDULLAH",
       "isCanonical": true,
       "lineageId": "5.BQ",
-      "name": "Abdullah ibn Muhammad al-Baqir [Beta · Grade A]",
+      "name": "Abdullah ibn Muhammad al-Baqir",
       "ur": "عبداللہ بن محمد الباقر",
       "gender": "male",
       "generation": 5,
@@ -14536,13 +14536,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Muhammad al-Baqir. Source: Wikipedia (Muhammad al-Baqir).",
-      "slug": "abdullah-ibn-muhammad-al-baqir-beta-grade-a-5-bq"
+      "slug": "abdullah-ibn-muhammad-al-baqir-5-bq"
     },
     "G5_BAQIR_ALI": {
       "uid": "G5_BAQIR_ALI",
       "isCanonical": true,
       "lineageId": "5.BQ",
-      "name": "Ali ibn Muhammad al-Baqir [Beta · Grade A]",
+      "name": "Ali ibn Muhammad al-Baqir",
       "ur": "علی بن محمد الباقر",
       "gender": "male",
       "generation": 5,
@@ -14553,13 +14553,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Muhammad al-Baqir. Source: Wikipedia (Muhammad al-Baqir).",
-      "slug": "ali-ibn-muhammad-al-baqir-beta-grade-a-5-bq"
+      "slug": "ali-ibn-muhammad-al-baqir-5-bq"
     },
     "G5_BAQIR_ZAYNAB": {
       "uid": "G5_BAQIR_ZAYNAB",
       "isCanonical": true,
       "lineageId": "5.BQ",
-      "name": "Zaynab bint Muhammad al-Baqir [Beta · Grade A]",
+      "name": "Zaynab bint Muhammad al-Baqir",
       "ur": "زینب بنت محمد الباقر",
       "gender": "female",
       "generation": 5,
@@ -14570,13 +14570,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Daughter of Imam Muhammad al-Baqir. Source: Wikipedia (Muhammad al-Baqir).",
-      "slug": "zaynab-bint-muhammad-al-baqir-beta-grade-a-5-bq"
+      "slug": "zaynab-bint-muhammad-al-baqir-5-bq"
     },
     "G5_BAQIR_UMM_SALAMA": {
       "uid": "G5_BAQIR_UMM_SALAMA",
       "isCanonical": true,
       "lineageId": "5.BQ",
-      "name": "Umm Salama bint Muhammad al-Baqir [Beta · Grade A]",
+      "name": "Umm Salama bint Muhammad al-Baqir",
       "ur": "ام سلمہ بنت محمد الباقر",
       "gender": "female",
       "generation": 5,
@@ -14587,13 +14587,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Daughter of Imam Muhammad al-Baqir. Source: Wikipedia (Muhammad al-Baqir).",
-      "slug": "umm-salama-bint-muhammad-al-baqir-beta-grade-a-5-bq"
+      "slug": "umm-salama-bint-muhammad-al-baqir-5-bq"
     },
     "G7_AHMAD_SHAHCHERAGH": {
       "uid": "G7_AHMAD_SHAHCHERAGH",
       "isCanonical": true,
       "lineageId": "7.K",
-      "name": "Ahmad ibn Musa al-Kazim (Shah Cheragh, d. 835 CE) [Beta · Grade A]",
+      "name": "Ahmad ibn Musa al-Kazim (Shah Cheragh, d. 835 CE)",
       "ur": "احمد بن موسیٰ (شاہ چراغ)",
       "gender": "male",
       "generation": 7,
@@ -14604,13 +14604,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Musa al-Kazim buried in Shiraz, Iran. Source: Wikipedia (Ahmad ibn Musa).",
-      "slug": "ahmad-ibn-musa-al-kazim-shah-cheragh-d-835-ce-beta-grade-a-7-k"
+      "slug": "ahmad-ibn-musa-al-kazim-shah-cheragh-d-835-ce-7-k"
     },
     "G7_IBRAHIM_KAZIM": {
       "uid": "G7_IBRAHIM_KAZIM",
       "isCanonical": true,
       "lineageId": "7.K",
-      "name": "Ibrahim ibn Musa al-Kazim (al-Murtadha) [Beta · Grade A]",
+      "name": "Ibrahim ibn Musa al-Kazim (al-Murtadha)",
       "ur": "ابراہیم بن موسیٰ الکاظم",
       "gender": "male",
       "generation": 7,
@@ -14621,13 +14621,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Musa al-Kazim; Governor of Yemen. Source: Wikipedia (Ibrahim ibn Musa al-Kazim).",
-      "slug": "ibrahim-ibn-musa-al-kazim-al-murtadha-beta-grade-a-7-k"
+      "slug": "ibrahim-ibn-musa-al-kazim-al-murtadha-7-k"
     },
     "G7_MUHAMMAD_SABZEGHABA": {
       "uid": "G7_MUHAMMAD_SABZEGHABA",
       "isCanonical": true,
       "lineageId": "7.K",
-      "name": "Muhammad ibn Musa al-Kazim (Sabze Ghaba) [Beta · Grade A]",
+      "name": "Muhammad ibn Musa al-Kazim (Sabze Ghaba)",
       "ur": "محمد بن موسیٰ الکاظم",
       "gender": "male",
       "generation": 7,
@@ -14638,13 +14638,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Musa al-Kazim buried in Dezful. Source: Wikipedia (Musa al-Kazim).",
-      "slug": "muhammad-ibn-musa-al-kazim-sabze-ghaba-beta-grade-a-7-k"
+      "slug": "muhammad-ibn-musa-al-kazim-sabze-ghaba-7-k"
     },
     "G7_FATIMA_MASUMA": {
       "uid": "G7_FATIMA_MASUMA",
       "isCanonical": true,
       "lineageId": "7.K",
-      "name": "Fatimah al-Ma'suma bint Musa (790–816 CE) [Beta · Grade A]",
+      "name": "Fatimah al-Ma'suma bint Musa (790–816 CE)",
       "ur": "فاطمہ معصومہ بنت موسیٰ",
       "gender": "female",
       "generation": 7,
@@ -14655,13 +14655,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Revered scholar & daughter of Imam Musa al-Kazim buried in Qom. Source: Wikipedia (Fatimah bint Musa).",
-      "slug": "fatimah-al-ma-suma-bint-musa-790-816-ce-beta-grade-a-7-k"
+      "slug": "fatimah-al-ma-suma-bint-musa-790-816-ce-7-k"
     },
     "G7_HAMZA_KAZIM": {
       "uid": "G7_HAMZA_KAZIM",
       "isCanonical": true,
       "lineageId": "7.K",
-      "name": "Hamza ibn Musa al-Kazim [Beta · Grade A]",
+      "name": "Hamza ibn Musa al-Kazim",
       "ur": "حمزہ بن موسیٰ الکاظم",
       "gender": "male",
       "generation": 7,
@@ -14672,13 +14672,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Musa al-Kazim. Source: Wikipedia (Musa al-Kazim).",
-      "slug": "hamza-ibn-musa-al-kazim-beta-grade-a-7-k"
+      "slug": "hamza-ibn-musa-al-kazim-7-k"
     },
     "G7_ABBAS_KAZIM": {
       "uid": "G7_ABBAS_KAZIM",
       "isCanonical": true,
       "lineageId": "7.K",
-      "name": "Abbas ibn Musa al-Kazim [Beta · Grade A]",
+      "name": "Abbas ibn Musa al-Kazim",
       "ur": "عباس بن موسیٰ الکاظم",
       "gender": "male",
       "generation": 7,
@@ -14689,13 +14689,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Musa al-Kazim. Source: Wikipedia (Musa al-Kazim).",
-      "slug": "abbas-ibn-musa-al-kazim-beta-grade-a-7-k"
+      "slug": "abbas-ibn-musa-al-kazim-7-k"
     },
     "G7_ISMAIL_KAZIM": {
       "uid": "G7_ISMAIL_KAZIM",
       "isCanonical": true,
       "lineageId": "7.K",
-      "name": "Isma'il ibn Musa al-Kazim [Beta · Grade A]",
+      "name": "Isma'il ibn Musa al-Kazim",
       "ur": "اسماعیل بن موسیٰ الکاظم",
       "gender": "male",
       "generation": 7,
@@ -14706,13 +14706,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Musa al-Kazim. Source: Wikipedia (Musa al-Kazim).",
-      "slug": "isma-il-ibn-musa-al-kazim-beta-grade-a-7-k"
+      "slug": "isma-il-ibn-musa-al-kazim-7-k"
     },
     "G7_ZAYD_NAR": {
       "uid": "G7_ZAYD_NAR",
       "isCanonical": true,
       "lineageId": "7.K",
-      "name": "Zayd ibn Musa al-Kazim (Zayd al-Nar) [Beta · Grade A]",
+      "name": "Zayd ibn Musa al-Kazim (Zayd al-Nar)",
       "ur": "زید النار بن موسیٰ الکاظم",
       "gender": "male",
       "generation": 7,
@@ -14723,13 +14723,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Musa al-Kazim. Source: Wikipedia (Musa al-Kazim).",
-      "slug": "zayd-ibn-musa-al-kazim-zayd-al-nar-beta-grade-a-7-k"
+      "slug": "zayd-ibn-musa-al-kazim-zayd-al-nar-7-k"
     },
     "G9_MUSA_MUBARQA": {
       "uid": "G9_MUSA_MUBARQA",
       "isCanonical": true,
       "lineageId": "9.R",
-      "name": "Musa al-Mubarqa ibn Muhammad al-Jawad (829–909 CE) [Beta · Grade A]",
+      "name": "Musa al-Mubarqa ibn Muhammad al-Jawad (829–909 CE)",
       "ur": "موسیٰ مبرقع",
       "gender": "male",
       "generation": 9,
@@ -14740,13 +14740,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Imam Muhammad al-Jawad; ancestor of Rizvi Sayyids in Qom & South Asia. Source: Wikipedia (Muhammad al-Jawad).",
-      "slug": "musa-al-mubarqa-ibn-muhammad-al-jawad-829-909-ce-beta-grade-a-9-r"
+      "slug": "musa-al-mubarqa-ibn-muhammad-al-jawad-829-909-ce-9-r"
     },
     "G10_MUHAMMAD_DUJAYL": {
       "uid": "G10_MUHAMMAD_DUJAYL",
       "isCanonical": true,
       "lineageId": "10.R",
-      "name": "Muhammad ibn Ali al-Hadi (Sab' Dujayl, d. 866 CE) [Beta · Grade A]",
+      "name": "Muhammad ibn Ali al-Hadi (Sab' Dujayl, d. 866 CE)",
       "ur": "محمد بن علی الہادی (سبع دجیل)",
       "gender": "male",
       "generation": 10,
@@ -14757,13 +14757,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Eldest son of Imam Ali al-Hadi buried in Balad, Iraq. Source: Wikipedia (Ali al-Hadi).",
-      "slug": "muhammad-ibn-ali-al-hadi-sab-dujayl-d-866-ce-beta-grade-a-10-r"
+      "slug": "muhammad-ibn-ali-al-hadi-sab-dujayl-d-866-ce-10-r"
     },
     "G17_SHARIF_ALI": {
       "uid": "G17_SHARIF_ALI",
       "isCanonical": true,
       "lineageId": "17.Q",
-      "name": "Ali ibn Qatadah (Sharif of Mecca, r. 1221–1223 CE) [Beta · Grade A]",
+      "name": "Ali ibn Qatadah (Sharif of Mecca, r. 1221–1223 CE)",
       "ur": "علی بن قتادہ",
       "gender": "male",
       "generation": 17,
@@ -14774,13 +14774,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Qatadah ibn Idris; Sharif of Mecca. Source: Wikipedia (Qatadah ibn Idris / Sharif of Mecca).",
-      "slug": "ali-ibn-qatadah-sharif-of-mecca-r-1221-1223-ce-beta-grade-a-17-q"
+      "slug": "ali-ibn-qatadah-sharif-of-mecca-r-1221-1223-ce-17-q"
     },
     "G18_SHARIF_HASAN": {
       "uid": "G18_SHARIF_HASAN",
       "isCanonical": true,
       "lineageId": "18.Q",
-      "name": "Abu Sa'd al-Hasan ibn Ali ibn Qatadah (d. 1253 CE) [Beta · Grade A]",
+      "name": "Abu Sa'd al-Hasan ibn Ali ibn Qatadah (d. 1253 CE)",
       "ur": "ابو سعد الحسن بن علی",
       "gender": "male",
       "generation": 18,
@@ -14791,13 +14791,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Sharif of Mecca; father of Abu Numayy I. Source: Wikipedia (Sharif of Mecca).",
-      "slug": "abu-sa-d-al-hasan-ibn-ali-ibn-qatadah-d-1253-ce-beta-grade-a-18-q"
+      "slug": "abu-sa-d-al-hasan-ibn-ali-ibn-qatadah-d-1253-ce-18-q"
     },
     "G19_ABU_NUMAYY_I": {
       "uid": "G19_ABU_NUMAYY_I",
       "isCanonical": true,
       "lineageId": "19.Q",
-      "name": "Muhammad Abu Numayy I (Sharif of Mecca, r. 1254–1301 CE) [Beta · Grade A]",
+      "name": "Muhammad Abu Numayy I (Sharif of Mecca, r. 1254–1301 CE)",
       "ur": "محمد ابو نمی اول",
       "gender": "male",
       "generation": 19,
@@ -14808,13 +14808,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Long-reigning Sharif of Mecca. Source: Wikipedia (Abu Numayy I).",
-      "slug": "muhammad-abu-numayy-i-sharif-of-mecca-r-1254-1301-ce-beta-grade-a-19-q"
+      "slug": "muhammad-abu-numayy-i-sharif-of-mecca-r-1254-1301-ce-19-q"
     },
     "G20_RUMAYTHAH": {
       "uid": "G20_RUMAYTHAH",
       "isCanonical": true,
       "lineageId": "20.Q",
-      "name": "Rumaythah ibn Abi Numayy (d. 1346 CE) [Beta · Grade A]",
+      "name": "Rumaythah ibn Abi Numayy (d. 1346 CE)",
       "ur": "رمیثہ بن ابی نمی",
       "gender": "male",
       "generation": 20,
@@ -14825,13 +14825,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Sharif of Mecca. Source: Wikipedia (Sharif of Mecca).",
-      "slug": "rumaythah-ibn-abi-numayy-d-1346-ce-beta-grade-a-20-q"
+      "slug": "rumaythah-ibn-abi-numayy-d-1346-ce-20-q"
     },
     "G21_AJLAN": {
       "uid": "G21_AJLAN",
       "isCanonical": true,
       "lineageId": "21.Q",
-      "name": "Ajlan ibn Rumaythah (d. 1375 CE) [Beta · Grade A]",
+      "name": "Ajlan ibn Rumaythah (d. 1375 CE)",
       "ur": "عجلان بن رمیثہ",
       "gender": "male",
       "generation": 21,
@@ -14842,13 +14842,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Sharif of Mecca. Source: Wikipedia (Sharif of Mecca).",
-      "slug": "ajlan-ibn-rumaythah-d-1375-ce-beta-grade-a-21-q"
+      "slug": "ajlan-ibn-rumaythah-d-1375-ce-21-q"
     },
     "G22_HASAN_AJLAN": {
       "uid": "G22_HASAN_AJLAN",
       "isCanonical": true,
       "lineageId": "22.Q",
-      "name": "Hasan ibn Ajlan (Badr al-Din, d. 1426 CE) [Beta · Grade A]",
+      "name": "Hasan ibn Ajlan (Badr al-Din, d. 1426 CE)",
       "ur": "حسن بن عجلان",
       "gender": "male",
       "generation": 22,
@@ -14859,13 +14859,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Emir & Sharif of Mecca. Source: Wikipedia (Hasan ibn Ajlan).",
-      "slug": "hasan-ibn-ajlan-badr-al-din-d-1426-ce-beta-grade-a-22-q"
+      "slug": "hasan-ibn-ajlan-badr-al-din-d-1426-ce-22-q"
     },
     "G23_BARAKAT_I": {
       "uid": "G23_BARAKAT_I",
       "isCanonical": true,
       "lineageId": "23.Q",
-      "name": "Barakat I ibn Hasan (r. 1425–1455 CE) [Beta · Grade A]",
+      "name": "Barakat I ibn Hasan (r. 1425–1455 CE)",
       "ur": "برکات اول بن حسن",
       "gender": "male",
       "generation": 23,
@@ -14876,13 +14876,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Sharif of Mecca. Source: Wikipedia (Barakat ibn Hasan).",
-      "slug": "barakat-i-ibn-hasan-r-1425-1455-ce-beta-grade-a-23-q"
+      "slug": "barakat-i-ibn-hasan-r-1425-1455-ce-23-q"
     },
     "G24_MUHAMMAD_BARAKAT": {
       "uid": "G24_MUHAMMAD_BARAKAT",
       "isCanonical": true,
       "lineageId": "24.Q",
-      "name": "Muhammad ibn Barakat (r. 1455–1497 CE) [Beta · Grade A]",
+      "name": "Muhammad ibn Barakat (r. 1455–1497 CE)",
       "ur": "محمد بن برکات",
       "gender": "male",
       "generation": 24,
@@ -14893,13 +14893,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Sharif of Mecca. Source: Wikipedia (Sharif of Mecca).",
-      "slug": "muhammad-ibn-barakat-r-1455-1497-ce-beta-grade-a-24-q"
+      "slug": "muhammad-ibn-barakat-r-1455-1497-ce-24-q"
     },
     "G25_BARAKAT_II": {
       "uid": "G25_BARAKAT_II",
       "isCanonical": true,
       "lineageId": "25.Q",
-      "name": "Barakat II ibn Muhammad (r. 1497–1525 CE) [Beta · Grade A]",
+      "name": "Barakat II ibn Muhammad (r. 1497–1525 CE)",
       "ur": "برکات ثانی بن محمد",
       "gender": "male",
       "generation": 25,
@@ -14910,13 +14910,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Sharif of Mecca during Ottoman transition (1517). Source: Wikipedia (Barakat II of Mecca).",
-      "slug": "barakat-ii-ibn-muhammad-r-1497-1525-ce-beta-grade-a-25-q"
+      "slug": "barakat-ii-ibn-muhammad-r-1497-1525-ce-25-q"
     },
     "G26_ABU_NUMAYY_II": {
       "uid": "G26_ABU_NUMAYY_II",
       "isCanonical": true,
       "lineageId": "26.Q",
-      "name": "Muhammad Abu Numayy II ibn Barakat (r. 1512–1566 CE) [Beta · Grade A]",
+      "name": "Muhammad Abu Numayy II ibn Barakat (r. 1512–1566 CE)",
       "ur": "محمد ابو نمی ثانی",
       "gender": "male",
       "generation": 26,
@@ -14927,13 +14927,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Sharif of Mecca. Source: Wikipedia (Abu Numayy II).",
-      "slug": "muhammad-abu-numayy-ii-ibn-barakat-r-1512-1566-ce-beta-grade-a-26-q"
+      "slug": "muhammad-abu-numayy-ii-ibn-barakat-r-1512-1566-ce-26-q"
     },
     "G27_HASAN_NUMAYY": {
       "uid": "G27_HASAN_NUMAYY",
       "isCanonical": true,
       "lineageId": "27.Q",
-      "name": "Hasan ibn Abu Numayy II (d. 1601 CE) [Beta · Grade A]",
+      "name": "Hasan ibn Abu Numayy II (d. 1601 CE)",
       "ur": "حسن بن ابی نمی ثانی",
       "gender": "male",
       "generation": 27,
@@ -14944,13 +14944,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Sharif of Mecca. Source: Wikipedia (Sharif of Mecca).",
-      "slug": "hasan-ibn-abu-numayy-ii-d-1601-ce-beta-grade-a-27-q"
+      "slug": "hasan-ibn-abu-numayy-ii-d-1601-ce-27-q"
     },
     "G28_ABDULLAH_HASAN": {
       "uid": "G28_ABDULLAH_HASAN",
       "isCanonical": true,
       "lineageId": "28.Q",
-      "name": "Abdullah ibn Hasan ibn Abu Numayy (d. 1631 CE) [Beta · Grade A]",
+      "name": "Abdullah ibn Hasan ibn Abu Numayy (d. 1631 CE)",
       "ur": "عبداللہ بن حسن",
       "gender": "male",
       "generation": 28,
@@ -14961,13 +14961,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Sharif of Mecca; ancestor of Dhawu Awn. Source: Wikipedia (Sharif of Mecca).",
-      "slug": "abdullah-ibn-hasan-ibn-abu-numayy-d-1631-ce-beta-grade-a-28-q"
+      "slug": "abdullah-ibn-hasan-ibn-abu-numayy-d-1631-ce-28-q"
     },
     "G29_AWN_LINE": {
       "uid": "G29_AWN_LINE",
       "isCanonical": true,
       "lineageId": "29.Q",
-      "name": "Muhammad / Awn ibn Abdullah (Dhawu Awn) [Beta · Grade A]",
+      "name": "Muhammad / Awn ibn Abdullah (Dhawu Awn)",
       "ur": "عون بن عبداللہ",
       "gender": "male",
       "generation": 29,
@@ -14978,13 +14978,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Ancestor of the Dhawu Awn Hashemite branch. Source: Wikipedia (Dhawu Awn / Sharif of Mecca).",
-      "slug": "muhammad-awn-ibn-abdullah-dhawu-awn-beta-grade-a-29-q"
+      "slug": "muhammad-awn-ibn-abdullah-dhawu-awn-29-q"
     },
     "G30_ABD_MUIN": {
       "uid": "G30_ABD_MUIN",
       "isCanonical": true,
       "lineageId": "30.Q",
-      "name": "Abd al-Mu'in ibn Awn [Beta · Grade A]",
+      "name": "Abd al-Mu'in ibn Awn",
       "ur": "عبدالمعین بن عون",
       "gender": "male",
       "generation": 30,
@@ -14995,13 +14995,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Dhawu Awn Hashemite lineage. Source: Wikipedia (Muhammad ibn Abd al-Muin).",
-      "slug": "abd-al-mu-in-ibn-awn-beta-grade-a-30-q"
+      "slug": "abd-al-mu-in-ibn-awn-30-q"
     },
     "G31_MUHAMMAD_ABD_MUIN": {
       "uid": "G31_MUHAMMAD_ABD_MUIN",
       "isCanonical": true,
       "lineageId": "31.Q",
-      "name": "Muhammad ibn Abd al-Mu'in (Sharif of Mecca, r. 1827–1858 CE) [Beta · Grade A]",
+      "name": "Muhammad ibn Abd al-Mu'in (Sharif of Mecca, r. 1827–1858 CE)",
       "ur": "محمد بن عبدالمعین",
       "gender": "male",
       "generation": 31,
@@ -15012,13 +15012,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Sharif & Emir of Mecca. Source: Wikipedia (Muhammad ibn Abd al-Muin).",
-      "slug": "muhammad-ibn-abd-al-mu-in-sharif-of-mecca-r-1827-1858-ce-beta-grade-a-31-q"
+      "slug": "muhammad-ibn-abd-al-mu-in-sharif-of-mecca-r-1827-1858-ce-31-q"
     },
     "G32_ALI_MUHAMMAD": {
       "uid": "G32_ALI_MUHAMMAD",
       "isCanonical": true,
       "lineageId": "32.Q",
-      "name": "Ali ibn Muhammad ibn Abd al-Mu'in (d. 1871 CE) [Beta · Grade A]",
+      "name": "Ali ibn Muhammad ibn Abd al-Mu'in (d. 1871 CE)",
       "ur": "علی بن محمد",
       "gender": "male",
       "generation": 32,
@@ -15029,13 +15029,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Father of Sharif Husayn ibn Ali. Source: Wikipedia (Husayn ibn Ali, King of Hejaz).",
-      "slug": "ali-ibn-muhammad-ibn-abd-al-mu-in-d-1871-ce-beta-grade-a-32-q"
+      "slug": "ali-ibn-muhammad-ibn-abd-al-mu-in-d-1871-ce-32-q"
     },
     "G33_HUSAYN_HEJAZ": {
       "uid": "G33_HUSAYN_HEJAZ",
       "isCanonical": true,
       "lineageId": "33.Q",
-      "name": "Sharif Husayn ibn Ali (1853–1931 CE, King of Hejaz) [Beta · Grade A]",
+      "name": "Sharif Husayn ibn Ali (1853–1931 CE, King of Hejaz)",
       "ur": "شریف حسین بن علی",
       "gender": "male",
       "generation": 33,
@@ -15046,13 +15046,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Grand Sharif of Mecca & King of the Hejaz. Source: Wikipedia (Hussein bin Ali, King of Hejaz).",
-      "slug": "sharif-husayn-ibn-ali-1853-1931-ce-king-of-hejaz-beta-grade-a-33-q"
+      "slug": "sharif-husayn-ibn-ali-1853-1931-ce-king-of-hejaz-33-q"
     },
     "G21_BUKHARI_SADR": {
       "uid": "G21_BUKHARI_SADR",
       "isCanonical": true,
       "lineageId": "21.BK",
-      "name": "Sadruddin Muhammad Ghaus Bukhari [Beta · Grade A]",
+      "name": "Sadruddin Muhammad Ghaus Bukhari",
       "ur": "صدرالدین محمد غوث بخاری",
       "gender": "male",
       "generation": 21,
@@ -15063,13 +15063,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Syed Jalaluddin Surkh-Posh Bukhari. Source: Wikipedia (Jalaluddin Surkh-Posh Bukhari).",
-      "slug": "sadruddin-muhammad-ghaus-bukhari-beta-grade-a-21-bk"
+      "slug": "sadruddin-muhammad-ghaus-bukhari-21-bk"
     },
     "G21_BUKHARI_BAHA": {
       "uid": "G21_BUKHARI_BAHA",
       "isCanonical": true,
       "lineageId": "21.BK",
-      "name": "Bahauddin Muhammad Masoom Bukhari [Beta · Grade A]",
+      "name": "Bahauddin Muhammad Masoom Bukhari",
       "ur": "بہاؤالدین محمد معصوم بخاری",
       "gender": "male",
       "generation": 21,
@@ -15080,13 +15080,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Syed Jalaluddin Surkh-Posh Bukhari. Source: Wikipedia (Jalaluddin Surkh-Posh Bukhari).",
-      "slug": "bahauddin-muhammad-masoom-bukhari-beta-grade-a-21-bk"
+      "slug": "bahauddin-muhammad-masoom-bukhari-21-bk"
     },
     "G21_BUKHARI_ALI": {
       "uid": "G21_BUKHARI_ALI",
       "isCanonical": true,
       "lineageId": "21.BK",
-      "name": "Syed Ali Bukhari [Beta · Grade A]",
+      "name": "Syed Ali Bukhari",
       "ur": "سید علی بخاری",
       "gender": "male",
       "generation": 21,
@@ -15097,13 +15097,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Syed Jalaluddin Surkh-Posh Bukhari & Syeda Fatima. Source: Wikipedia (Jalaluddin Surkh-Posh Bukhari).",
-      "slug": "syed-ali-bukhari-beta-grade-a-21-bk"
+      "slug": "syed-ali-bukhari-21-bk"
     },
     "G21_BUKHARI_JAFAR": {
       "uid": "G21_BUKHARI_JAFAR",
       "isCanonical": true,
       "lineageId": "21.BK",
-      "name": "Syed Ja'far Bukhari [Beta · Grade A]",
+      "name": "Syed Ja'far Bukhari",
       "ur": "سید جعفر بخاری",
       "gender": "male",
       "generation": 21,
@@ -15114,13 +15114,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son of Syed Jalaluddin Surkh-Posh Bukhari & Syeda Fatima. Source: Wikipedia (Jalaluddin Surkh-Posh Bukhari).",
-      "slug": "syed-ja-far-bukhari-beta-grade-a-21-bk"
+      "slug": "syed-ja-far-bukhari-21-bk"
     },
     "G23_MAKHDOOM_NASIR": {
       "uid": "G23_MAKHDOOM_NASIR",
       "isCanonical": true,
       "lineageId": "23.BK",
-      "name": "Makhdoom Mehmood Nasiruddin Bukhari [Beta · Grade A]",
+      "name": "Makhdoom Mehmood Nasiruddin Bukhari",
       "ur": "مخدوم محمود ناصرالدین",
       "gender": "male",
       "generation": 23,
@@ -15131,13 +15131,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Son/successor of Makhdoom Jahaniyan Jahangasht at Uch Sharif. Source: Wikipedia (Jahaniyan Jahangasht).",
-      "slug": "makhdoom-mehmood-nasiruddin-bukhari-beta-grade-a-23-bk"
+      "slug": "makhdoom-mehmood-nasiruddin-bukhari-23-bk"
     },
     "G23_QUTB_ALAM": {
       "uid": "G23_QUTB_ALAM",
       "isCanonical": true,
       "lineageId": "23.BK",
-      "name": "Abdullah Burhan-ud-Din Qutb-e-Alam (1388–1453 CE) [Beta · Grade A]",
+      "name": "Abdullah Burhan-ud-Din Qutb-e-Alam (1388–1453 CE)",
       "ur": "قطب عالم بخاری",
       "gender": "male",
       "generation": 23,
@@ -15148,13 +15148,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "notes": "[Beta Research Extension] Prominent Bukhari Sufi saint of Gujarat; descendant of Uch Bukhari line. Source: Wikipedia (Jahaniyan Jahangasht).",
-      "slug": "abdullah-burhan-ud-din-qutb-e-alam-1388-1453-ce-beta-grade-a-23-bk"
+      "slug": "abdullah-burhan-ud-din-qutb-e-alam-1388-1453-ce-23-bk"
     },
     "G0_ABDULLAH": {
       "uid": "G0_ABDULLAH",
       "isCanonical": true,
       "lineageId": "0.M",
-      "name": "Abdullah ibn Abd al-Muttalib (c. 546–570 CE) [Beta · Grade A]",
+      "name": "Abdullah ibn Abd al-Muttalib (c. 546–570 CE)",
       "ur": "عبداللہ بن عبدالمطلب",
       "gender": "male",
       "generation": 0,
@@ -15165,13 +15165,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Muhammad)",
       "notes": "[Beta Research Extension] Father of Prophet Muhammad (SAW); Banu Hashim, Quraysh. Source: Wikipedia (Muhammad / Abdullah ibn Abd al-Muttalib).",
-      "slug": "abdullah-ibn-abd-al-muttalib-c-546-570-ce-beta-grade-a-0-m"
+      "slug": "abdullah-ibn-abd-al-muttalib-c-546-570-ce-0-m"
     },
     "G0_AMINAH": {
       "uid": "G0_AMINAH",
       "isCanonical": false,
       "lineageId": "",
-      "name": "Aminah bint Wahb (d. c. 577 CE) [Beta · Grade A]",
+      "name": "Aminah bint Wahb (d. c. 577 CE)",
       "ur": "آمنہ بنت وہب",
       "gender": "female",
       "generation": 0,
@@ -15187,7 +15187,7 @@
       "uid": "G0_HAMZA",
       "isCanonical": true,
       "lineageId": "0.M",
-      "name": "Hamza ibn Abd al-Muttalib (c. 568–625 CE) [Beta · Grade A]",
+      "name": "Hamza ibn Abd al-Muttalib (c. 568–625 CE)",
       "ur": "حمزہ بن عبدالمطلب",
       "gender": "male",
       "generation": 0,
@@ -15198,13 +15198,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Muhammad)",
       "notes": "[Beta Research Extension] Paternal uncle of Prophet Muhammad (SAW); martyred at Uhud (625 CE). Source: Wikipedia (Hamza ibn Abd al-Muttalib).",
-      "slug": "hamza-ibn-abd-al-muttalib-c-568-625-ce-beta-grade-a-0-m"
+      "slug": "hamza-ibn-abd-al-muttalib-c-568-625-ce-0-m"
     },
     "G0_ABBAS_UNCL": {
       "uid": "G0_ABBAS_UNCL",
       "isCanonical": true,
       "lineageId": "0.M",
-      "name": "Al-Abbas ibn Abd al-Muttalib (c. 568–653 CE) [Beta · Grade A]",
+      "name": "Al-Abbas ibn Abd al-Muttalib (c. 568–653 CE)",
       "ur": "عباس بن عبدالمطلب",
       "gender": "male",
       "generation": 0,
@@ -15215,13 +15215,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Muhammad)",
       "notes": "[Beta Research Extension] Paternal uncle of Prophet Muhammad (SAW); ancestor of the Abbasids. Source: Wikipedia (Abbas ibn Abd al-Muttalib).",
-      "slug": "al-abbas-ibn-abd-al-muttalib-c-568-653-ce-beta-grade-a-0-m"
+      "slug": "al-abbas-ibn-abd-al-muttalib-c-568-653-ce-0-m"
     },
     "G0_ZUBAYR_UNCL": {
       "uid": "G0_ZUBAYR_UNCL",
       "isCanonical": true,
       "lineageId": "0.M",
-      "name": "Al-Zubayr ibn Abd al-Muttalib [Beta · Grade B]",
+      "name": "Al-Zubayr ibn Abd al-Muttalib",
       "ur": "زبیر بن عبدالمطلب",
       "gender": "male",
       "generation": 0,
@@ -15232,13 +15232,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Muhammad)",
       "notes": "[Beta Research Extension] Paternal uncle of Prophet Muhammad (SAW). Source: Wikipedia (Abd al-Muttalib).",
-      "slug": "al-zubayr-ibn-abd-al-muttalib-beta-grade-b-0-m"
+      "slug": "al-zubayr-ibn-abd-al-muttalib-0-m"
     },
     "G0_SAFIYYAH_AUNT": {
       "uid": "G0_SAFIYYAH_AUNT",
       "isCanonical": true,
       "lineageId": "0.M",
-      "name": "Safiyyah bint Abd al-Muttalib (d. c. 640 CE) [Beta · Grade A]",
+      "name": "Safiyyah bint Abd al-Muttalib (d. c. 640 CE)",
       "ur": "صفیہ بنت عبدالمطلب",
       "gender": "female",
       "generation": 0,
@@ -15249,13 +15249,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Muhammad)",
       "notes": "[Beta Research Extension] Paternal aunt of Prophet Muhammad (SAW). Source: Wikipedia (Safiyyah bint Abd al-Muttalib).",
-      "slug": "safiyyah-bint-abd-al-muttalib-d-c-640-ce-beta-grade-a-0-m"
+      "slug": "safiyyah-bint-abd-al-muttalib-d-c-640-ce-0-m"
     },
     "G1_MUHAMMAD": {
       "uid": "G1_MUHAMMAD",
       "isCanonical": true,
       "lineageId": "1.M",
-      "name": "Prophet Muhammad (SAW) (570–632 CE) [Beta · Grade A]",
+      "name": "Prophet Muhammad (SAW) (570–632 CE)",
       "ur": "حضرت محمد ﷺ",
       "gender": "male",
       "generation": 1,
@@ -15266,13 +15266,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Muhammad)",
       "notes": "[Beta Research Extension] Messenger of Islam (570–632 CE), Banu Hashim, Quraysh. Wives (Mothers of the Believers): Khadijah bint Khuwaylid, Sawda bint Zama, Aisha bint Abi Bakr, Hafsa bint Umar, Zaynab bint Khuzayma, Umm Salama, Zaynab bint Jahsh, Juwayriyya bint al-Harith, Umm Habiba, Safiyya bint Huyayy, Maymunah bint al-Harith, Rayhana bint Zayd, Maria al-Qibtiyya. Source: https://en.wikipedia.org/wiki/Muhammad",
-      "slug": "prophet-muhammad-saw-570-632-ce-beta-grade-a-1-m"
+      "slug": "prophet-muhammad-saw-570-632-ce-1-m"
     },
     "G1_KHADIJA": {
       "uid": "G1_KHADIJA",
       "isCanonical": false,
       "lineageId": "",
-      "name": "Khadijah bint Khuwaylid (555–619 CE) [Beta · Grade A]",
+      "name": "Khadijah bint Khuwaylid (555–619 CE)",
       "ur": "خدیجہ بنت خویلد",
       "gender": "female",
       "generation": 1,
@@ -15288,7 +15288,7 @@
       "uid": "G1_MARIA_QIBTIYYA",
       "isCanonical": false,
       "lineageId": "",
-      "name": "Maria al-Qibtiyya (d. 637 CE) [Beta · Grade A]",
+      "name": "Maria al-Qibtiyya (d. 637 CE)",
       "ur": "ماریہ قبطیہ",
       "gender": "female",
       "generation": 1,
@@ -15304,7 +15304,7 @@
       "uid": "G2_QASIM_MUH",
       "isCanonical": true,
       "lineageId": "2.M",
-      "name": "Qasim ibn Muhammad (598–601 CE) [Beta · Grade A]",
+      "name": "Qasim ibn Muhammad (598–601 CE)",
       "ur": "قاسم بن محمد",
       "gender": "male",
       "generation": 2,
@@ -15315,13 +15315,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Muhammad)",
       "notes": "[Beta Research Extension] Eldest son of Prophet Muhammad (SAW) & Khadijah bint Khuwaylid. Source: Wikipedia (Muhammad).",
-      "slug": "qasim-ibn-muhammad-598-601-ce-beta-grade-a-2-m"
+      "slug": "qasim-ibn-muhammad-598-601-ce-2-m"
     },
     "G2_ABDULLAH_MUH": {
       "uid": "G2_ABDULLAH_MUH",
       "isCanonical": true,
       "lineageId": "2.M",
-      "name": "Abd Allah ibn Muhammad (al-Tayyib / al-Tahir, 606–610 CE) [Beta · Grade A]",
+      "name": "Abd Allah ibn Muhammad (al-Tayyib / al-Tahir, 606–610 CE)",
       "ur": "عبداللہ بن محمد",
       "gender": "male",
       "generation": 2,
@@ -15332,13 +15332,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Muhammad)",
       "notes": "[Beta Research Extension] Son of Prophet Muhammad (SAW) & Khadijah bint Khuwaylid. Source: Wikipedia (Muhammad).",
-      "slug": "abd-allah-ibn-muhammad-al-tayyib-al-tahir-606-610-ce-beta-grade-a-2-m"
+      "slug": "abd-allah-ibn-muhammad-al-tayyib-al-tahir-606-610-ce-2-m"
     },
     "G2_ZAYNAB_MUH": {
       "uid": "G2_ZAYNAB_MUH",
       "isCanonical": true,
       "lineageId": "2.M",
-      "name": "Zaynab bint Muhammad (599–629 CE) [Beta · Grade A]",
+      "name": "Zaynab bint Muhammad (599–629 CE)",
       "ur": "زینب بنت محمد",
       "gender": "female",
       "generation": 2,
@@ -15349,13 +15349,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Muhammad)",
       "notes": "[Beta Research Extension] Eldest daughter of Prophet Muhammad (SAW) & Khadijah bint Khuwaylid. Source: Wikipedia (Muhammad).",
-      "slug": "zaynab-bint-muhammad-599-629-ce-beta-grade-a-2-m"
+      "slug": "zaynab-bint-muhammad-599-629-ce-2-m"
     },
     "G2_RUQAYYAH_MUH": {
       "uid": "G2_RUQAYYAH_MUH",
       "isCanonical": true,
       "lineageId": "2.M",
-      "name": "Ruqayyah bint Muhammad (601–624 CE) [Beta · Grade A]",
+      "name": "Ruqayyah bint Muhammad (601–624 CE)",
       "ur": "رقیہ بنت محمد",
       "gender": "female",
       "generation": 2,
@@ -15366,13 +15366,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Muhammad)",
       "notes": "[Beta Research Extension] Daughter of Prophet Muhammad (SAW) & Khadijah bint Khuwaylid. Source: Wikipedia (Muhammad).",
-      "slug": "ruqayyah-bint-muhammad-601-624-ce-beta-grade-a-2-m"
+      "slug": "ruqayyah-bint-muhammad-601-624-ce-2-m"
     },
     "G2_UMM_KULTHUM_MUH": {
       "uid": "G2_UMM_KULTHUM_MUH",
       "isCanonical": true,
       "lineageId": "2.M",
-      "name": "Umm Kulthum bint Muhammad (603–630 CE) [Beta · Grade A]",
+      "name": "Umm Kulthum bint Muhammad (603–630 CE)",
       "ur": "ام کلثوم بنت محمد",
       "gender": "female",
       "generation": 2,
@@ -15383,13 +15383,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Muhammad)",
       "notes": "[Beta Research Extension] Daughter of Prophet Muhammad (SAW) & Khadijah bint Khuwaylid. Source: Wikipedia (Muhammad).",
-      "slug": "umm-kulthum-bint-muhammad-603-630-ce-beta-grade-a-2-m"
+      "slug": "umm-kulthum-bint-muhammad-603-630-ce-2-m"
     },
     "G2_IBRAHIM_MUH": {
       "uid": "G2_IBRAHIM_MUH",
       "isCanonical": true,
       "lineageId": "2.M",
-      "name": "Ibrahim ibn Muhammad (630–632 CE) [Beta · Grade A]",
+      "name": "Ibrahim ibn Muhammad (630–632 CE)",
       "ur": "ابراہیم بن محمد",
       "gender": "male",
       "generation": 2,
@@ -15400,13 +15400,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Muhammad)",
       "notes": "[Beta Research Extension] Youngest son of Prophet Muhammad (SAW) & Maria al-Qibtiyya. Source: Wikipedia (Muhammad).",
-      "slug": "ibrahim-ibn-muhammad-630-632-ce-beta-grade-a-2-m"
+      "slug": "ibrahim-ibn-muhammad-630-632-ce-2-m"
     },
     "G1_UMM_AL_BANIN": {
       "uid": "G1_UMM_AL_BANIN",
       "isCanonical": false,
       "lineageId": "",
-      "name": "Umm al-Banin (Fatimah bint Hizam) [Beta · Grade A]",
+      "name": "Umm al-Banin (Fatimah bint Hizam)",
       "ur": "ام البنین فاطمہ بنت حزام",
       "gender": "female",
       "generation": 1,
@@ -15422,7 +15422,7 @@
       "uid": "G1_KHAWLA",
       "isCanonical": false,
       "lineageId": "",
-      "name": "Khawla bint Ja'far al-Hanafiyyah [Beta · Grade A]",
+      "name": "Khawla bint Ja'far al-Hanafiyyah",
       "ur": "خولہ بنت جعفر حنفیہ",
       "gender": "female",
       "generation": 1,
@@ -15438,7 +15438,7 @@
       "uid": "G1_LAYLA_MASUD",
       "isCanonical": false,
       "lineageId": "",
-      "name": "Layla bint Mas'ud al-Nahshaliyya [Beta · Grade B]",
+      "name": "Layla bint Mas'ud al-Nahshaliyya",
       "ur": "لیلیٰ بنت مسعود",
       "gender": "female",
       "generation": 1,
@@ -15454,7 +15454,7 @@
       "uid": "G1_OTHER_WIVES",
       "isCanonical": false,
       "lineageId": "",
-      "name": "Al-Sahba bint Rabi'ah & Asma bint Umais [Beta · Grade B]",
+      "name": "Al-Sahba bint Rabi'ah & Asma bint Umais",
       "ur": "الصہباء و اسماء بنت عمیس",
       "gender": "female",
       "generation": 1,
@@ -15470,7 +15470,7 @@
       "uid": "G3_ABU_HASHIM",
       "isCanonical": true,
       "lineageId": "3.AL",
-      "name": "Abu Hashim Abd Allah ibn Muhammad al-Hanafiyyah (d. 716 CE) [Beta · Grade A]",
+      "name": "Abu Hashim Abd Allah ibn Muhammad al-Hanafiyyah (d. 716 CE)",
       "ur": "ابو ہاشم عبداللہ بن محمد الحنفیہ",
       "gender": "male",
       "generation": 3,
@@ -15481,13 +15481,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Alids)",
       "notes": "[Beta Research Extension] Son of Muhammad ibn al-Hanafiyyah; Hashimiyyah leader. Source: Wikipedia (Alids / Abu Hashim).",
-      "slug": "abu-hashim-abd-allah-ibn-muhammad-al-hanafiyyah-d-716-ce-beta-grade-a-3-al"
+      "slug": "abu-hashim-abd-allah-ibn-muhammad-al-hanafiyyah-d-716-ce-3-al"
     },
     "G3_HASAN_HANAFIYYAH": {
       "uid": "G3_HASAN_HANAFIYYAH",
       "isCanonical": true,
       "lineageId": "3.AL",
-      "name": "Al-Hasan ibn Muhammad ibn al-Hanafiyyah (d. c. 718 CE) [Beta · Grade A]",
+      "name": "Al-Hasan ibn Muhammad ibn al-Hanafiyyah (d. c. 718 CE)",
       "ur": "حسن بن محمد الحنفیہ",
       "gender": "male",
       "generation": 3,
@@ -15498,13 +15498,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Alids)",
       "notes": "[Beta Research Extension] Son of Muhammad ibn al-Hanafiyyah; early Murjiite scholar. Source: Wikipedia (Alids).",
-      "slug": "al-hasan-ibn-muhammad-ibn-al-hanafiyyah-d-c-718-ce-beta-grade-a-3-al"
+      "slug": "al-hasan-ibn-muhammad-ibn-al-hanafiyyah-d-c-718-ce-3-al"
     },
     "G3_UBAYD_ABBAS": {
       "uid": "G3_UBAYD_ABBAS",
       "isCanonical": true,
       "lineageId": "3.AL",
-      "name": "Ubayd Allah ibn al-Abbas ibn Ali [Beta · Grade B]",
+      "name": "Ubayd Allah ibn al-Abbas ibn Ali",
       "ur": "عبیداللہ بن العباس بن علی",
       "gender": "male",
       "generation": 3,
@@ -15515,13 +15515,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Alids)",
       "notes": "[Beta Research Extension] Son of al-Abbas ibn Ali; lineage continued in Medina & al-Alawi lines. Source: Wikipedia (Alids / Abbas ibn Ali).",
-      "slug": "ubayd-allah-ibn-al-abbas-ibn-ali-beta-grade-b-3-al"
+      "slug": "ubayd-allah-ibn-al-abbas-ibn-ali-3-al"
     },
     "G3_MUHAMMAD_UMAR": {
       "uid": "G3_MUHAMMAD_UMAR",
       "isCanonical": true,
       "lineageId": "3.AL",
-      "name": "Muhammad ibn Umar al-Atraf [Beta · Grade B]",
+      "name": "Muhammad ibn Umar al-Atraf",
       "ur": "محمد بن عمر الاطرف",
       "gender": "male",
       "generation": 3,
@@ -15532,13 +15532,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Alids)",
       "notes": "[Beta Research Extension] Son of Umar al-Atraf ibn Ali. Source: Wikipedia (Alids).",
-      "slug": "muhammad-ibn-umar-al-atraf-beta-grade-b-3-al"
+      "slug": "muhammad-ibn-umar-al-atraf-3-al"
     },
     "G5_NAFS_ZAKIYYAH": {
       "uid": "G5_NAFS_ZAKIYYAH",
       "isCanonical": true,
       "lineageId": "5.H",
-      "name": "Muhammad al-Nafs al-Zakiyyah (718–762 CE) [Beta · Grade A]",
+      "name": "Muhammad al-Nafs al-Zakiyyah (718–762 CE)",
       "ur": "محمد النفس الزکیہ",
       "gender": "male",
       "generation": 5,
@@ -15549,13 +15549,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Alids)",
       "notes": "[Beta Research Extension] Son of Abdullah al-Mahd; Hasanid Alid claimant in Medina. Source: Wikipedia (Alids / Muhammad al-Nafs al-Zakiyyah).",
-      "slug": "muhammad-al-nafs-al-zakiyyah-718-762-ce-beta-grade-a-5-h"
+      "slug": "muhammad-al-nafs-al-zakiyyah-718-762-ce-5-h"
     },
     "G5_IBRAHIM_MAHD": {
       "uid": "G5_IBRAHIM_MAHD",
       "isCanonical": true,
       "lineageId": "5.H",
-      "name": "Ibrahim ibn Abdullah al-Mahd (d. 763 CE) [Beta · Grade A]",
+      "name": "Ibrahim ibn Abdullah al-Mahd (d. 763 CE)",
       "ur": "ابراہیم بن عبداللہ المحض",
       "gender": "male",
       "generation": 5,
@@ -15566,13 +15566,13 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Alids)",
       "notes": "[Beta Research Extension] Son of Abdullah al-Mahd; led Basra Alid revolt (762–763 CE). Source: Wikipedia (Alids).",
-      "slug": "ibrahim-ibn-abdullah-al-mahd-d-763-ce-beta-grade-a-5-h"
+      "slug": "ibrahim-ibn-abdullah-al-mahd-d-763-ce-5-h"
     },
     "G5_FATIMA_ATHRAM": {
       "uid": "G5_FATIMA_ATHRAM",
       "isCanonical": false,
       "lineageId": "",
-      "name": "Fatimah bint al-Husayn al-Athram & Other Wives [Beta · Grade B]",
+      "name": "Fatimah bint al-Husayn al-Athram & Other Wives",
       "ur": "فاطمہ بنت الحسین الاثرم",
       "gender": "female",
       "generation": 5,

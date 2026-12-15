@@ -290,6 +290,26 @@ function renderOurJafriBadge(p) {
   return `<div class="our-jafri-badge">${txt}</div>`;
 }
 
+function getBetaSourceLabel(p) {
+  if (!p) return '';
+  const notes = p.notes || '';
+  const ver = p.verificationStatus || '';
+  const isBeta = notes.includes('[Beta') || ver.startsWith('Grade ') || ver.startsWith('Verified (');
+  if (!isBeta) return '';
+  const srcMatch = notes.match(/Source:\s*([^.\n]+(?:\.[^.\n]+)?)/i);
+  if (srcMatch && srcMatch[1]) {
+    const cleaned = srcMatch[1].replace(/https?:\/\/en\.wikipedia\.org\/wiki\//i, 'Wikipedia: ').trim();
+    return `Source: ${cleaned}`;
+  }
+  return ver ? `Source: ${ver.replace(/^Verified\s*\((.+)\)$/i, '$1')}` : '';
+}
+
+function renderBetaSourceLine(p) {
+  const lbl = getBetaSourceLabel(p);
+  if (!lbl) return '';
+  return `<div style="font-size:0.71rem;line-height:1.3;color:#64748b;margin:2px 0 3px;font-weight:500;">📚 ${escapeHtml(lbl)}</div>`;
+}
+
 function renderPersonTile(p, roleLabel) {
   const cls = p.originBranch === 'Branch A' ? 'branch-a' : (p.originBranch === 'Branch B' ? 'branch-b' : '');
   const ourCls = isOurJafriTrunk(p) ? 'our-jafri-line' : '';
@@ -302,6 +322,7 @@ function renderPersonTile(p, roleLabel) {
       <div>${getCharacterSvg(p)}</div>
       <div class="role-label">${escapeHtml(roleLabel)}</div>
       <h3 class="char-name">${formatNameWithLineage(p)}</h3>
+      ${renderBetaSourceLine(p)}
       ${showSecondaryUrdu ? `<div class="char-urdu urdu urdu-block" lang="ur">${escapeHtml(p.ur)}</div>` : ''}
       <div class="branch-pill">${escapeHtml(getFriendlyOriginTag(p))}</div>
       ${renderHistoryBadge(p)}
@@ -706,6 +727,7 @@ function renderFamilyPage() {
         <div class="child-info">
           ${renderOurJafriBadge(k)}
           <h4 class="char-name">${formatNameWithLineage(k)}</h4>
+          ${renderBetaSourceLine(k)}
           ${state.lang !== 'ur' && k.ur ? `<div class="char-urdu urdu urdu-block" style="font-size:1.05rem;margin-bottom:2px;" lang="ur">${escapeHtml(k.ur)}</div>` : ''}
           ${renderHistoryBadge(k)}
           ${renderPakistanBadge(k)}
@@ -1384,7 +1406,7 @@ function openAdminModal(mode) {
 
 async function init() {
   const [resp, shajraResp, additions] = await Promise.all([
-    fetch(`${BASE_PATH}storybook-model.json?v=20261215h`),
+    fetch(`${BASE_PATH}storybook-model.json?v=20261215i`),
     fetch(`${BASE_PATH}shajra-preface.json`),
     fetchLiveAdditions().catch(() => ({ spouses: [], children: [], photos: [] }))
   ]);

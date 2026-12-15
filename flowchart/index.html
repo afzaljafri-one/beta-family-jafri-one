@@ -185,6 +185,13 @@
               ${ourBadge}
               <div class="fc-card-top"><span>Gen ${esc(p.generation)}</span><span>${esc(p.lineageId || '')}</span></div>
               <div class="fc-card-name">${esc(p.name)}</div>
+              ${(() => {
+                const n = p.notes || '', v = p.verificationStatus || '';
+                if (!n.includes('[Beta') && !v.startsWith('Grade ') && !v.startsWith('Verified (')) return '';
+                const m = n.match(/Source:\s*([^.\n]+(?:\.[^.\n]+)?)/i);
+                const lbl = m ? 'Source: ' + m[1].replace(/https?:\/\/en\.wikipedia\.org\/wiki\//i, 'Wikipedia: ').trim() : ('Source: ' + v.replace(/^Verified\s*\((.+)\)$/i, '$1'));
+                return `<div style="font-size:10px;color:#64748b;margin:1px 0 3px;line-height:1.25;">📚 ${esc(lbl)}</div>`;
+              })()}
               ${p.ur ? `<div class="fc-card-ur">${esc(p.ur)}</div>` : ''}
               ${spouses.length ? `<div class="fc-card-spouse">♥ ${esc(spouses.join(' · '))}</div>` : ''}
               ${p.notes ? `<div class="fc-card-note">${esc(p.notes)}</div>` : ''}
