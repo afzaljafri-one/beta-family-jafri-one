@@ -54,6 +54,7 @@ const state = {
 const BOOKS = [
   { id: 'WELCOME', cls: 'tab-welcome', label: 'Home (Shajra Preface)', mobileLabel: 'Home', rootUid: null, desc: 'Shajra Khandan-e-Saadat' },
   { id: 'ORIGINS', cls: 'tab-origins', label: 'Banu Hashim (Qusayy) to Syed Naimatullah', mobileLabel: 'Origins (Beta)', rootUid: 'G_M5', desc: 'Generations -4–30 (Beta)' },
+  { id: 'SADIQ_BRANCHES', cls: 'tab-origins', label: "Ja'far al-Sadiq's Other Branches (Beta)", mobileLabel: 'Sadiq Branches', rootUid: 'G5_HUB', desc: 'Uraydi, Ismaili, Ishaq & Dibaj' },
   { id: 'TRUNK_1', cls: 'tab-trunk1', topFlags: '🇮🇶 → 🇮🇳', label: 'Qazi Syed Ibraheem to Qazi Syed Hafeez Ali', mobileLabel: 'Ibraheem–Hafeez', rootUid: 'K_31', desc: 'Generations 31–35' },
   { id: 'TRUNK_2', cls: 'tab-trunk2', label: 'Qazi Syed Hafeez Ali to Qazi Syed Shair Ali', mobileLabel: 'Hafeez–Shair', rootUid: 'K_35', desc: 'Generations 35–38' },
   { id: 'A', cls: 'tab-a', label: 'Syed Sarfaraz Ali (A)', mobileLabel: 'Branch A', rootUid: 'K_39.1', desc: 'Branch A · 235 People' },
@@ -832,7 +833,7 @@ function jumpToPerson(uid, opts = { pushUrl: true }) {
 }
 
 function buildBookOrders() {
-  const roots = { ORIGINS: 'G_M5', TRUNK_1: 'K_31', TRUNK_2: 'K_35', A: 'K_39.1', B: 'K_39.2', C: 'K_39.3' };
+  const roots = { ORIGINS: 'G_M5', SADIQ_BRANCHES: 'G5_HUB', TRUNK_1: 'K_31', TRUNK_2: 'K_35', A: 'K_39.1', B: 'K_39.2', C: 'K_39.3' };
   for (const [bookId, rootUid] of Object.entries(roots)) {
     const order = [];
     const seenM = new Set();
