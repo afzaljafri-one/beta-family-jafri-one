@@ -1,8 +1,8 @@
 {
   "meta": {
-    "canonicalIndividuals": 572,
+    "canonicalIndividuals": 583,
     "externalIndividuals": 130,
-    "totalMarriages": 277,
+    "totalMarriages": 284,
     "sameBloodlineMarriages": 7,
     "crossBranchMarriages": 7,
     "externalSpouseMarriages": 124,
@@ -13635,6 +13635,193 @@
       "verificationStatus": "Grade B — Umdat al-Talib",
       "notes": "[Beta Research Extension] Documented son of Ishaq al-Mutamin in Umdat al-Talib.",
       "slug": "al-qasim-ibn-ishaq-al-mutamin-beta-grade-b-7-q2"
+    },
+    "G7_AWK_COL": {
+      "uid": "G7_AWK_COL",
+      "isCanonical": true,
+      "lineageId": "7.K2",
+      "name": "Syed Abdullah al-Awkalani — Umdat al-Talib & Katkoi Kazmi Parallels [Beta]",
+      "ur": "سید عبد اللہ العوكلاني — شواہد عمدة الطالب و کاظمی امروہہ",
+      "gender": "male",
+      "generation": 7,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G6_KAZIM_COL",
+      "motherUid": null,
+      "canonicalParentUid": "G6_KAZIM_COL",
+      "sourcePages": [],
+      "verificationStatus": "Grade B/F — Umdat al-Talib & Shajrat-e-Sadat-e-Amroha (1960)",
+      "notes": "[Beta Reference Branch] Parallel to canonical G7 (Syed Abdullah). Shows (1) Umdat al-Talib's documented sons Musa & Muhammad, and (2) the separate Katkoi Amroha Kazmi line from the 1960 Karachi book (pp. 155–156).",
+      "slug": "syed-abdullah-al-awkalani-umdat-al-talib-katkoi-kazmi-parallels-beta-7-k2"
+    },
+    "G8_AWK_MUSA": {
+      "uid": "G8_AWK_MUSA",
+      "isCanonical": true,
+      "lineageId": "8.AW1",
+      "name": "Musa ibn Abdullah al-Awkalani [Beta · Grade B]",
+      "ur": "موسیٰ بن عبد اللہ العوكلاني",
+      "gender": "male",
+      "generation": 8,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G7_AWK_COL",
+      "motherUid": null,
+      "canonicalParentUid": "G7_AWK_COL",
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Umdat al-Talib & Sirr al-Silsila",
+      "notes": "[Beta Reference] Nisibin, Iraq. Umdat al-Talib & Abu Nasr al-Bukhari state Abdullah al-Awkalani's surviving progeny continued primarily through Musa.",
+      "slug": "musa-ibn-abdullah-al-awkalani-beta-grade-b-8-aw1"
+    },
+    "G9_AWK_MUH_M": {
+      "uid": "G9_AWK_MUH_M",
+      "isCanonical": true,
+      "lineageId": "9.AW1",
+      "name": "Muhammad ibn Musa al-Awkalani [Beta · Grade B]",
+      "ur": "محمد بن موسیٰ العوكلاني",
+      "gender": "male",
+      "generation": 9,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G8_AWK_MUSA",
+      "motherUid": null,
+      "canonicalParentUid": "G8_AWK_MUSA",
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Umdat al-Talib",
+      "notes": "[Beta Reference] Nisibin, Iraq. Father of Jafar al-Aswad (Zanqah).",
+      "slug": "muhammad-ibn-musa-al-awkalani-beta-grade-b-9-aw1"
+    },
+    "G10_ZANQAH": {
+      "uid": "G10_ZANQAH",
+      "isCanonical": true,
+      "lineageId": "10.AW1",
+      "name": "Jafar al-Aswad (Zanqah) ibn Muhammad [Beta · Grade B]",
+      "ur": "جعفر الاسود (زنقاح)",
+      "gender": "male",
+      "generation": 10,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G9_AWK_MUH_M",
+      "motherUid": null,
+      "canonicalParentUid": "G9_AWK_MUH_M",
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Umdat al-Talib",
+      "notes": "[Beta Reference] Progenitor of Banu Zanqah & Ibn al-Umariyya (Umdat al-Talib).",
+      "slug": "jafar-al-aswad-zanqah-ibn-muhammad-beta-grade-b-10-aw1"
+    },
+    "G8_AWK_MUH": {
+      "uid": "G8_AWK_MUH",
+      "isCanonical": true,
+      "lineageId": "8.AW2",
+      "name": "Muhammad ibn Abdullah al-Awkalani [Beta · Grade B]",
+      "ur": "محمد بن عبد اللہ العوكلاني",
+      "gender": "male",
+      "generation": 8,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G7_AWK_COL",
+      "motherUid": null,
+      "canonicalParentUid": "G7_AWK_COL",
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Umdat al-Talib & al-Majdi",
+      "notes": "[Beta Reference] Second documented son of Abdullah al-Awkalani; descendant line in Ramla (al-Umari).",
+      "slug": "muhammad-ibn-abdullah-al-awkalani-beta-grade-b-8-aw2"
+    },
+    "G8_KATKOI_JAFAR": {
+      "uid": "G8_KATKOI_JAFAR",
+      "isCanonical": true,
+      "lineageId": "8.KZ",
+      "name": "Syed Jafar (Katkoi Amroha Kazmi line) [Beta · Grade C]",
+      "ur": "سید جعفر (سادات کاظمی امروہہ)",
+      "gender": "male",
+      "generation": 8,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G7_AWK_COL",
+      "motherUid": null,
+      "canonicalParentUid": "G7_AWK_COL",
+      "sourcePages": [],
+      "verificationStatus": "Grade C — Shajrat-e-Sadat-e-Amroha (1960, p. 155)",
+      "notes": "[Beta Reference — Separate Amroha Kazmi Family] Listed at Gen 8 after Abdullah in the Katkoi Amroha Kazmi shajra (distinct from canonical G8 Syed Hamam).",
+      "slug": "syed-jafar-katkoi-amroha-kazmi-line-beta-grade-c-8-kz"
+    },
+    "G22_MIR_DOST": {
+      "uid": "G22_MIR_DOST",
+      "isCanonical": true,
+      "lineageId": "22.KZ",
+      "name": "Mir Dost Marvi (Humayun Era) [Beta · Grade C]",
+      "ur": "میر دوست مروی",
+      "gender": "male",
+      "generation": 22,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G8_KATKOI_JAFAR",
+      "motherUid": null,
+      "canonicalParentUid": "G8_KATKOI_JAFAR",
+      "sourcePages": [],
+      "verificationStatus": "Grade C — Shajrat-e-Sadat-e-Amroha (1960, p. 155)",
+      "notes": "[Beta Reference] Came to India with Emperor Humayun (1530–1556 CE); intervening Katkoi Kazmi generations in 1960 book.",
+      "slug": "mir-dost-marvi-humayun-era-beta-grade-c-22-kz"
+    },
+    "G23_KHWAJA_HUSAIN": {
+      "uid": "G23_KHWAJA_HUSAIN",
+      "isCanonical": true,
+      "lineageId": "23.KZ",
+      "name": "Khwaja Husain (Akbar Era, 994 AH Farman) [Beta · Grade C]",
+      "ur": "خواجہ حسین",
+      "gender": "male",
+      "generation": 23,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G22_MIR_DOST",
+      "motherUid": null,
+      "canonicalParentUid": "G22_MIR_DOST",
+      "sourcePages": [],
+      "verificationStatus": "Grade C — Shajrat-e-Sadat-e-Amroha (1960, p. 155)",
+      "notes": "[Beta Reference] 994 AH Mughal farman cited in 1960 book (p. 155).",
+      "slug": "khwaja-husain-akbar-era-994-ah-farman-beta-grade-c-23-kz"
+    },
+    "G34_MIR_ASHRAF": {
+      "uid": "G34_MIR_ASHRAF",
+      "isCanonical": true,
+      "lineageId": "34.KZ",
+      "name": "Mir Muhammad Ashraf (Katkoi, Amroha) [Beta · Grade C]",
+      "ur": "میر محمد اشرف (کٹکوئی امروہہ)",
+      "gender": "male",
+      "generation": 34,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G23_KHWAJA_HUSAIN",
+      "motherUid": null,
+      "canonicalParentUid": "G23_KHWAJA_HUSAIN",
+      "sourcePages": [],
+      "verificationStatus": "Grade C — Shajrat-e-Sadat-e-Amroha (1960, p. 155)",
+      "notes": "[Beta Reference] Settled in Amroha during the reign of Muhammad Shah (18th c.); intervening generations in 1960 book.",
+      "slug": "mir-muhammad-ashraf-katkoi-amroha-beta-grade-c-34-kz"
+    },
+    "G6_CHILLA_RAJAH": {
+      "uid": "G6_CHILLA_RAJAH",
+      "isCanonical": true,
+      "lineageId": "6.JF2",
+      "name": "Syed Rajah Ismail (Mohalla Chilla Amroha Jafri) [Beta · Grade F]",
+      "ur": "سید راجہ اسماعیل (سادات جعفری محلہ چلہ امروہہ)",
+      "gender": "male",
+      "generation": 6,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G5_HUB",
+      "motherUid": null,
+      "canonicalParentUid": "G5_HUB",
+      "sourcePages": [],
+      "verificationStatus": "Grade F — Shajrat-e-Sadat-e-Amroha (1960, p. 153 — Author Flagged)",
+      "notes": "[Beta Reference — Separate Amroha Jafri Family] Listed in 1960 Karachi book (p. 153) under Imam Jafar Sadiq; the 1960 author Molvi Syed Basheer Hasan explicitly flagged unusual Indianized names (e.g. Rajah) in this chart.",
+      "slug": "syed-rajah-ismail-mohalla-chilla-amroha-jafri-beta-grade-f-6-jf2"
+    },
+    "G44_WAZIR_ALI": {
+      "uid": "G44_WAZIR_ALI",
+      "isCanonical": true,
+      "lineageId": "44.JF2",
+      "name": "Syed Wazir Ali bin Syed Babar Ali (Mohalla Chilla, Amroha) [Beta · Grade C]",
+      "ur": "سید وزیر علی بن سید ببر علی",
+      "gender": "male",
+      "generation": 44,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G6_CHILLA_RAJAH",
+      "motherUid": null,
+      "canonicalParentUid": "G6_CHILLA_RAJAH",
+      "sourcePages": [],
+      "verificationStatus": "Grade C — Shajrat-e-Sadat-e-Amroha (1960, p. 153)",
+      "notes": "[Beta Reference] Moved from Moradabad and settled in Mohalla Chilla, Amroha (intervening generations in 1960 book p. 153).",
+      "slug": "syed-wazir-ali-bin-syed-babar-ali-mohalla-chilla-amroha-beta-grade-c-44-jf2"
     }
   },
   "marriages": {
@@ -17521,7 +17708,8 @@
         "G6_DIBAJ",
         "G6_AFTAH",
         "G6_ABBAS",
-        "G6_KAZIM_COL"
+        "G6_KAZIM_COL",
+        "G6_CHILLA_RAJAH"
       ],
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Wikidata Q170046 & Umdat al-Talib",
@@ -17982,7 +18170,8 @@
       "marriageOrder": 1,
       "marriageType": "single-recorded-parent",
       "childrenUids": [
-        "G7_RIDHA"
+        "G7_RIDHA",
+        "G7_AWK_COL"
       ],
       "sourcePages": [],
       "verificationStatus": "Grade A — Twelver Imamate",
@@ -18247,6 +18436,99 @@
       "sourcePages": [],
       "verificationStatus": "Grade B — Umdat al-Talib",
       "note": "Sons of Muhammad al-Dibaj"
+    },
+    "MAR_BETA_AWK_HUB": {
+      "marriageId": "MAR_BETA_AWK_HUB",
+      "partner1Uid": "G7_AWK_COL",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G8_AWK_MUSA",
+        "G8_AWK_MUH",
+        "G8_KATKOI_JAFAR"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade B/C — Umdat al-Talib & 1960 Amroha Book",
+      "note": "Awkalani & Katkoi Kazmi branches"
+    },
+    "MAR_BETA_AWK_M1": {
+      "marriageId": "MAR_BETA_AWK_M1",
+      "partner1Uid": "G8_AWK_MUSA",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G9_AWK_MUH_M"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Umdat al-Talib",
+      "note": "Musa -> Muhammad ibn Musa"
+    },
+    "MAR_BETA_AWK_M2": {
+      "marriageId": "MAR_BETA_AWK_M2",
+      "partner1Uid": "G9_AWK_MUH_M",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G10_ZANQAH"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Umdat al-Talib",
+      "note": "Muhammad ibn Musa -> Jafar Zanqah"
+    },
+    "MAR_BETA_KZ1": {
+      "marriageId": "MAR_BETA_KZ1",
+      "partner1Uid": "G8_KATKOI_JAFAR",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G22_MIR_DOST"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade C — 1960 Amroha Book",
+      "note": "Katkoi Kazmi -> Mir Dost Marvi"
+    },
+    "MAR_BETA_KZ2": {
+      "marriageId": "MAR_BETA_KZ2",
+      "partner1Uid": "G22_MIR_DOST",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G23_KHWAJA_HUSAIN"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade C — 1960 Amroha Book",
+      "note": "Mir Dost Marvi -> Khwaja Husain"
+    },
+    "MAR_BETA_KZ3": {
+      "marriageId": "MAR_BETA_KZ3",
+      "partner1Uid": "G23_KHWAJA_HUSAIN",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G34_MIR_ASHRAF"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade C — 1960 Amroha Book",
+      "note": "Khwaja Husain -> Mir Muhammad Ashraf"
+    },
+    "MAR_BETA_CH1": {
+      "marriageId": "MAR_BETA_CH1",
+      "partner1Uid": "G6_CHILLA_RAJAH",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G44_WAZIR_ALI"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade C/F — 1960 Amroha Book p. 153",
+      "note": "Mohalla Chilla Amroha Jafri line"
     }
   },
   "verificationRegister": [
