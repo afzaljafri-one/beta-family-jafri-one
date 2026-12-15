@@ -401,6 +401,25 @@ body.lang-ur .lineage-num {
   transition: transform 0.15s ease, border-color 0.15s ease;
 }
 .child-row-card:hover { transform: translateY(-1px); border-color: var(--burgundy); }
+.character-card.our-jafri-line,
+.child-row-card.our-jafri-line {
+  border: 2.5px solid #047857 !important;
+  border-left: 6px solid #047857 !important;
+  background: linear-gradient(180deg, #ecfdf5 0%, #fef9c3 100%) !important;
+  box-shadow: 0 4px 12px rgba(4, 120, 87, 0.18);
+}
+.our-jafri-badge {
+  display: inline-block;
+  background: #047857;
+  color: #fef08a;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 6px;
+  margin-bottom: 5px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
 .child-row-card .child-avatar { display: flex; align-items: center; justify-content: center; }
 .child-row-card .child-info { min-width: 0; }
 .child-row-card .char-name { font-size: 1.06rem; margin: 0 0 3px; }

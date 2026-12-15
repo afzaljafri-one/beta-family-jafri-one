@@ -271,13 +271,34 @@ function renderHistoryBadge(p) {
   return `<div class="history-title-pill">${escapeHtml(hn.badge)}</div>`;
 }
 
+function isOurJafriTrunk(p) {
+  if (!p || !p.isCanonical) return false;
+  if (p.generation > 38) return false;
+  if (['N_361', 'N_360', 'N_359'].includes(p.uid)) return false;
+  if (['G6', 'G7', 'K_31', 'K_32', 'K_38'].includes(p.uid)) return true;
+  if (p.generation < 6) return false;
+  const n = p.notes || '';
+  if (n.includes('[Beta Research') || n.includes('[Beta Reference')) return false;
+  return true;
+}
+
+function renderOurJafriBadge(p) {
+  if (!isOurJafriTrunk(p)) return '';
+  const txt = p.uid === 'G6'
+    ? '★ CONNECTS TO OUR JAFRI FAMILY TREE (466 MEMBERS)'
+    : '★ OUR DIRECT JAFRI FAMILY LINE';
+  return `<div class="our-jafri-badge">${txt}</div>`;
+}
+
 function renderPersonTile(p, roleLabel) {
   const cls = p.originBranch === 'Branch A' ? 'branch-a' : (p.originBranch === 'Branch B' ? 'branch-b' : '');
+  const ourCls = isOurJafriTrunk(p) ? 'our-jafri-line' : '';
   const parentsHtml = renderParentsHtml(p);
   const ext = getExternalDetails(p);
   const showSecondaryUrdu = state.lang !== 'ur' && p.ur;
   return `
-    <article class="character-card ${cls}">
+    <article class="character-card ${cls} ${ourCls}">
+      ${renderOurJafriBadge(p)}
       <div>${getCharacterSvg(p)}</div>
       <div class="role-label">${escapeHtml(roleLabel)}</div>
       <h3 class="char-name">${formatNameWithLineage(p)}</h3>
@@ -619,8 +640,8 @@ function renderFamilyPage() {
     storyLead = `${t(L, 'meetPrefix')} ${n1}.`;
   }
 
-  const isOurDirectAfterSadiq = p1.isCanonical && !['N_361', 'N_360', 'N_359'].includes(p1.uid) && (['G6', 'G7', 'K_31', 'K_32', 'K_38'].includes(p1.uid) || (p1.generation >= 6 && !(p1.notes || '').includes('[Beta Research') && !(p1.notes || '').includes('[Beta Reference')));
-  const ourDirectBanner = isOurDirectAfterSadiq && p1.generation <= 38 ? `
+  const isOurDirectAfterSadiq = isOurJafriTrunk(p1);
+  const ourDirectBanner = isOurDirectAfterSadiq ? `
     <div style="background:linear-gradient(90deg,#065f46,#047857);color:#fef08a;padding:8px 12px;border-radius:10px;font-size:12.5px;font-weight:800;text-align:center;margin-bottom:12px;border:1.5px solid #c89b3c;box-shadow:0 3px 10px rgba(4,120,87,0.18);">
       ★ ${p1.uid === 'G6' ? 'DIRECT CONNECTION TO OUR JAFRI FAMILY TREE (Via Imam Moosa Kaazim → 466 Members)' : 'OUR DIRECT JAFRI FAMILY LINEAGE (From Imam Jafar Sadiq → Imam Moosa Kaazim)'}
     </div>
@@ -685,9 +706,10 @@ function renderFamilyPage() {
         const totalKChildren = kMarriages.reduce((sum, mid) => sum + state.model.marriages[mid].childrenUids.length, 0);
         const kFirstWord = firstDisplayWord(k);
         return `
-          <article class="child-row-card" data-jump-person="${escapeHtml(k.uid)}">
+          <article class="child-row-card ${isOurJafriTrunk(k) ? 'our-jafri-line' : ''}" data-jump-person="${escapeHtml(k.uid)}">
             <div class="child-avatar">${getCharacterSvg(k)}</div>
             <div class="child-info">
+              ${renderOurJafriBadge(k)}
               <h4 class="char-name">${formatNameWithLineage(k)}</h4>
               ${state.lang !== 'ur' && k.ur ? `<div class="char-urdu urdu urdu-block" style="font-size:1.05rem;margin-bottom:2px;" lang="ur">${escapeHtml(k.ur)}</div>` : ''}
               ${renderHistoryBadge(k)}
