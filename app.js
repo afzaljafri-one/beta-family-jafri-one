@@ -54,8 +54,8 @@ const state = {
 const BOOKS = [
   { id: 'WELCOME', cls: 'tab-welcome', label: 'Home (Shajra Preface)', mobileLabel: 'Home', rootUid: null, desc: 'Shajra Khandan-e-Saadat' },
   { id: 'ORIGINS', cls: 'tab-origins', label: 'Hazrat Ibraheem (AS) to Syed Naimatullah (Beta)', mobileLabel: 'Origins (Beta)', rootUid: 'G_IBRAHEEM', desc: 'Generations -22–30 (Beta)' },
-  { id: 'HASANID_BRANCHES', cls: 'tab-origins', label: 'Hasanid & Ahl al-Bayt (Beta)', mobileLabel: 'Hasanid', rootUid: 'G1_ALI_COL', desc: 'Hasan, Abbas & Al-Hanafiyyah' },
-  { id: 'SADIQ_BRANCHES', cls: 'tab-origins', label: "Ja'far al-Sadiq's Other Branches (Beta)", mobileLabel: 'Sadiq Branches', rootUid: 'G5_HUB', desc: 'Uraydi, Ismaili, Bohra, Ishaq & Ridhawi' },
+  { id: 'HASANID_BRANCHES', cls: 'tab-origins', label: 'Hasanid & Ahl al-Bayt', mobileLabel: 'Hasanid', rootUid: 'G1_ALI_COL', desc: 'Hasan, Abbas & Al-Hanafiyyah' },
+  { id: 'SADIQ_BRANCHES', cls: 'tab-origins', label: "Ja'far al-Sadiq's Other Branches", mobileLabel: 'Sadiq Branches', rootUid: 'G5_HUB', desc: 'Uraydi, Ismaili, Bohra, Ishaq & Ridhawi' },
   { id: 'TRUNK_1', cls: 'tab-trunk1', topFlags: '🇮🇶 → 🇮🇳', label: 'Qazi Syed Ibraheem to Qazi Syed Hafeez Ali', mobileLabel: 'Ibraheem–Hafeez', rootUid: 'K_31', desc: 'Generations 31–35' },
   { id: 'TRUNK_2', cls: 'tab-trunk2', label: 'Qazi Syed Hafeez Ali to Qazi Syed Shair Ali', mobileLabel: 'Hafeez–Shair', rootUid: 'K_35', desc: 'Generations 35–38' },
   { id: 'A', cls: 'tab-a', label: 'Syed Sarfaraz Ali (A)', mobileLabel: 'Branch A', rootUid: 'K_39.1', desc: 'Branch A · 235 People' },
@@ -301,9 +301,9 @@ function getBetaSourceLabel(p) {
   const ver = p.verificationStatus || '';
   const isBeta = notes.includes('[Beta') || ver.startsWith('Grade ') || ver.startsWith('Verified (');
   if (!isBeta) return '';
-  const srcMatch = notes.match(/Source:\s*([^.\n]+(?:\.[^.\n]+)?)/i);
+  const srcMatch = notes.match(/Source:\s*([^\n]+?)(?:\.\s|$)/i);
   if (srcMatch && srcMatch[1]) {
-    const cleaned = srcMatch[1].replace(/https?:\/\/en\.wikipedia\.org\/wiki\//i, 'Wikipedia: ').trim();
+    const cleaned = srcMatch[1].replace(/https?:\/\/en\.wikipedia\.org\/wiki\/([^\s]+)/i, 'Wikipedia ($1)').replace(/_/g, ' ').trim();
     return `Source: ${cleaned}`;
   }
   return ver ? `Source: ${ver.replace(/^Verified\s*\((.+)\)$/i, '$1')}` : '';
@@ -853,7 +853,7 @@ function openChaptersDrawer() {
   const groups = [
     { title: 'Main Family Tree', ids: ['WELCOME', 'ORIGINS', 'TRUNK_1', 'TRUNK_2'] },
     { title: 'Branches', ids: ['A', 'B', 'C'] },
-    { title: 'Beta Research', ids: ['HASANID_BRANCHES', 'SADIQ_BRANCHES'] },
+    { title: 'Broad Research', ids: ['HASANID_BRANCHES', 'SADIQ_BRANCHES'] },
   ];
   const dotFor = (id) => id === 'A' ? '🔴 ' : (id === 'B' ? '🟢 ' : (id === 'C' ? '🟠 ' : (id.includes('BRANCHES') ? '🧪 ' : (id === 'WELCOME' ? '🏠 ' : ''))));
   const wrap = document.createElement('div');
@@ -1504,7 +1504,7 @@ function openAdminModal(mode) {
 
 async function init() {
   const [resp, shajraResp, additions] = await Promise.all([
-    fetch(`${BASE_PATH}storybook-model.json?v=20261215o`),
+    fetch(`${BASE_PATH}storybook-model.json?v=20261215p`),
     fetch(`${BASE_PATH}shajra-preface.json`),
     fetchLiveAdditions().catch(() => ({ spouses: [], children: [], photos: [] }))
   ]);
