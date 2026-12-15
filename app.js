@@ -837,18 +837,75 @@ function renderFamilyPage() {
   `;
 }
 
+function openChaptersDrawer() {
+  if (document.getElementById('chaptersDrawerBackdrop')) return;
+  const tabDict = t(state.lang, 'tabs');
+  const getLbl = (id) => {
+    const b = BOOKS.find(x => x.id === id);
+    const td = tabDict[id] || { label: b?.label || id };
+    return `${b?.topFlags ? b.topFlags.replace(/\s+/g, '') + ' ' : ''}${td.label}`;
+  };
+  const groups = [
+    { title: 'Main Family Tree', ids: ['WELCOME', 'ORIGINS', 'TRUNK_1', 'TRUNK_2'] },
+    { title: 'Branches', ids: ['A', 'B', 'C'] },
+    { title: 'Beta Research', ids: ['HASANID_BRANCHES', 'SADIQ_BRANCHES'] },
+  ];
+  const dotFor = (id) => id === 'A' ? '🔴 ' : (id === 'B' ? '🟢 ' : (id === 'C' ? '🟠 ' : (id.includes('BRANCHES') ? '🧪 ' : (id === 'WELCOME' ? '🏠 ' : ''))));
+  const wrap = document.createElement('div');
+  wrap.id = 'chaptersDrawerBackdrop';
+  wrap.className = 'toc-drawer-backdrop';
+  wrap.innerHTML = `
+    <aside class="toc-drawer" role="dialog" aria-label="Shajra Chapters">
+      <div class="toc-drawer-head">
+        <span>📖 Shajra Chapters</span>
+        <button type="button" class="toc-drawer-close" aria-label="Close">✕</button>
+      </div>
+      ${groups.map(g => `
+        <div class="toc-drawer-group">${escapeHtml(g.title)}</div>
+        ${g.ids.map(id => `
+          <button type="button" class="toc-drawer-item ${state.activeBook === id ? 'active' : ''}" data-drawer-book="${id}">
+            ${dotFor(id)}${escapeHtml(getLbl(id))}
+          </button>
+        `).join('')}
+      `).join('')}
+      <a href="${escapeHtml(BASE_PATH)}flowchart/" class="toc-drawer-item flow">🌳 Flowchart (All 679)</a>
+    </aside>
+  `;
+  document.body.appendChild(wrap);
+  const close = () => wrap.remove();
+  wrap.addEventListener('click', (e) => {
+    if (e.target === wrap || e.target.closest('.toc-drawer-close')) { close(); return; }
+    const btn = e.target.closest('[data-drawer-book]');
+    if (btn) {
+      const bid = btn.getAttribute('data-drawer-book');
+      close();
+      openBook(bid);
+    }
+  });
+}
+
 function renderBookTabs() {
   const tabDict = t(state.lang, 'tabs');
-  document.getElementById('bookTabs').innerHTML = BOOKS.map(b => {
-    const td = tabDict[b.id] || { label: b.label, mobile: b.mobileLabel || b.label };
-    return `
-      <button type="button" class="journey-dot ${b.cls || ''} ${state.activeBook === b.id ? 'active' : ''}" data-open-book="${b.id}">
-        ${b.topFlags ? `<span class="tab-top-flags">${escapeHtml(b.topFlags)}</span>` : ''}
-        <span class="tab-label-desktop">${escapeHtml(td.label)}</span>
-        <span class="tab-label-mobile">${b.topFlags ? `${escapeHtml(b.topFlags.replace(/\s+/g, ''))} ` : ''}${escapeHtml(td.mobile)}</span>
-      </button>
-    `;
-  }).join('') + `<a href="${escapeHtml(BASE_PATH)}flowchart/" class="journey-dot" style="background:#92400e;color:#fef3c7;border-color:#d97706;text-decoration:none;"><span class="tab-label-desktop">🌳 Flowchart (All 679)</span><span class="tab-label-mobile">🌳 Flowchart</span></a>`;
+  const activeB = BOOKS.find(b => b.id === state.activeBook) || BOOKS[0];
+  const td = tabDict[activeB.id] || { label: activeB.label, mobile: activeB.mobileLabel || activeB.label };
+  const flags = activeB.topFlags ? `${activeB.topFlags.replace(/\s+/g, '')} ` : '';
+  document.getElementById('bookTabs').innerHTML = `
+    <div class="toc-strip-bar">
+      <div class="toc-strip-left">
+        <button type="button" id="toggleChaptersBtn" class="toc-toggle-btn">☰ Chapters</button>
+        <span class="toc-current-crumb">
+          <span class="tab-label-desktop">${escapeHtml(flags + td.label)}</span>
+          <span class="tab-label-mobile">${escapeHtml(flags + (td.mobile || td.label))}</span>
+        </span>
+      </div>
+      <a href="${escapeHtml(BASE_PATH)}flowchart/" class="toc-flow-btn">
+        <span class="tab-label-desktop">🌳 Flowchart (All 679)</span>
+        <span class="tab-label-mobile">🌳 679</span>
+      </a>
+    </div>
+  `;
+  const tog = document.getElementById('toggleChaptersBtn');
+  if (tog) tog.addEventListener('click', openChaptersDrawer);
 }
 
 function openBook(bookId, opts = { pushUrl: true }) {
@@ -1406,7 +1463,7 @@ function openAdminModal(mode) {
 
 async function init() {
   const [resp, shajraResp, additions] = await Promise.all([
-    fetch(`${BASE_PATH}storybook-model.json?v=20261215j`),
+    fetch(`${BASE_PATH}storybook-model.json?v=20261215k`),
     fetch(`${BASE_PATH}shajra-preface.json`),
     fetchLiveAdditions().catch(() => ({ spouses: [], children: [], photos: [] }))
   ]);
