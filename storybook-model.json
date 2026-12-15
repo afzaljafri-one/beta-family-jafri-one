@@ -1,8 +1,8 @@
 {
   "meta": {
-    "canonicalIndividuals": 482,
+    "canonicalIndividuals": 515,
     "externalIndividuals": 130,
-    "totalMarriages": 210,
+    "totalMarriages": 240,
     "sameBloodlineMarriages": 7,
     "crossBranchMarriages": 7,
     "externalSpouseMarriages": 124,
@@ -12105,6 +12105,567 @@
       "verificationStatus": "Grade B — Wikidata Q18595529 (CC0)",
       "notes": "[Beta Research Extension — Grade B] Documented son of Imam Jafar al-Sadiq.",
       "slug": "al-abbas-ibn-jafar-beta-grade-b-6-b"
+    },
+    "G10_UBAYD": {
+      "uid": "G10_UBAYD",
+      "isCanonical": true,
+      "lineageId": "10.U",
+      "name": "Ubaydullah ibn Ahmad al-Muhajir [Beta · Grade B]",
+      "ur": "عبید اللہ بن احمد المہاجر",
+      "gender": "male",
+      "generation": 10,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G9_MUHAJIR",
+      "motherUid": null,
+      "canonicalParentUid": "G9_MUHAJIR",
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Ba Alawi Ansab & Wikidata",
+      "notes": "[Beta Research Extension] d. 993 CE, Hadhramaut. Son of Ahmad al-Muhajir.",
+      "slug": "ubaydullah-ibn-ahmad-al-muhajir-beta-grade-b-10-u"
+    },
+    "G11_ALAWI1": {
+      "uid": "G11_ALAWI1",
+      "isCanonical": true,
+      "lineageId": "11.U",
+      "name": "Alawi al-Awwal ibn Ubaydullah [Beta · Grade B]",
+      "ur": "علوی اول بن عبید اللہ",
+      "gender": "male",
+      "generation": 11,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G10_UBAYD",
+      "motherUid": null,
+      "canonicalParentUid": "G10_UBAYD",
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Ba Alawi Ansab & Wikidata",
+      "notes": "[Beta Research Extension] First of the lineage born in Hadhramaut; eponym of Ba Alawi Sadaat.",
+      "slug": "alawi-al-awwal-ibn-ubaydullah-beta-grade-b-11-u"
+    },
+    "G12_SAWMA": {
+      "uid": "G12_SAWMA",
+      "isCanonical": true,
+      "lineageId": "12.U",
+      "name": "Muhammad Sahib al-Sawma'ah [Beta · Grade B]",
+      "ur": "محمد صاحب الصومعہ",
+      "gender": "male",
+      "generation": 12,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G11_ALAWI1",
+      "motherUid": null,
+      "canonicalParentUid": "G11_ALAWI1",
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Ba Alawi Ansab & Wikidata",
+      "notes": "[Beta Research Extension] Hadhramaut, Yemen.",
+      "slug": "muhammad-sahib-al-sawma-ah-beta-grade-b-12-u"
+    },
+    "G13_ALAWI2": {
+      "uid": "G13_ALAWI2",
+      "isCanonical": true,
+      "lineageId": "13.U",
+      "name": "Alawi al-Thani ibn Muhammad [Beta · Grade B]",
+      "ur": "علوی ثانی بن محمد",
+      "gender": "male",
+      "generation": 13,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G12_SAWMA",
+      "motherUid": null,
+      "canonicalParentUid": "G12_SAWMA",
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Ba Alawi Ansab & Wikidata",
+      "notes": "[Beta Research Extension] Hadhramaut, Yemen.",
+      "slug": "alawi-al-thani-ibn-muhammad-beta-grade-b-13-u"
+    },
+    "G14_KHALI": {
+      "uid": "G14_KHALI",
+      "isCanonical": true,
+      "lineageId": "14.U",
+      "name": "Ali Khali Qasam [Beta · Grade B]",
+      "ur": "علی خالع قسم",
+      "gender": "male",
+      "generation": 14,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G13_ALAWI2",
+      "motherUid": null,
+      "canonicalParentUid": "G13_ALAWI2",
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Ba Alawi Ansab & Wikidata",
+      "notes": "[Beta Research Extension] d. 1134 CE, Tarim, Yemen.",
+      "slug": "ali-khali-qasam-beta-grade-b-14-u"
+    },
+    "G15_MIRBAT": {
+      "uid": "G15_MIRBAT",
+      "isCanonical": true,
+      "lineageId": "15.U",
+      "name": "Muhammad Sahib Mirbat [Beta · Grade B]",
+      "ur": "محمد صاحب مرباط",
+      "gender": "male",
+      "generation": 15,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G14_KHALI",
+      "motherUid": null,
+      "canonicalParentUid": "G14_KHALI",
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Ba Alawi Ansab & Wikidata",
+      "notes": "[Beta Research Extension] d. 1161 CE, Mirbat, Oman.",
+      "slug": "muhammad-sahib-mirbat-beta-grade-b-15-u"
+    },
+    "G16_ALI_FAQIH": {
+      "uid": "G16_ALI_FAQIH",
+      "isCanonical": true,
+      "lineageId": "16.U",
+      "name": "Ali ibn Muhammad Sahib Mirbat [Beta · Grade B]",
+      "ur": "علی بن محمد صاحب مرباط",
+      "gender": "male",
+      "generation": 16,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G15_MIRBAT",
+      "motherUid": null,
+      "canonicalParentUid": "G15_MIRBAT",
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Ba Alawi Ansab & Wikidata",
+      "notes": "[Beta Research Extension] Tarim, Yemen.",
+      "slug": "ali-ibn-muhammad-sahib-mirbat-beta-grade-b-16-u"
+    },
+    "G17_FAQIH": {
+      "uid": "G17_FAQIH",
+      "isCanonical": true,
+      "lineageId": "17.U",
+      "name": "Muhammad al-Faqih al-Muqaddam (1179–1255 CE) [Beta · Grade A]",
+      "ur": "محمد الفقیہ المقدم",
+      "gender": "male",
+      "generation": 17,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G16_ALI_FAQIH",
+      "motherUid": null,
+      "canonicalParentUid": "G16_ALI_FAQIH",
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Ba Alawi Ansab & Wikidata",
+      "notes": "[Beta Research Extension] 1179–1255 CE, Tarim, Yemen. Founder of the Ba Alawi Sufi order; ancestor of Al-Jufri, Al-Attas, Al-Haddad, and Al-Aidarus families (Wikidata Q14933250).",
+      "slug": "muhammad-al-faqih-al-muqaddam-1179-1255-ce-beta-grade-a-17-u"
+    },
+    "G7_BAGHDADI": {
+      "uid": "G7_BAGHDADI",
+      "isCanonical": true,
+      "lineageId": "7.U2",
+      "name": "Syed Muhammad Baghdadi [Beta · Grade E]",
+      "ur": "سید محمد بغدادی",
+      "gender": "male",
+      "generation": 7,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G6_URAYDI",
+      "motherUid": null,
+      "canonicalParentUid": "G6_URAYDI",
+      "sourcePages": [],
+      "verificationStatus": "Grade E — GitHub jafri-genealogy_tree (uncited)",
+      "notes": "[Beta Research Extension — Grade E] From syedmoazzamjafri5/jafri-genealogy_tree (Sadaat-e-Jafari, Gujrat PK).",
+      "slug": "syed-muhammad-baghdadi-beta-grade-e-7-u2"
+    },
+    "G8_BAGHDADI": {
+      "uid": "G8_BAGHDADI",
+      "isCanonical": true,
+      "lineageId": "8.U2",
+      "name": "Syed Hassan Baghdadi [Beta · Grade E]",
+      "ur": "سید حسن بغدادی",
+      "gender": "male",
+      "generation": 8,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G7_BAGHDADI",
+      "motherUid": null,
+      "canonicalParentUid": "G7_BAGHDADI",
+      "sourcePages": [],
+      "verificationStatus": "Grade E — GitHub jafri-genealogy_tree",
+      "notes": "[Beta Research Extension — Grade E] From syedmoazzamjafri5/jafri-genealogy_tree.",
+      "slug": "syed-hassan-baghdadi-beta-grade-e-8-u2"
+    },
+    "G9_MISARI": {
+      "uid": "G9_MISARI",
+      "isCanonical": true,
+      "lineageId": "9.U2",
+      "name": "Syed Abdullah Misari [Beta · Grade E]",
+      "ur": "سید عبد اللہ مصری",
+      "gender": "male",
+      "generation": 9,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G8_BAGHDADI",
+      "motherUid": null,
+      "canonicalParentUid": "G8_BAGHDADI",
+      "sourcePages": [],
+      "verificationStatus": "Grade E — GitHub jafri-genealogy_tree",
+      "notes": "[Beta Research Extension — Grade E] From syedmoazzamjafri5/jafri-genealogy_tree.",
+      "slug": "syed-abdullah-misari-beta-grade-e-9-u2"
+    },
+    "G10_KHWARIZMI": {
+      "uid": "G10_KHWARIZMI",
+      "isCanonical": true,
+      "lineageId": "10.U2",
+      "name": "Syed Muhammad Khwarizmi [Beta · Grade E]",
+      "ur": "سید محمد خوارزمی",
+      "gender": "male",
+      "generation": 10,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G9_MISARI",
+      "motherUid": null,
+      "canonicalParentUid": "G9_MISARI",
+      "sourcePages": [],
+      "verificationStatus": "Grade E — GitHub jafri-genealogy_tree",
+      "notes": "[Beta Research Extension — Grade E] Ancestor of Gujrat Sadaat-e-Jafari line.",
+      "slug": "syed-muhammad-khwarizmi-beta-grade-e-10-u2"
+    },
+    "G11_MAHDI": {
+      "uid": "G11_MAHDI",
+      "isCanonical": true,
+      "lineageId": "11.I",
+      "name": "Abdullah al-Mahdi Billah (873–934 CE) [Beta · Grade A]",
+      "ur": "عبد اللہ المہدی باللہ",
+      "gender": "male",
+      "generation": 11,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G7_MUH_ISMAIL",
+      "motherUid": null,
+      "canonicalParentUid": "G7_MUH_ISMAIL",
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "notes": "[Beta Research Extension] 873–934 CE. 1st Fatimid Caliph (Wikidata Q307629); preceded by concealed Imams Abdullah al-Akbar, Ahmad, and al-Husayn.",
+      "slug": "abdullah-al-mahdi-billah-873-934-ce-beta-grade-a-11-i"
+    },
+    "G12_QAIM": {
+      "uid": "G12_QAIM",
+      "isCanonical": true,
+      "lineageId": "12.I",
+      "name": "Al-Qa'im Bi-Amrillah (893–946 CE) [Beta · Grade A]",
+      "ur": "القائم بامر اللہ",
+      "gender": "male",
+      "generation": 12,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G11_MAHDI",
+      "motherUid": null,
+      "canonicalParentUid": "G11_MAHDI",
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "notes": "[Beta Research Extension] 893–946 CE. 2nd Fatimid Caliph (Wikidata Q293549).",
+      "slug": "al-qa-im-bi-amrillah-893-946-ce-beta-grade-a-12-i"
+    },
+    "G13_MANSUR": {
+      "uid": "G13_MANSUR",
+      "isCanonical": true,
+      "lineageId": "13.I",
+      "name": "Al-Mansur bi-Nasr Allah (913–953 CE) [Beta · Grade A]",
+      "ur": "المنصور بنصر اللہ",
+      "gender": "male",
+      "generation": 13,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G12_QAIM",
+      "motherUid": null,
+      "canonicalParentUid": "G12_QAIM",
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "notes": "[Beta Research Extension] 913–953 CE. 3rd Fatimid Caliph.",
+      "slug": "al-mansur-bi-nasr-allah-913-953-ce-beta-grade-a-13-i"
+    },
+    "G14_MUIZZ": {
+      "uid": "G14_MUIZZ",
+      "isCanonical": true,
+      "lineageId": "14.I",
+      "name": "Al-Mu'izz li-Din Allah (932–975 CE) [Beta · Grade A]",
+      "ur": "المعز لدین اللہ",
+      "gender": "male",
+      "generation": 14,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G13_MANSUR",
+      "motherUid": null,
+      "canonicalParentUid": "G13_MANSUR",
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "notes": "[Beta Research Extension] 932–975 CE. 4th Fatimid Caliph; founded Cairo in 969 CE (Wikidata Q335443).",
+      "slug": "al-mu-izz-li-din-allah-932-975-ce-beta-grade-a-14-i"
+    },
+    "G15_AZIZ": {
+      "uid": "G15_AZIZ",
+      "isCanonical": true,
+      "lineageId": "15.I",
+      "name": "Al-Aziz Billah (955–996 CE) [Beta · Grade A]",
+      "ur": "العزیز باللہ",
+      "gender": "male",
+      "generation": 15,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G14_MUIZZ",
+      "motherUid": null,
+      "canonicalParentUid": "G14_MUIZZ",
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "notes": "[Beta Research Extension] 955–996 CE. 5th Fatimid Caliph.",
+      "slug": "al-aziz-billah-955-996-ce-beta-grade-a-15-i"
+    },
+    "G16_HAKIM": {
+      "uid": "G16_HAKIM",
+      "isCanonical": true,
+      "lineageId": "16.I",
+      "name": "Al-Hakim bi-Amr Allah (985–1021 CE) [Beta · Grade A]",
+      "ur": "الحاکم بامر اللہ",
+      "gender": "male",
+      "generation": 16,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G15_AZIZ",
+      "motherUid": null,
+      "canonicalParentUid": "G15_AZIZ",
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "notes": "[Beta Research Extension] 985–1021 CE. 6th Fatimid Caliph.",
+      "slug": "al-hakim-bi-amr-allah-985-1021-ce-beta-grade-a-16-i"
+    },
+    "G17_ZAHIR": {
+      "uid": "G17_ZAHIR",
+      "isCanonical": true,
+      "lineageId": "17.I",
+      "name": "Al-Zahir li-I'zaz Din Allah (1005–1036 CE) [Beta · Grade A]",
+      "ur": "الظاہر لاعزاز دین اللہ",
+      "gender": "male",
+      "generation": 17,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G16_HAKIM",
+      "motherUid": null,
+      "canonicalParentUid": "G16_HAKIM",
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "notes": "[Beta Research Extension] 1005–1036 CE. 7th Fatimid Caliph.",
+      "slug": "al-zahir-li-i-zaz-din-allah-1005-1036-ce-beta-grade-a-17-i"
+    },
+    "G18_MUSTANSIR": {
+      "uid": "G18_MUSTANSIR",
+      "isCanonical": true,
+      "lineageId": "18.I",
+      "name": "Al-Mustansir Billah (1029–1094 CE) [Beta · Grade A]",
+      "ur": "المستنصر باللہ",
+      "gender": "male",
+      "generation": 18,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G17_ZAHIR",
+      "motherUid": null,
+      "canonicalParentUid": "G17_ZAHIR",
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "notes": "[Beta Research Extension] 1029–1094 CE. 8th Fatimid Caliph (Wikidata Q284619).",
+      "slug": "al-mustansir-billah-1029-1094-ce-beta-grade-a-18-i"
+    },
+    "G19_NIZAR": {
+      "uid": "G19_NIZAR",
+      "isCanonical": true,
+      "lineageId": "19.I",
+      "name": "Nizar ibn al-Mustansir (1045–1095 CE) [Beta · Grade A]",
+      "ur": "نزار بن المستنصر",
+      "gender": "male",
+      "generation": 19,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G18_MUSTANSIR",
+      "motherUid": null,
+      "canonicalParentUid": "G18_MUSTANSIR",
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "notes": "[Beta Research Extension] 1045–1095 CE. Progenitor of the Nizari Ismaili line (Wikidata Q2634332).",
+      "slug": "nizar-ibn-al-mustansir-1045-1095-ce-beta-grade-a-19-i"
+    },
+    "G46_AK1": {
+      "uid": "G46_AK1",
+      "isCanonical": true,
+      "lineageId": "46.I",
+      "name": "Hasan Ali Shah, Aga Khan I (1804–1881 CE) [Beta · Grade A]",
+      "ur": "حسن علی شاہ آغا خان اول",
+      "gender": "male",
+      "generation": 46,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G19_NIZAR",
+      "motherUid": null,
+      "canonicalParentUid": "G19_NIZAR",
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "notes": "[Beta Research Extension] 1804–1881 CE. 46th Nizari Imam (intervening Alamut & Persian Imams not listed individually).",
+      "slug": "hasan-ali-shah-aga-khan-i-1804-1881-ce-beta-grade-a-46-i"
+    },
+    "G47_AK2": {
+      "uid": "G47_AK2",
+      "isCanonical": true,
+      "lineageId": "47.I",
+      "name": "Aqa Ali Shah, Aga Khan II (1830–1885 CE) [Beta · Grade A]",
+      "ur": "آقا علی شاہ آغا خان دوم",
+      "gender": "male",
+      "generation": 47,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G46_AK1",
+      "motherUid": null,
+      "canonicalParentUid": "G46_AK1",
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "notes": "[Beta Research Extension] 1830–1885 CE. 47th Nizari Imam.",
+      "slug": "aqa-ali-shah-aga-khan-ii-1830-1885-ce-beta-grade-a-47-i"
+    },
+    "G48_AK3": {
+      "uid": "G48_AK3",
+      "isCanonical": true,
+      "lineageId": "48.I",
+      "name": "Sir Sultan Mahomed Shah, Aga Khan III (1877–1957 CE) [Beta · Grade A]",
+      "ur": "سر سلطان محمد شاہ آغا خان سوم",
+      "gender": "male",
+      "generation": 48,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G47_AK2",
+      "motherUid": null,
+      "canonicalParentUid": "G47_AK2",
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "notes": "[Beta Research Extension] 1877–1957 CE. 48th Nizari Imam.",
+      "slug": "sir-sultan-mahomed-shah-aga-khan-iii-1877-1957-ce-beta-grade-a-48-i"
+    },
+    "G49_AK4": {
+      "uid": "G49_AK4",
+      "isCanonical": true,
+      "lineageId": "49.I",
+      "name": "Prince Karim al-Husayni, Aga Khan IV (1936–2025 CE) [Beta · Grade A]",
+      "ur": "پرنس کریم الحسینی آغا خان چہارم",
+      "gender": "male",
+      "generation": 49,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G48_AK3",
+      "motherUid": null,
+      "canonicalParentUid": "G48_AK3",
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "notes": "[Beta Research Extension] 1936–2025 CE. 49th Nizari Imam (Wikidata Q311793).",
+      "slug": "prince-karim-al-husayni-aga-khan-iv-1936-2025-ce-beta-grade-a-49-i"
+    },
+    "G7_RIDHA": {
+      "uid": "G7_RIDHA",
+      "isCanonical": true,
+      "lineageId": "7.R",
+      "name": "Imam Ali al-Ridha (766–818 CE) [Beta · Grade A]",
+      "ur": "امام علی الرضا",
+      "gender": "male",
+      "generation": 7,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G6",
+      "motherUid": null,
+      "canonicalParentUid": "G6",
+      "sourcePages": [],
+      "verificationStatus": "Grade A/B — Classical Twelver & Naqvi History",
+      "notes": "[Beta Research Extension] 766–818 CE. 8th Twelver Imam; son of Imam Moosa Kaazim (Wikidata Q25105).",
+      "slug": "imam-ali-al-ridha-766-818-ce-beta-grade-a-7-r"
+    },
+    "G8_JAWAD": {
+      "uid": "G8_JAWAD",
+      "isCanonical": true,
+      "lineageId": "8.R",
+      "name": "Imam Muhammad al-Taqi al-Jawad (811–835 CE) [Beta · Grade A]",
+      "ur": "امام محمد تقی الجواد",
+      "gender": "male",
+      "generation": 8,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G7_RIDHA",
+      "motherUid": null,
+      "canonicalParentUid": "G7_RIDHA",
+      "sourcePages": [],
+      "verificationStatus": "Grade A/B — Classical Twelver & Naqvi History",
+      "notes": "[Beta Research Extension] 811–835 CE. 9th Twelver Imam (Wikidata Q25088).",
+      "slug": "imam-muhammad-al-taqi-al-jawad-811-835-ce-beta-grade-a-8-r"
+    },
+    "G9_HADI": {
+      "uid": "G9_HADI",
+      "isCanonical": true,
+      "lineageId": "9.R",
+      "name": "Imam Ali al-Naqi al-Hadi (828–868 CE) [Beta · Grade A]",
+      "ur": "امام علی نقی الہادی",
+      "gender": "male",
+      "generation": 9,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G8_JAWAD",
+      "motherUid": null,
+      "canonicalParentUid": "G8_JAWAD",
+      "sourcePages": [],
+      "verificationStatus": "Grade A/B — Classical Twelver & Naqvi History",
+      "notes": "[Beta Research Extension] 828–868 CE. 10th Twelver Imam.",
+      "slug": "imam-ali-al-naqi-al-hadi-828-868-ce-beta-grade-a-9-r"
+    },
+    "G10_ASKARI": {
+      "uid": "G10_ASKARI",
+      "isCanonical": true,
+      "lineageId": "10.R",
+      "name": "Imam Hasan al-Askari (846–874 CE) [Beta · Grade A]",
+      "ur": "امام حسن عسکری",
+      "gender": "male",
+      "generation": 10,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G9_HADI",
+      "motherUid": null,
+      "canonicalParentUid": "G9_HADI",
+      "sourcePages": [],
+      "verificationStatus": "Grade A/B — Classical Twelver & Naqvi History",
+      "notes": "[Beta Research Extension] 846–874 CE. 11th Twelver Imam.",
+      "slug": "imam-hasan-al-askari-846-874-ce-beta-grade-a-10-r"
+    },
+    "G11_MAHDI12": {
+      "uid": "G11_MAHDI12",
+      "isCanonical": true,
+      "lineageId": "11.R",
+      "name": "Imam Muhammad al-Mahdi (AS) [Beta · Grade A]",
+      "ur": "امام محمد المہدی",
+      "gender": "male",
+      "generation": 11,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G10_ASKARI",
+      "motherUid": null,
+      "canonicalParentUid": "G10_ASKARI",
+      "sourcePages": [],
+      "verificationStatus": "Grade A/B — Classical Twelver & Naqvi History",
+      "notes": "[Beta Research Extension] 12th Twelver Imam.",
+      "slug": "imam-muhammad-al-mahdi-as-beta-grade-a-11-r"
+    },
+    "G10_JAFAR_ZAKI": {
+      "uid": "G10_JAFAR_ZAKI",
+      "isCanonical": true,
+      "lineageId": "10.R2",
+      "name": "Sayyid Jafar al-Zaki (Sani) [Beta · Grade B]",
+      "ur": "سید جعفر الزکی",
+      "gender": "male",
+      "generation": 10,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G9_HADI",
+      "motherUid": null,
+      "canonicalParentUid": "G9_HADI",
+      "sourcePages": [],
+      "verificationStatus": "Grade A/B — Classical Twelver & Naqvi History",
+      "notes": "[Beta Research Extension] Son of Imam Ali al-Naqi; ancestor of Naqvi Bukhari & Shah Wilayat Amroha lineages.",
+      "slug": "sayyid-jafar-al-zaki-sani-beta-grade-b-10-r2"
+    },
+    "G20_BUKHARI": {
+      "uid": "G20_BUKHARI",
+      "isCanonical": true,
+      "lineageId": "20.R2",
+      "name": "Jalaluddin Surkh-Posh Bukhari (1199–1291 CE) [Beta · Grade B]",
+      "ur": "سید جلال الدین سرخ پوش بخاری",
+      "gender": "male",
+      "generation": 20,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G10_JAFAR_ZAKI",
+      "motherUid": null,
+      "canonicalParentUid": "G10_JAFAR_ZAKI",
+      "sourcePages": [],
+      "verificationStatus": "Grade A/B — Classical Twelver & Naqvi History",
+      "notes": "[Beta Research Extension] 1199–1291 CE, Uch Sharif. Progenitor of Naqvi Bukhari Sayyids (intervening generations in Bukhari/Naqvi archives).",
+      "slug": "jalaluddin-surkh-posh-bukhari-1199-1291-ce-beta-grade-b-20-r2"
+    },
+    "G6_KAZIM_COL": {
+      "uid": "G6_KAZIM_COL",
+      "isCanonical": true,
+      "lineageId": "6.K",
+      "name": "Imam Musa al-Kadhim — Ridhawi & Naqvi Line [Beta]",
+      "ur": "امام موسیٰ کاظم — رضوی و نقوی شاخ",
+      "gender": "male",
+      "generation": 6,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": "G5",
+      "motherUid": null,
+      "canonicalParentUid": "G5_HUB",
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Wikidata Q315031",
+      "notes": "[Beta Research Extension] Shows Imam Musa al-Kadhim's eldest son Imam Ali al-Ridha (8th Imam -> Naqvi Bukhari line) alongside your canonical Syed Abdullah (G7) line.",
+      "slug": "imam-musa-al-kadhim-ridhawi-naqvi-line-beta-6-k"
     }
   },
   "marriages": {
@@ -15756,7 +16317,8 @@
         "G6_ISHAQ",
         "G6_DIBAJ",
         "G6_AFTAH",
-        "G6_ABBAS"
+        "G6_ABBAS",
+        "G6_KAZIM_COL"
       ],
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Wikidata Q170046 & Umdat al-Talib",
@@ -15769,7 +16331,8 @@
       "marriageOrder": 1,
       "marriageType": "single-recorded-parent",
       "childrenUids": [
-        "G7_NAQIB"
+        "G7_NAQIB",
+        "G7_BAGHDADI"
       ],
       "sourcePages": [],
       "verificationStatus": "Grade B — Umdat al-Talib",
@@ -15824,6 +16387,397 @@
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Classical Historiography",
       "note": "Ishaq al-Mutamin & Sayyidah Nafisah"
+    },
+    "MAR_BETA_G10_UBAYD": {
+      "marriageId": "MAR_BETA_G10_UBAYD",
+      "partner1Uid": "G9_MUHAJIR",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G10_UBAYD"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Ba Alawi Ansab",
+      "note": "d. 993 CE, Hadhramaut. Son of Ahmad al-Muhajir."
+    },
+    "MAR_BETA_G11_ALAWI1": {
+      "marriageId": "MAR_BETA_G11_ALAWI1",
+      "partner1Uid": "G10_UBAYD",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G11_ALAWI1"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Ba Alawi Ansab",
+      "note": "First of the lineage born in Hadhramaut; eponym of Ba Alawi Sadaat."
+    },
+    "MAR_BETA_G12_SAWMA": {
+      "marriageId": "MAR_BETA_G12_SAWMA",
+      "partner1Uid": "G11_ALAWI1",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G12_SAWMA"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Ba Alawi Ansab",
+      "note": "Hadhramaut, Yemen."
+    },
+    "MAR_BETA_G13_ALAWI2": {
+      "marriageId": "MAR_BETA_G13_ALAWI2",
+      "partner1Uid": "G12_SAWMA",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G13_ALAWI2"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Ba Alawi Ansab",
+      "note": "Hadhramaut, Yemen."
+    },
+    "MAR_BETA_G14_KHALI": {
+      "marriageId": "MAR_BETA_G14_KHALI",
+      "partner1Uid": "G13_ALAWI2",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G14_KHALI"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Ba Alawi Ansab",
+      "note": "d. 1134 CE, Tarim, Yemen."
+    },
+    "MAR_BETA_G15_MIRBAT": {
+      "marriageId": "MAR_BETA_G15_MIRBAT",
+      "partner1Uid": "G14_KHALI",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G15_MIRBAT"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Ba Alawi Ansab",
+      "note": "d. 1161 CE, Mirbat, Oman."
+    },
+    "MAR_BETA_G16_ALI_FAQIH": {
+      "marriageId": "MAR_BETA_G16_ALI_FAQIH",
+      "partner1Uid": "G15_MIRBAT",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G16_ALI_FAQIH"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Ba Alawi Ansab",
+      "note": "Tarim, Yemen."
+    },
+    "MAR_BETA_G17_FAQIH": {
+      "marriageId": "MAR_BETA_G17_FAQIH",
+      "partner1Uid": "G16_ALI_FAQIH",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G17_FAQIH"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Ba Alawi Ansab",
+      "note": "1179–1255 CE, Tarim, Yemen. Founder of the Ba Alawi Sufi order; ancestor of Al-Jufri, Al-Attas, Al-Haddad, and Al-Aidarus families (Wikidata Q14933250)."
+    },
+    "MAR_BETA_U2_1": {
+      "marriageId": "MAR_BETA_U2_1",
+      "partner1Uid": "G7_BAGHDADI",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G8_BAGHDADI"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade E — GitHub jafri-genealogy_tree",
+      "note": "Baghdadi line"
+    },
+    "MAR_BETA_U2_2": {
+      "marriageId": "MAR_BETA_U2_2",
+      "partner1Uid": "G8_BAGHDADI",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G9_MISARI"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade E — GitHub jafri-genealogy_tree",
+      "note": "Misari line"
+    },
+    "MAR_BETA_U2_3": {
+      "marriageId": "MAR_BETA_U2_3",
+      "partner1Uid": "G9_MISARI",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G10_KHWARIZMI"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade E — GitHub jafri-genealogy_tree",
+      "note": "Khwarizmi line"
+    },
+    "MAR_BETA_G11_MAHDI": {
+      "marriageId": "MAR_BETA_G11_MAHDI",
+      "partner1Uid": "G7_MUH_ISMAIL",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G11_MAHDI"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "note": "873–934 CE. 1st Fatimid Caliph (Wikidata Q307629); preceded by concealed Imams Abdullah al-Akbar, Ahmad, and al-Husayn."
+    },
+    "MAR_BETA_G12_QAIM": {
+      "marriageId": "MAR_BETA_G12_QAIM",
+      "partner1Uid": "G11_MAHDI",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G12_QAIM"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "note": "893–946 CE. 2nd Fatimid Caliph (Wikidata Q293549)."
+    },
+    "MAR_BETA_G13_MANSUR": {
+      "marriageId": "MAR_BETA_G13_MANSUR",
+      "partner1Uid": "G12_QAIM",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G13_MANSUR"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "note": "913–953 CE. 3rd Fatimid Caliph."
+    },
+    "MAR_BETA_G14_MUIZZ": {
+      "marriageId": "MAR_BETA_G14_MUIZZ",
+      "partner1Uid": "G13_MANSUR",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G14_MUIZZ"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "note": "932–975 CE. 4th Fatimid Caliph; founded Cairo in 969 CE (Wikidata Q335443)."
+    },
+    "MAR_BETA_G15_AZIZ": {
+      "marriageId": "MAR_BETA_G15_AZIZ",
+      "partner1Uid": "G14_MUIZZ",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G15_AZIZ"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "note": "955–996 CE. 5th Fatimid Caliph."
+    },
+    "MAR_BETA_G16_HAKIM": {
+      "marriageId": "MAR_BETA_G16_HAKIM",
+      "partner1Uid": "G15_AZIZ",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G16_HAKIM"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "note": "985–1021 CE. 6th Fatimid Caliph."
+    },
+    "MAR_BETA_G17_ZAHIR": {
+      "marriageId": "MAR_BETA_G17_ZAHIR",
+      "partner1Uid": "G16_HAKIM",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G17_ZAHIR"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "note": "1005–1036 CE. 7th Fatimid Caliph."
+    },
+    "MAR_BETA_G18_MUSTANSIR": {
+      "marriageId": "MAR_BETA_G18_MUSTANSIR",
+      "partner1Uid": "G17_ZAHIR",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G18_MUSTANSIR"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "note": "1029–1094 CE. 8th Fatimid Caliph (Wikidata Q284619)."
+    },
+    "MAR_BETA_G19_NIZAR": {
+      "marriageId": "MAR_BETA_G19_NIZAR",
+      "partner1Uid": "G18_MUSTANSIR",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G19_NIZAR"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "note": "1045–1095 CE. Progenitor of the Nizari Ismaili line (Wikidata Q2634332)."
+    },
+    "MAR_BETA_G46_AK1": {
+      "marriageId": "MAR_BETA_G46_AK1",
+      "partner1Uid": "G19_NIZAR",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G46_AK1"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "note": "1804–1881 CE. 46th Nizari Imam (intervening Alamut & Persian Imams not listed individually)."
+    },
+    "MAR_BETA_G47_AK2": {
+      "marriageId": "MAR_BETA_G47_AK2",
+      "partner1Uid": "G46_AK1",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G47_AK2"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "note": "1830–1885 CE. 47th Nizari Imam."
+    },
+    "MAR_BETA_G48_AK3": {
+      "marriageId": "MAR_BETA_G48_AK3",
+      "partner1Uid": "G47_AK2",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G48_AK3"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "note": "1877–1957 CE. 48th Nizari Imam."
+    },
+    "MAR_BETA_G49_AK4": {
+      "marriageId": "MAR_BETA_G49_AK4",
+      "partner1Uid": "G48_AK3",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G49_AK4"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Classical Historiography & Wikidata",
+      "note": "1936–2025 CE. 49th Nizari Imam (Wikidata Q311793)."
+    },
+    "MAR_BETA_R1": {
+      "marriageId": "MAR_BETA_R1",
+      "partner1Uid": "G7_RIDHA",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G8_JAWAD"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Twelver Imamate",
+      "note": "Ali al-Ridha -> Muhammad al-Jawad"
+    },
+    "MAR_BETA_R2": {
+      "marriageId": "MAR_BETA_R2",
+      "partner1Uid": "G8_JAWAD",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G9_HADI"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Twelver Imamate",
+      "note": "Muhammad al-Jawad -> Ali al-Naqi"
+    },
+    "MAR_BETA_R3": {
+      "marriageId": "MAR_BETA_R3",
+      "partner1Uid": "G9_HADI",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G10_ASKARI",
+        "G10_JAFAR_ZAKI"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade A/B — Twelver & Naqvi Ansab",
+      "note": "Ali al-Naqi -> Hasan al-Askari & Jafar al-Zaki"
+    },
+    "MAR_BETA_R4": {
+      "marriageId": "MAR_BETA_R4",
+      "partner1Uid": "G10_ASKARI",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G11_MAHDI12"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Twelver Imamate",
+      "note": "Hasan al-Askari -> Muhammad al-Mahdi"
+    },
+    "MAR_BETA_R5": {
+      "marriageId": "MAR_BETA_R5",
+      "partner1Uid": "G10_JAFAR_ZAKI",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G20_BUKHARI"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade B — Naqvi Bukhari Lineage",
+      "note": "Jafar al-Zaki -> Jalaluddin Surkh-Posh Bukhari"
+    },
+    "MAR_BETA_K_RIDHA": {
+      "marriageId": "MAR_BETA_K_RIDHA",
+      "partner1Uid": "G6_KAZIM_COL",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "single-recorded-parent",
+      "childrenUids": [
+        "G7_RIDHA"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Grade A — Twelver Imamate",
+      "note": "Musa al-Kadhim -> Ali al-Ridha"
     }
   },
   "verificationRegister": [
