@@ -275,8 +275,8 @@ function isOurJafriTrunk(p) {
   if (!p || !p.isCanonical) return false;
   if (p.generation > 38) return false;
   if (['N_361', 'N_360', 'N_359'].includes(p.uid)) return false;
-  if (['G6', 'G7', 'K_31', 'K_32', 'K_38'].includes(p.uid)) return true;
-  if (p.generation < 6) return false;
+  if (['G1', 'G2', 'G3', 'G4', 'G5', 'G6', 'G7', 'K_31', 'K_32', 'K_38'].includes(p.uid)) return true;
+  if (p.generation < 1) return false;
   const n = p.notes || '';
   if (n.includes('[Beta Research') || n.includes('[Beta Reference')) return false;
   return true;
@@ -643,7 +643,7 @@ function renderFamilyPage() {
   const isOurDirectAfterSadiq = isOurJafriTrunk(p1);
   const ourDirectBanner = isOurDirectAfterSadiq ? `
     <div style="background:linear-gradient(90deg,#065f46,#047857);color:#fef08a;padding:8px 12px;border-radius:10px;font-size:12.5px;font-weight:800;text-align:center;margin-bottom:12px;border:1.5px solid #c89b3c;box-shadow:0 3px 10px rgba(4,120,87,0.18);">
-      ★ ${p1.uid === 'G6' ? 'DIRECT CONNECTION TO OUR JAFRI FAMILY TREE (Via Imam Moosa Kaazim → 466 Members)' : 'OUR DIRECT JAFRI FAMILY LINEAGE (From Imam Jafar Sadiq → Imam Moosa Kaazim)'}
+      ★ ${p1.uid === 'G6' ? 'DIRECT CONNECTION TO OUR JAFRI FAMILY TREE (Via Imam Moosa Kaazim → 466 Members)' : (p1.generation <= 5 ? 'OUR DIRECT JAFRI FAMILY LINEAGE (Hazrat Ali → Imam Jafar Sadiq → Imam Moosa Kaazim)' : 'OUR DIRECT JAFRI FAMILY LINEAGE (From Imam Jafar Sadiq → Imam Moosa Kaazim)')}
     </div>
   ` : '';
 

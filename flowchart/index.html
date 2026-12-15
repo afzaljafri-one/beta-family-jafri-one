@@ -151,8 +151,8 @@
     function isOurJafriLine(p) {
       if (!p || !p.isCanonical) return false;
       if (['N_361', 'N_360', 'N_359'].includes(p.uid)) return false;
-      if (['G6', 'G7', 'K_31', 'K_32', 'K_38'].includes(p.uid)) return true;
-      if (p.generation < 6) return false;
+      if (['G1', 'G2', 'G3', 'G4', 'G5', 'G6', 'G7', 'K_31', 'K_32', 'K_38'].includes(p.uid)) return true;
+      if (p.generation < 1) return false;
       const n = p.notes || '';
       if (n.includes('[Beta Research') || n.includes('[Beta Reference')) return false;
       return true;
