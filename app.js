@@ -868,7 +868,7 @@ function openChaptersDrawer() {
           </button>
         `).join('')}
       `).join('')}
-      <a href="${escapeHtml(BASE_PATH)}flowchart/" class="toc-drawer-item flow">🌳 Flowchart (All 679)</a>
+      <a href="${escapeHtml(BASE_PATH)}flowchart/" class="toc-drawer-item flow">🌳 Flowchart (All 733)</a>
     </aside>
   `;
   document.body.appendChild(wrap);
@@ -884,28 +884,64 @@ function openChaptersDrawer() {
   });
 }
 
+let hasPlayedMenuHint = false;
+
 function renderBookTabs() {
   const tabDict = t(state.lang, 'tabs');
   const activeB = BOOKS.find(b => b.id === state.activeBook) || BOOKS[0];
   const td = tabDict[activeB.id] || { label: activeB.label, mobile: activeB.mobileLabel || activeB.label };
   const flags = activeB.topFlags ? `${activeB.topFlags.replace(/\s+/g, '')} ` : '';
+  const showHintNow = !hasPlayedMenuHint;
+  hasPlayedMenuHint = true;
+
+  let isFirstVisitTooltip = false;
+  if (showHintNow) {
+    try {
+      isFirstVisitTooltip = !sessionStorage.getItem('jafriMenuHintShown');
+      sessionStorage.setItem('jafriMenuHintShown', '1');
+    } catch {
+      isFirstVisitTooltip = true;
+    }
+  }
+
   document.getElementById('bookTabs').innerHTML = `
     <div class="toc-strip-bar">
       <div class="toc-strip-left">
-        <button type="button" id="toggleChaptersBtn" class="toc-toggle-btn">☰ Chapters</button>
+        <div class="toc-menu-wrap">
+          <button type="button" id="toggleChaptersBtn" class="toc-toggle-btn${showHintNow ? ' toc-toggle-pulse' : ''}" aria-label="Open Menu for Chapters and Branches">
+            <span aria-hidden="true">☰</span>
+            <span>Menu</span>
+            <span class="toc-menu-badge" aria-hidden="true"></span>
+          </button>
+          ${isFirstVisitTooltip ? '<div id="tocMenuTooltip" class="toc-menu-tooltip" role="status">Tap for Chapters &amp; Branches</div>' : ''}
+        </div>
         <span class="toc-current-crumb">
           <span class="tab-label-desktop">${escapeHtml(flags + td.label)}</span>
           <span class="tab-label-mobile">${escapeHtml(flags + (td.mobile || td.label))}</span>
         </span>
       </div>
       <a href="${escapeHtml(BASE_PATH)}flowchart/" class="toc-flow-btn">
-        <span class="tab-label-desktop">🌳 Flowchart (All 679)</span>
-        <span class="tab-label-mobile">🌳 679</span>
+        <span class="tab-label-desktop">🌳 Flowchart (All 733)</span>
+        <span class="tab-label-mobile">🌳 733</span>
       </a>
     </div>
   `;
   const tog = document.getElementById('toggleChaptersBtn');
-  if (tog) tog.addEventListener('click', openChaptersDrawer);
+  const tip = document.getElementById('tocMenuTooltip');
+  const dismissTooltip = () => {
+    if (!tip || !tip.parentNode) return;
+    tip.classList.add('is-hiding');
+    setTimeout(() => { if (tip.parentNode) tip.remove(); }, 380);
+  };
+  if (tip) {
+    setTimeout(dismissTooltip, 3800);
+  }
+  if (tog) {
+    tog.addEventListener('click', () => {
+      dismissTooltip();
+      openChaptersDrawer();
+    });
+  }
 }
 
 function openBook(bookId, opts = { pushUrl: true }) {
@@ -1463,7 +1499,7 @@ function openAdminModal(mode) {
 
 async function init() {
   const [resp, shajraResp, additions] = await Promise.all([
-    fetch(`${BASE_PATH}storybook-model.json?v=20261215k`),
+    fetch(`${BASE_PATH}storybook-model.json?v=20261215n`),
     fetch(`${BASE_PATH}shajra-preface.json`),
     fetchLiveAdditions().catch(() => ({ spouses: [], children: [], photos: [] }))
   ]);

@@ -271,19 +271,94 @@ body.lang-ur .lineage-num {
   gap: 10px;
   min-width: 0;
 }
+.toc-menu-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
 .toc-toggle-btn {
-  background: #0f2342;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(135deg, #0f2342 0%, #1b3b6f 100%);
   color: #fef08a;
-  border: 1.5px solid #c89b3c;
-  padding: 6px 13px;
-  border-radius: 9px;
-  font-size: 0.82rem;
+  border: 2px solid #d4af37;
+  padding: 7px 16px;
+  border-radius: 999px;
+  font-size: 0.84rem;
   font-weight: 800;
+  letter-spacing: 0.02em;
   cursor: pointer;
   white-space: nowrap;
-  box-shadow: 0 2px 6px rgba(15,35,66,0.16);
+  box-shadow: 0 3px 10px rgba(15,35,66,0.22);
+  transition: transform 0.15s ease, filter 0.15s ease;
 }
-.toc-toggle-btn:hover { filter: brightness(1.08); }
+.toc-toggle-btn:hover { filter: brightness(1.1); transform: translateY(-1px); }
+.toc-toggle-btn.toc-toggle-pulse {
+  animation: tocMenuPulseOnce 1.5s ease-out 1;
+}
+@keyframes tocMenuPulseOnce {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.75), 0 3px 10px rgba(15,35,66,0.22);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 10px rgba(212, 175, 55, 0), 0 4px 14px rgba(212, 175, 55, 0.45);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(212, 175, 55, 0), 0 3px 10px rgba(15,35,66,0.22);
+  }
+}
+.toc-menu-badge {
+  position: absolute;
+  top: -3px;
+  right: -3px;
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: #ef4444;
+  border: 2px solid #fffdf8;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.25);
+  pointer-events: none;
+}
+.toc-menu-tooltip {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 1500;
+  background: #0f2342;
+  color: #fef3c7;
+  border: 1.5px solid #d4af37;
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 0 6px 18px rgba(15, 35, 66, 0.28);
+  pointer-events: none;
+  opacity: 1;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+.toc-menu-tooltip::before {
+  content: '';
+  position: absolute;
+  top: -6px;
+  left: 18px;
+  width: 10px;
+  height: 10px;
+  background: #0f2342;
+  border-left: 1.5px solid #d4af37;
+  border-top: 1.5px solid #d4af37;
+  transform: rotate(45deg);
+}
+.toc-menu-tooltip.is-hiding {
+  opacity: 0;
+  transform: translateY(-4px);
+}
 .toc-current-crumb {
   font-size: 0.84rem;
   color: #0e4f63;
