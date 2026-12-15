@@ -257,6 +257,11 @@ const HISTORICAL_NOTES = {
     badge: '⚖️ Qazi of Azampur',
     title: '⚖️ Qazi of Azampur',
     text: 'Syed Sadruddin became the Qazi of Azampur in his father’s place.'
+  },
+  G2_HASAN: {
+    badge: '📜 Hasanid (Banū al-Ḥasan)',
+    title: '📜 Hasanid Lineage (Arabic: Ḥasanī / Banū al-Ḥasan)',
+    text: 'The term Hasanid (Arabic: Ḥasanī or Banū al-Ḥasan) refers to the descendants of Hasan ibn Ali, who was the eldest son of Ali ibn Abi Talib and Fatimah, and the grandson of the Islamic prophet Muhammad.'
   }
 };
 
@@ -1499,7 +1504,7 @@ function openAdminModal(mode) {
 
 async function init() {
   const [resp, shajraResp, additions] = await Promise.all([
-    fetch(`${BASE_PATH}storybook-model.json?v=20261215n`),
+    fetch(`${BASE_PATH}storybook-model.json?v=20261215o`),
     fetch(`${BASE_PATH}shajra-preface.json`),
     fetchLiveAdditions().catch(() => ({ spouses: [], children: [], photos: [] }))
   ]);
