@@ -1,13 +1,13 @@
 {
   "meta": {
-    "canonicalIndividuals": 673,
+    "canonicalIndividuals": 679,
     "externalIndividuals": 130,
     "totalMarriages": 284,
     "sameBloodlineMarriages": 7,
     "crossBranchMarriages": 7,
     "externalSpouseMarriages": 124,
     "singleRecordedParentUnits": 61,
-    "totalIndividuals": 806
+    "totalIndividuals": 817
   },
   "individuals": {
     "G_IBRAHEEM": {
@@ -13273,7 +13273,7 @@
       "generation": 2,
       "originBranch": "Ahl al-Bayt",
       "fatherUid": "G1",
-      "motherUid": null,
+      "motherUid": "G1_SP",
       "canonicalParentUid": "G1",
       "sourcePages": [],
       "verificationStatus": "Grade A — Shajra Preface Slide 3 & Wikidata",
@@ -13290,7 +13290,7 @@
       "generation": 2,
       "originBranch": "Ahl al-Bayt",
       "fatherUid": "G1",
-      "motherUid": null,
+      "motherUid": "G1_UMM_AL_BANIN",
       "canonicalParentUid": "G1",
       "sourcePages": [],
       "verificationStatus": "Grade A — Classical Historiography",
@@ -13307,7 +13307,7 @@
       "generation": 2,
       "originBranch": "Ahl al-Bayt",
       "fatherUid": "G1",
-      "motherUid": null,
+      "motherUid": "G1_KHAWLA",
       "canonicalParentUid": "G1",
       "sourcePages": [],
       "verificationStatus": "Grade A — Shajra Preface Slide 2 & Classical Sources",
@@ -13834,7 +13834,7 @@
       "generation": 2,
       "originBranch": "Ahl al-Bayt",
       "fatherUid": "G1_ALI_COL",
-      "motherUid": null,
+      "motherUid": "G1_UMM_AL_BANIN",
       "canonicalParentUid": "G1_ALI_COL",
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
@@ -13851,7 +13851,7 @@
       "generation": 2,
       "originBranch": "Ahl al-Bayt",
       "fatherUid": "G1_ALI_COL",
-      "motherUid": null,
+      "motherUid": "G1_UMM_AL_BANIN",
       "canonicalParentUid": "G1_ALI_COL",
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
@@ -13868,7 +13868,7 @@
       "generation": 2,
       "originBranch": "Ahl al-Bayt",
       "fatherUid": "G1_ALI_COL",
-      "motherUid": null,
+      "motherUid": "G1_UMM_AL_BANIN",
       "canonicalParentUid": "G1_ALI_COL",
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
@@ -13970,7 +13970,7 @@
       "generation": 2,
       "originBranch": "Ahl al-Bayt",
       "fatherUid": "G1_ALI_COL",
-      "motherUid": null,
+      "motherUid": "G1_SP",
       "canonicalParentUid": "G1_ALI_COL",
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
@@ -13987,7 +13987,7 @@
       "generation": 2,
       "originBranch": "Ahl al-Bayt",
       "fatherUid": "G1_ALI_COL",
-      "motherUid": null,
+      "motherUid": "G1_SP",
       "canonicalParentUid": "G1_ALI_COL",
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
@@ -14004,7 +14004,7 @@
       "generation": 2,
       "originBranch": "Ahl al-Bayt",
       "fatherUid": "G1_ALI_COL",
-      "motherUid": null,
+      "motherUid": "G1_SP",
       "canonicalParentUid": "G1_ALI_COL",
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
@@ -15401,6 +15401,188 @@
       "verificationStatus": "Verified (Wikipedia: Muhammad)",
       "notes": "[Beta Research Extension] Youngest son of Prophet Muhammad (SAW) & Maria al-Qibtiyya. Source: Wikipedia (Muhammad).",
       "slug": "ibrahim-ibn-muhammad-630-632-ce-beta-grade-a-2-m"
+    },
+    "G1_UMM_AL_BANIN": {
+      "uid": "G1_UMM_AL_BANIN",
+      "isCanonical": false,
+      "lineageId": "",
+      "name": "Umm al-Banin (Fatimah bint Hizam) [Beta · Grade A]",
+      "ur": "ام البنین فاطمہ بنت حزام",
+      "gender": "female",
+      "generation": 1,
+      "originBranch": "Ahl al-Bayt",
+      "fatherUid": null,
+      "motherUid": null,
+      "canonicalParentUid": null,
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "notes": "[Beta Research Extension] Wife of Hazrat Ali (RA); mother of al-Abbas, Abdullah, Jafar, and Uthman. Source: Wikipedia (Alids / Umm al-Banin)."
+    },
+    "G1_KHAWLA": {
+      "uid": "G1_KHAWLA",
+      "isCanonical": false,
+      "lineageId": "",
+      "name": "Khawla bint Ja'far al-Hanafiyyah [Beta · Grade A]",
+      "ur": "خولہ بنت جعفر حنفیہ",
+      "gender": "female",
+      "generation": 1,
+      "originBranch": "Ahl al-Bayt",
+      "fatherUid": null,
+      "motherUid": null,
+      "canonicalParentUid": null,
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "notes": "[Beta Research Extension] Wife of Hazrat Ali (RA); mother of Muhammad ibn al-Hanafiyyah. Source: Wikipedia (Alids)."
+    },
+    "G1_LAYLA_MASUD": {
+      "uid": "G1_LAYLA_MASUD",
+      "isCanonical": false,
+      "lineageId": "",
+      "name": "Layla bint Mas'ud al-Nahshaliyya [Beta · Grade B]",
+      "ur": "لیلیٰ بنت مسعود",
+      "gender": "female",
+      "generation": 1,
+      "originBranch": "Ahl al-Bayt",
+      "fatherUid": null,
+      "motherUid": null,
+      "canonicalParentUid": null,
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "notes": "[Beta Research Extension] Wife of Hazrat Ali (RA); mother of Ubayd Allah and Abu Bakr. Source: Wikipedia (Ali)."
+    },
+    "G1_OTHER_WIVES": {
+      "uid": "G1_OTHER_WIVES",
+      "isCanonical": false,
+      "lineageId": "",
+      "name": "Al-Sahba bint Rabi'ah & Asma bint Umais [Beta · Grade B]",
+      "ur": "الصہباء و اسماء بنت عمیس",
+      "gender": "female",
+      "generation": 1,
+      "originBranch": "Ahl al-Bayt",
+      "fatherUid": null,
+      "motherUid": null,
+      "canonicalParentUid": null,
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "notes": "[Beta Research Extension] Wives of Hazrat Ali (RA); mothers of Umar al-Atraf, Yahya, and Muhammad al-Asghar. Source: Wikipedia (Alids / Ali)."
+    },
+    "G3_ABU_HASHIM": {
+      "uid": "G3_ABU_HASHIM",
+      "isCanonical": true,
+      "lineageId": "3.AL",
+      "name": "Abu Hashim Abd Allah ibn Muhammad al-Hanafiyyah (d. 716 CE) [Beta · Grade A]",
+      "ur": "ابو ہاشم عبداللہ بن محمد الحنفیہ",
+      "gender": "male",
+      "generation": 3,
+      "originBranch": "Ahl al-Bayt",
+      "fatherUid": "G2_HANAFIYYAH",
+      "motherUid": null,
+      "canonicalParentUid": "G2_HANAFIYYAH",
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "notes": "[Beta Research Extension] Son of Muhammad ibn al-Hanafiyyah; Hashimiyyah leader. Source: Wikipedia (Alids / Abu Hashim).",
+      "slug": "abu-hashim-abd-allah-ibn-muhammad-al-hanafiyyah-d-716-ce-beta-grade-a-3-al"
+    },
+    "G3_HASAN_HANAFIYYAH": {
+      "uid": "G3_HASAN_HANAFIYYAH",
+      "isCanonical": true,
+      "lineageId": "3.AL",
+      "name": "Al-Hasan ibn Muhammad ibn al-Hanafiyyah (d. c. 718 CE) [Beta · Grade A]",
+      "ur": "حسن بن محمد الحنفیہ",
+      "gender": "male",
+      "generation": 3,
+      "originBranch": "Ahl al-Bayt",
+      "fatherUid": "G2_HANAFIYYAH",
+      "motherUid": null,
+      "canonicalParentUid": "G2_HANAFIYYAH",
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "notes": "[Beta Research Extension] Son of Muhammad ibn al-Hanafiyyah; early Murjiite scholar. Source: Wikipedia (Alids).",
+      "slug": "al-hasan-ibn-muhammad-ibn-al-hanafiyyah-d-c-718-ce-beta-grade-a-3-al"
+    },
+    "G3_UBAYD_ABBAS": {
+      "uid": "G3_UBAYD_ABBAS",
+      "isCanonical": true,
+      "lineageId": "3.AL",
+      "name": "Ubayd Allah ibn al-Abbas ibn Ali [Beta · Grade B]",
+      "ur": "عبیداللہ بن العباس بن علی",
+      "gender": "male",
+      "generation": 3,
+      "originBranch": "Ahl al-Bayt",
+      "fatherUid": "G2_ABBAS",
+      "motherUid": null,
+      "canonicalParentUid": "G2_ABBAS",
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "notes": "[Beta Research Extension] Son of al-Abbas ibn Ali; lineage continued in Medina & al-Alawi lines. Source: Wikipedia (Alids / Abbas ibn Ali).",
+      "slug": "ubayd-allah-ibn-al-abbas-ibn-ali-beta-grade-b-3-al"
+    },
+    "G3_MUHAMMAD_UMAR": {
+      "uid": "G3_MUHAMMAD_UMAR",
+      "isCanonical": true,
+      "lineageId": "3.AL",
+      "name": "Muhammad ibn Umar al-Atraf [Beta · Grade B]",
+      "ur": "محمد بن عمر الاطرف",
+      "gender": "male",
+      "generation": 3,
+      "originBranch": "Ahl al-Bayt",
+      "fatherUid": "G2_ALI_UMAR",
+      "motherUid": null,
+      "canonicalParentUid": "G2_ALI_UMAR",
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "notes": "[Beta Research Extension] Son of Umar al-Atraf ibn Ali. Source: Wikipedia (Alids).",
+      "slug": "muhammad-ibn-umar-al-atraf-beta-grade-b-3-al"
+    },
+    "G5_NAFS_ZAKIYYAH": {
+      "uid": "G5_NAFS_ZAKIYYAH",
+      "isCanonical": true,
+      "lineageId": "5.H",
+      "name": "Muhammad al-Nafs al-Zakiyyah (718–762 CE) [Beta · Grade A]",
+      "ur": "محمد النفس الزکیہ",
+      "gender": "male",
+      "generation": 5,
+      "originBranch": "Ahl al-Bayt",
+      "fatherUid": "G4_ABDULLAH_MAHD",
+      "motherUid": null,
+      "canonicalParentUid": "G4_ABDULLAH_MAHD",
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "notes": "[Beta Research Extension] Son of Abdullah al-Mahd; Hasanid Alid claimant in Medina. Source: Wikipedia (Alids / Muhammad al-Nafs al-Zakiyyah).",
+      "slug": "muhammad-al-nafs-al-zakiyyah-718-762-ce-beta-grade-a-5-h"
+    },
+    "G5_IBRAHIM_MAHD": {
+      "uid": "G5_IBRAHIM_MAHD",
+      "isCanonical": true,
+      "lineageId": "5.H",
+      "name": "Ibrahim ibn Abdullah al-Mahd (d. 763 CE) [Beta · Grade A]",
+      "ur": "ابراہیم بن عبداللہ المحض",
+      "gender": "male",
+      "generation": 5,
+      "originBranch": "Ahl al-Bayt",
+      "fatherUid": "G4_ABDULLAH_MAHD",
+      "motherUid": null,
+      "canonicalParentUid": "G4_ABDULLAH_MAHD",
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "notes": "[Beta Research Extension] Son of Abdullah al-Mahd; led Basra Alid revolt (762–763 CE). Source: Wikipedia (Alids).",
+      "slug": "ibrahim-ibn-abdullah-al-mahd-d-763-ce-beta-grade-a-5-h"
+    },
+    "G5_FATIMA_ATHRAM": {
+      "uid": "G5_FATIMA_ATHRAM",
+      "isCanonical": false,
+      "lineageId": "",
+      "name": "Fatimah bint al-Husayn al-Athram & Other Wives [Beta · Grade B]",
+      "ur": "فاطمہ بنت الحسین الاثرم",
+      "gender": "female",
+      "generation": 5,
+      "originBranch": "Sadiq Branches",
+      "fatherUid": null,
+      "motherUid": null,
+      "canonicalParentUid": null,
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "notes": "[Beta Research Extension] Mother of Isma'il al-Mubarak and Abdullah al-Aftah. Source: Wikipedia (Ja'far al-Sadiq)."
     }
   },
   "marriages": {
@@ -16111,7 +16293,11 @@
       "marriageOrder": 1,
       "marriageType": "external-spouse",
       "childrenUids": [
-        "G2"
+        "G2",
+        "G2_HASAN",
+        "G2_ALI_MUHSIN",
+        "G2_ALI_ZAYNAB",
+        "G2_ALI_KULTHUM"
       ],
       "sourcePages": [
         5
@@ -16171,7 +16357,9 @@
       "marriageOrder": 1,
       "marriageType": "external-spouse",
       "childrenUids": [
-        "G6"
+        "G6",
+        "G6_ISHAQ",
+        "G6_DIBAJ"
       ],
       "sourcePages": [
         5
@@ -19992,7 +20180,9 @@
       "marriageType": "single-recorded-parent",
       "childrenUids": [
         "G5_IDRIS_I",
-        "G5_MUSA_JAWN"
+        "G5_MUSA_JAWN",
+        "G5_NAFS_ZAKIYYAH",
+        "G5_IBRAHIM_MAHD"
       ],
       "sourcePages": [],
       "verificationStatus": "Grade A/B — Umdat al-Talib",
@@ -20451,32 +20641,6 @@
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "note": "Banu Qatadah Sharifs of Mecca (Wikipedia)"
     },
-    "MAR_BETA_G1_OTHER": {
-      "marriageId": "MAR_BETA_G1_OTHER",
-      "partner1Uid": "G1",
-      "partner2Uid": null,
-      "marriageOrder": 2,
-      "marriageType": "beta_research",
-      "childrenUids": [
-        "G2_HASAN",
-        "G2_ABBAS",
-        "G2_HANAFIYYAH",
-        "G2_ALI_ABDULLAH",
-        "G2_ALI_JAFAR",
-        "G2_ALI_UTHMAN",
-        "G2_ALI_UBAYD",
-        "G2_ALI_ABUBAKR",
-        "G2_ALI_UMAR",
-        "G2_ALI_YAHYA",
-        "G2_ALI_MUHAMMAD_ASGHAR",
-        "G2_ALI_MUHSIN",
-        "G2_ALI_ZAYNAB",
-        "G2_ALI_KULTHUM"
-      ],
-      "sourcePages": [],
-      "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
-      "note": "Other documented sons & daughters of Hazrat Ali (RA) (Umm al-Banin, Khawla bint Jafar, Layla bint Masud, etc.)"
-    },
     "MAR_BETA_G2_OTHER": {
       "marriageId": "MAR_BETA_G2_OTHER",
       "partner1Uid": "G2",
@@ -20533,21 +20697,19 @@
     "MAR_BETA_G5_OTHER": {
       "marriageId": "MAR_BETA_G5_OTHER",
       "partner1Uid": "G5",
-      "partner2Uid": null,
+      "partner2Uid": "G5_FATIMA_ATHRAM",
       "marriageOrder": 2,
       "marriageType": "beta_research",
       "childrenUids": [
-        "G6_URAYDI",
         "G6_ISMAIL",
-        "G6_ISHAQ",
-        "G6_DIBAJ",
         "G6_AFTAH",
+        "G6_URAYDI",
         "G6_ABBAS",
         "G6_CHILLA_RAJAH"
       ],
       "sourcePages": [],
-      "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
-      "note": "Other documented children of Imam Jafar Sadiq (RA) (Ismail, Ali al-Uraydi, Ishaq, Dibaj, etc.)"
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "note": "Other documented children of Imam Ja'far al-Sadiq (Wikipedia: Ja'far al-Sadiq)"
     },
     "MAR_BETA_G6_OTHER": {
       "marriageId": "MAR_BETA_G6_OTHER",
@@ -20631,6 +20793,104 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia: Muhammad)",
       "note": "Child of Prophet Muhammad (SAW) & Maria al-Qibtiyya (Wikipedia: Muhammad)"
+    },
+    "MAR_BETA_G1_BANIN": {
+      "marriageId": "MAR_BETA_G1_BANIN",
+      "partner1Uid": "G1",
+      "partner2Uid": "G1_UMM_AL_BANIN",
+      "marriageOrder": 2,
+      "marriageType": "beta_research",
+      "childrenUids": [
+        "G2_ABBAS",
+        "G2_ALI_ABDULLAH",
+        "G2_ALI_JAFAR",
+        "G2_ALI_UTHMAN"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "note": "Hazrat Ali (RA) & Umm al-Banin (Wikipedia: Alids)"
+    },
+    "MAR_BETA_G1_KHAWLA": {
+      "marriageId": "MAR_BETA_G1_KHAWLA",
+      "partner1Uid": "G1",
+      "partner2Uid": "G1_KHAWLA",
+      "marriageOrder": 3,
+      "marriageType": "beta_research",
+      "childrenUids": [
+        "G2_HANAFIYYAH"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "note": "Hazrat Ali (RA) & Khawla al-Hanafiyyah (Wikipedia: Alids)"
+    },
+    "MAR_BETA_G1_LAYLA": {
+      "marriageId": "MAR_BETA_G1_LAYLA",
+      "partner1Uid": "G1",
+      "partner2Uid": "G1_LAYLA_MASUD",
+      "marriageOrder": 4,
+      "marriageType": "beta_research",
+      "childrenUids": [
+        "G2_ALI_UBAYD",
+        "G2_ALI_ABUBAKR"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "note": "Hazrat Ali (RA) & Layla bint Mas'ud (Wikipedia: Ali)"
+    },
+    "MAR_BETA_G1_OTHER_W": {
+      "marriageId": "MAR_BETA_G1_OTHER_W",
+      "partner1Uid": "G1",
+      "partner2Uid": "G1_OTHER_WIVES",
+      "marriageOrder": 5,
+      "marriageType": "beta_research",
+      "childrenUids": [
+        "G2_ALI_UMAR",
+        "G2_ALI_YAHYA",
+        "G2_ALI_MUHAMMAD_ASGHAR"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "note": "Hazrat Ali (RA) & al-Sahba / Asma bint Umais (Wikipedia: Alids)"
+    },
+    "MAR_BETA_HANAFIYYAH": {
+      "marriageId": "MAR_BETA_HANAFIYYAH",
+      "partner1Uid": "G2_HANAFIYYAH",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "beta_research",
+      "childrenUids": [
+        "G3_ABU_HASHIM",
+        "G3_HASAN_HANAFIYYAH"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "note": "Sons of Muhammad ibn al-Hanafiyyah (Wikipedia: Alids)"
+    },
+    "MAR_BETA_ABBAS_KIDS": {
+      "marriageId": "MAR_BETA_ABBAS_KIDS",
+      "partner1Uid": "G2_ABBAS",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "beta_research",
+      "childrenUids": [
+        "G3_UBAYD_ABBAS"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "note": "Son of al-Abbas ibn Ali (Wikipedia: Alids)"
+    },
+    "MAR_BETA_UMAR_KIDS": {
+      "marriageId": "MAR_BETA_UMAR_KIDS",
+      "partner1Uid": "G2_ALI_UMAR",
+      "partner2Uid": null,
+      "marriageOrder": 1,
+      "marriageType": "beta_research",
+      "childrenUids": [
+        "G3_MUHAMMAD_UMAR"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia: Alids)",
+      "note": "Son of Umar al-Atraf (Wikipedia: Alids)"
     }
   },
   "verificationRegister": [

@@ -692,40 +692,66 @@ function renderFamilyPage() {
     </div>
   `;
 
-  const childrenHtml = kids.length ? `
-    <h3 class="chapter-title" style="font-size:1.35rem;text-align:center;margin:4px 0 8px;">
-      ${escapeHtml(kids.length === 1 ? t(L, 'theirChild') : t(L, 'theirChildren')(kids.length))}
-    </h3>
-    <div class="children-stack">
-      ${kids.map((k, i) => {
-        const kMarriages = state.marriagesByPerson.get(k.uid) || [];
-        const kFirst = kMarriages.length ? state.model.marriages[kMarriages[0]] : null;
-        const kSpouse = kFirst && kFirst.partner2Uid
-          ? state.model.individuals[kFirst.partner1Uid === k.uid ? kFirst.partner2Uid : kFirst.partner1Uid]
-          : null;
-        const totalKChildren = kMarriages.reduce((sum, mid) => sum + state.model.marriages[mid].childrenUids.length, 0);
-        const kFirstWord = firstDisplayWord(k);
-        return `
-          <article class="child-row-card ${isOurJafriTrunk(k) ? 'our-jafri-line' : ''}" data-jump-person="${escapeHtml(k.uid)}">
-            <div class="child-avatar">${getCharacterSvg(k)}</div>
-            <div class="child-info">
-              ${renderOurJafriBadge(k)}
-              <h4 class="char-name">${formatNameWithLineage(k)}</h4>
-              ${state.lang !== 'ur' && k.ur ? `<div class="char-urdu urdu urdu-block" style="font-size:1.05rem;margin-bottom:2px;" lang="ur">${escapeHtml(k.ur)}</div>` : ''}
-              ${renderHistoryBadge(k)}
-              ${renderPakistanBadge(k)}
-              ${kSpouse ? `<div style="font-size:0.78rem;color:#6b4423;margin-top:2px;">${escapeHtml(kSpouse.isCanonical ? t(L, 'marriedInSameShort') : t(L, 'marriedOutShort'))}: ${escapeHtml(displayPersonName(kSpouse))}${kSpouse.lineageId ? ` · ${escapeHtml(kSpouse.lineageId)}` : ''}${!kSpouse.isCanonical && kSpouse.parentsText ? ` (${escapeHtml(kSpouse.parentsText)})` : ''}</div>` : ''}
-              <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:5px;">
-                <button type="button" class="tap-cta" data-jump-person="${escapeHtml(k.uid)}">
-                  ${escapeHtml(kMarriages.length ? t(L, 'meetFamilyBtn')(kFirstWord) : t(L, 'viewBtn')(kFirstWord))}
-                </button>
-                ${totalKChildren > 0 ? `<span class="branch-pill" style="margin-top:0;">${totalKChildren} ${escapeHtml(totalKChildren === 1 ? t(L, 'childSingular') : t(L, 'childPlural'))}</span>` : ''}
-              </div>
-            </div>
-          </article>
-        `;
-      }).join('')}
-    </div>
+  const renderChildRow = (k) => {
+    const kMarriages = state.marriagesByPerson.get(k.uid) || [];
+    const kFirst = kMarriages.length ? state.model.marriages[kMarriages[0]] : null;
+    const kSpouse = kFirst && kFirst.partner2Uid
+      ? state.model.individuals[kFirst.partner1Uid === k.uid ? kFirst.partner2Uid : kFirst.partner1Uid]
+      : null;
+    const totalKChildren = kMarriages.reduce((sum, mid) => sum + state.model.marriages[mid].childrenUids.length, 0);
+    const kFirstWord = firstDisplayWord(k);
+    return `
+      <article class="child-row-card ${isOurJafriTrunk(k) ? 'our-jafri-line' : ''}" data-jump-person="${escapeHtml(k.uid)}">
+        <div class="child-avatar">${getCharacterSvg(k)}</div>
+        <div class="child-info">
+          ${renderOurJafriBadge(k)}
+          <h4 class="char-name">${formatNameWithLineage(k)}</h4>
+          ${state.lang !== 'ur' && k.ur ? `<div class="char-urdu urdu urdu-block" style="font-size:1.05rem;margin-bottom:2px;" lang="ur">${escapeHtml(k.ur)}</div>` : ''}
+          ${renderHistoryBadge(k)}
+          ${renderPakistanBadge(k)}
+          ${kSpouse ? `<div style="font-size:0.78rem;color:#6b4423;margin-top:2px;">${escapeHtml(kSpouse.isCanonical ? t(L, 'marriedInSameShort') : t(L, 'marriedOutShort'))}: ${escapeHtml(displayPersonName(kSpouse))}${kSpouse.lineageId ? ` · ${escapeHtml(kSpouse.lineageId)}` : ''}${!kSpouse.isCanonical && kSpouse.parentsText ? ` (${escapeHtml(kSpouse.parentsText)})` : ''}</div>` : ''}
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:5px;">
+            <button type="button" class="tap-cta" data-jump-person="${escapeHtml(k.uid)}">
+              ${escapeHtml(kMarriages.length ? t(L, 'meetFamilyBtn')(kFirstWord) : t(L, 'viewBtn')(kFirstWord))}
+            </button>
+            ${totalKChildren > 0 ? `<span class="branch-pill" style="margin-top:0;">${totalKChildren} ${escapeHtml(totalKChildren === 1 ? t(L, 'childSingular') : t(L, 'childPlural'))}</span>` : ''}
+          </div>
+        </div>
+      </article>
+    `;
+  };
+
+  const otherMarriageSections = allMarriagesForP1
+    .filter(mid => mid !== m.marriageId)
+    .map(mid => {
+      const om = state.model.marriages[mid];
+      if (!om) return '';
+      const okids = (om.childrenUids || []).map(uid => state.model.individuals[uid]).filter(Boolean);
+      if (!okids.length) return '';
+      const osp = om.partner2Uid ? state.model.individuals[om.partner2Uid] : null;
+      const heading = osp
+        ? `Children with ${osp.name.replace(/\s*\[Beta[^\]]*\]/g, '')} (${okids.length})`
+        : `Other Documented Children (${okids.length})`;
+      return `
+        <h4 class="chapter-title" style="font-size:1.05rem;text-align:center;margin:18px 0 8px;color:#4a2511;">
+          ${escapeHtml(heading)}
+        </h4>
+        <div class="children-stack">
+          ${okids.map(renderChildRow).join('')}
+        </div>
+      `;
+    }).join('');
+
+  const childrenHtml = (kids.length || otherMarriageSections) ? `
+    ${kids.length ? `
+      <h3 class="chapter-title" style="font-size:1.35rem;text-align:center;margin:4px 0 8px;">
+        ${escapeHtml(kids.length === 1 ? t(L, 'theirChild') : t(L, 'theirChildren')(kids.length))}
+      </h3>
+      <div class="children-stack">
+        ${kids.map(renderChildRow).join('')}
+      </div>
+    ` : ''}
+    ${otherMarriageSections}
   ` : `<p class="story-sub" style="text-align:center;margin:16px 0;">${escapeHtml(t(L, 'noChildrenRecorded'))}</p>`;
 
   const chronicleNote = HISTORICAL_NOTES[p1.uid] || (p2 && HISTORICAL_NOTES[p2.uid]) || null;
@@ -800,7 +826,7 @@ function renderBookTabs() {
         <span class="tab-label-mobile">${b.topFlags ? `${escapeHtml(b.topFlags.replace(/\s+/g, ''))} ` : ''}${escapeHtml(td.mobile)}</span>
       </button>
     `;
-  }).join('') + `<a href="${escapeHtml(BASE_PATH)}flowchart/" class="journey-dot" style="background:#92400e;color:#fef3c7;border-color:#d97706;text-decoration:none;"><span class="tab-label-desktop">🌳 Flowchart (All 673)</span><span class="tab-label-mobile">🌳 Flowchart</span></a>`;
+  }).join('') + `<a href="${escapeHtml(BASE_PATH)}flowchart/" class="journey-dot" style="background:#92400e;color:#fef3c7;border-color:#d97706;text-decoration:none;"><span class="tab-label-desktop">🌳 Flowchart (All 679)</span><span class="tab-label-mobile">🌳 Flowchart</span></a>`;
 }
 
 function openBook(bookId, opts = { pushUrl: true }) {
@@ -1358,7 +1384,7 @@ function openAdminModal(mode) {
 
 async function init() {
   const [resp, shajraResp, additions] = await Promise.all([
-    fetch(`${BASE_PATH}storybook-model.json?v=20261215g`),
+    fetch(`${BASE_PATH}storybook-model.json?v=20261215h`),
     fetch(`${BASE_PATH}shajra-preface.json`),
     fetchLiveAdditions().catch(() => ({ spouses: [], children: [], photos: [] }))
   ]);
