@@ -20224,6 +20224,100 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "note": "Other documented sons & daughters of Hazrat Ali (RA) (Umm al-Banin, Khawla bint Jafar, Layla bint Masud, etc.)"
+    },
+    "MAR_BETA_G2_OTHER": {
+      "marriageId": "MAR_BETA_G2_OTHER",
+      "partner1Uid": "G2",
+      "partner2Uid": null,
+      "marriageOrder": 2,
+      "marriageType": "beta_research",
+      "childrenUids": [
+        "G3_ALI_AKBAR",
+        "G3_ALI_ASGHAR",
+        "G3_SAKINA",
+        "G3_FATIMA_SUGHRA",
+        "G3_RUQAYYA",
+        "G3_JAFAR_HUSAYN"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
+      "note": "Other documented children of Imam Hussain (RA) (Ali al-Akbar, Ali al-Asghar, Sakina, etc.)"
+    },
+    "MAR_BETA_G3_OTHER": {
+      "marriageId": "MAR_BETA_G3_OTHER",
+      "partner1Uid": "G3",
+      "partner2Uid": null,
+      "marriageOrder": 2,
+      "marriageType": "beta_research",
+      "childrenUids": [
+        "G4_ZAYD_ALI",
+        "G4_UMAR_ASHRAF",
+        "G4_ABDULLAH_BAHIR",
+        "G4_HUSAYN_ASGHAR",
+        "G4_KHADIJAH_ZAYN"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
+      "note": "Other documented children of Imam Zainul Abidin (RA) (Zayd ibn Ali, Umar al-Ashraf, etc.)"
+    },
+    "MAR_BETA_G4_OTHER": {
+      "marriageId": "MAR_BETA_G4_OTHER",
+      "partner1Uid": "G4",
+      "partner2Uid": null,
+      "marriageOrder": 2,
+      "marriageType": "beta_research",
+      "childrenUids": [
+        "G5_BAQIR_IBRAHIM",
+        "G5_BAQIR_UBAYD",
+        "G5_BAQIR_ABDULLAH",
+        "G5_BAQIR_ALI",
+        "G5_BAQIR_ZAYNAB",
+        "G5_BAQIR_UMM_SALAMA"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
+      "note": "Other documented children of Imam Mohammad Baqir (RA) (Ibrahim, Ubayd Allah, Abdullah, etc.)"
+    },
+    "MAR_BETA_G5_OTHER": {
+      "marriageId": "MAR_BETA_G5_OTHER",
+      "partner1Uid": "G5",
+      "partner2Uid": null,
+      "marriageOrder": 2,
+      "marriageType": "beta_research",
+      "childrenUids": [
+        "G6_URAYDI",
+        "G6_ISMAIL",
+        "G6_ISHAQ",
+        "G6_DIBAJ",
+        "G6_AFTAH",
+        "G6_ABBAS",
+        "G6_CHILLA_RAJAH"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
+      "note": "Other documented children of Imam Jafar Sadiq (RA) (Ismail, Ali al-Uraydi, Ishaq, Dibaj, etc.)"
+    },
+    "MAR_BETA_G6_OTHER": {
+      "marriageId": "MAR_BETA_G6_OTHER",
+      "partner1Uid": "G6",
+      "partner2Uid": null,
+      "marriageOrder": 2,
+      "marriageType": "beta_research",
+      "childrenUids": [
+        "G7_RIDHA",
+        "G7_AWK_COL",
+        "G7_AHMAD_SHAHCHERAGH",
+        "G7_IBRAHIM_KAZIM",
+        "G7_MUHAMMAD_SABZEGHABA",
+        "G7_FATIMA_MASUMA",
+        "G7_HAMZA_KAZIM",
+        "G7_ABBAS_KAZIM",
+        "G7_ISMAIL_KAZIM",
+        "G7_ZAYD_NAR"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
+      "note": "Other documented children of Imam Moosa Kaazim (RA) (Imam Ali al-Ridha, Shah Cheragh, Fatimah al-Masuma, etc.)"
     }
   },
   "verificationRegister": [
