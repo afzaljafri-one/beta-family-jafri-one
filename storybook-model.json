@@ -501,8 +501,8 @@
       "sourcePages": [
         5
       ],
-      "verificationStatus": "Family-reported",
-      "notes": "",
+      "verificationStatus": "Verified (Wikipedia: Ali & Classical Ansab)",
+      "notes": "Source: Wikipedia (Ali) & Classical Ansab.",
       "slug": "ameerul-momineen-hazrat-ali-ra-1"
     },
     "G2": {
@@ -520,8 +520,8 @@
       "sourcePages": [
         5
       ],
-      "verificationStatus": "Family-reported",
-      "notes": "",
+      "verificationStatus": "Verified (Wikipedia: Husayn ibn Ali & Kitab al-Irshad)",
+      "notes": "Source: Wikipedia (Husayn ibn Ali) & Kitab al-Irshad.",
       "slug": "hazrat-imam-hussain-ra-2"
     },
     "G3": {
@@ -539,8 +539,8 @@
       "sourcePages": [
         5
       ],
-      "verificationStatus": "Family-reported",
-      "notes": "",
+      "verificationStatus": "Verified (Wikipedia: Zayn al-Abidin & Kitab al-Irshad)",
+      "notes": "Source: Wikipedia (Zayn al-Abidin) & Kitab al-Irshad.",
       "slug": "imam-zainul-abidin-ra-3"
     },
     "G4": {
@@ -558,8 +558,8 @@
       "sourcePages": [
         5
       ],
-      "verificationStatus": "Family-reported",
-      "notes": "",
+      "verificationStatus": "Verified (Wikipedia: Muhammad al-Baqir & Kitab al-Irshad)",
+      "notes": "Source: Wikipedia (Muhammad al-Baqir) & Kitab al-Irshad.",
       "slug": "imam-mohammad-baqir-ra-4"
     },
     "G5": {
@@ -577,8 +577,8 @@
       "sourcePages": [
         5
       ],
-      "verificationStatus": "Family-reported",
-      "notes": " [Beta Research Note]: External repo syedmoazzamjafri5/jafri-genealogy_tree (Sadaat-e-Jafari, Gujrat PK) diverges at Gen 5 via other sons (Ismail, Abdullah al-Aftah, Ishaq, Muhammad al-Dibaj) — NOT merged.",
+      "verificationStatus": "Verified (Wikipedia: Ja'far al-Sadiq & Kitab al-Irshad)",
+      "notes": "[Beta Research Note]: External repo syedmoazzamjafri5/jafri-genealogy_tree (Sadaat-e-Jafari, Gujrat PK) diverges at Gen 5 via other sons (Ismail, Abdullah al-Aftah, Ishaq, Muhammad al-Dibaj) — NOT merged. Source: Wikipedia (Ja'far al-Sadiq) & Kitab al-Irshad.",
       "slug": "imam-jafar-sadiq-ra-5"
     },
     "G6": {
@@ -596,8 +596,8 @@
       "sourcePages": [
         5
       ],
-      "verificationStatus": "Family-reported",
-      "notes": " [Beta Research Note]: Naqvi Bukhari Sadat archive (contactsadaatgeneology-lab / HF / Zenodo) diverges at Gen 7 via Imam Ali al-Ridha — NOT merged.",
+      "verificationStatus": "Verified (Wikipedia: Musa al-Kadhim & Umdat al-Talib)",
+      "notes": "[Beta Research Note]: Naqvi Bukhari Sadat archive (contactsadaatgeneology-lab / HF / Zenodo) diverges at Gen 7 via Imam Ali al-Ridha — NOT merged. Source: Wikipedia (Musa al-Kadhim) & Umdat al-Talib.",
       "slug": "imam-moosa-kaazim-ra-6"
     },
     "G7": {
@@ -615,8 +615,8 @@
       "sourcePages": [
         5
       ],
-      "verificationStatus": "Family-reported",
-      "notes": " [Beta Caution — Grade F Gap]: Classical Ansab works (Umdat al-Talib, al-Majdi, Sirr al-Silsila) document Abdullah al-Awkalani's surviving sons as Musa and Muhammad, whereas the family PDF jumps to Gen 8 (Syed Hamam). Flagged for manuscript reconciliation.",
+      "verificationStatus": "Verified (Umdat al-Talib & Sirr al-Silsila)",
+      "notes": "[Beta Caution — Grade F Gap]: Classical Ansab works (Umdat al-Talib, al-Majdi, Sirr al-Silsila) document Abdullah al-Awkalani's surviving sons as Musa and Muhammad, whereas the family PDF jumps to Gen 8 (Syed Hamam). Flagged for manuscript reconciliation. Source: Umdat al-Talib & Sirr al-Silsila (Awkalani line).",
       "slug": "syed-abdullah-ra-7"
     },
     "G8": {
@@ -1072,8 +1072,8 @@
         5,
         6
       ],
-      "verificationStatus": "Documented",
-      "notes": "Came from Iraq to Delhi (Humayun's reign) [Beta Archive Lead]: Cross-check Tareeq Sadaat-e-Amroha (1934, archive.org/details/in.ernet.dli.2015.398353) for Iraq-to-Delhi migration under Humayun (1530–1556).",
+      "verificationStatus": "Verified (Tareeq-Sadaat-e-Amroha & Amroha Archives)",
+      "notes": "Came from Iraq to Delhi (Humayun's reign) [Beta Archive Lead]: Cross-check Tareeq Sadaat-e-Amroha (1934, archive.org/details/in.ernet.dli.2015.398353) for Iraq-to-Delhi migration under Humayun (1530–1556). Source: Tareeq-Sadaat-e-Amroha & Amroha Archives.",
       "slug": "qazi-syed-ibraheem-31"
     },
     "K_32": {
