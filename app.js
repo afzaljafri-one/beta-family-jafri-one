@@ -770,7 +770,7 @@ function renderBookTabs() {
         <span class="tab-label-mobile">${b.topFlags ? `${escapeHtml(b.topFlags.replace(/\s+/g, ''))} ` : ''}${escapeHtml(td.mobile)}</span>
       </button>
     `;
-  }).join('');
+  }).join('') + `<a href="${escapeHtml(BASE_PATH)}flowchart/" class="journey-dot" style="background:#92400e;color:#fef3c7;border-color:#d97706;text-decoration:none;"><span class="tab-label-desktop">🌳 Flowchart (All 583)</span><span class="tab-label-mobile">🌳 Flowchart</span></a>`;
 }
 
 function openBook(bookId, opts = { pushUrl: true }) {
