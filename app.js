@@ -705,6 +705,20 @@ function renderFamilyPage() {
     </div>
   ` : '';
 
+  const betaSources = [];
+  if (p1.notes && p1.notes.includes('[Beta')) {
+    betaSources.push(`<strong>${escapeHtml(p1.name)}:</strong> ${p1.verificationStatus ? `<em>${escapeHtml(p1.verificationStatus)}</em> — ` : ''}${escapeHtml(p1.notes)}`);
+  }
+  if (p2 && p2.notes && p2.notes.includes('[Beta')) {
+    betaSources.push(`<strong>${escapeHtml(p2.name)}:</strong> ${p2.verificationStatus ? `<em>${escapeHtml(p2.verificationStatus)}</em> — ` : ''}${escapeHtml(p2.notes)}`);
+  }
+  const betaSourceHtml = betaSources.length ? `
+    <div class="historical-chronicle-box" style="margin-top:12px;border-color:#d97706;background:#fffbeb;">
+      <div class="historical-chronicle-title" style="color:#92400e;">📚 Historical Sources &amp; Research Notes (Beta)</div>
+      <div class="historical-chronicle-body" style="display:grid;gap:6px;">${betaSources.map(s => `<div>${s}</div>`).join('')}</div>
+    </div>
+  ` : '';
+
   const isPkPage = state.pakistanUids.has(p1.uid) || (p2 && state.pakistanUids.has(p2.uid));
   document.getElementById('storybookPage').innerHTML = `
     <div class="illuminated-book-shell ${isPkPage ? 'pakistan-theme' : ''}">
@@ -726,6 +740,7 @@ function renderFamilyPage() {
             ${coupleStageHtml}
             ${renderShareLinkButton(p1)}
             ${chronicleHtml}
+            ${betaSourceHtml}
           </div>
         </section>
 
