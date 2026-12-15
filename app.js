@@ -619,7 +619,7 @@ function renderFamilyPage() {
     storyLead = `${t(L, 'meetPrefix')} ${n1}.`;
   }
 
-  const isOurDirectAfterSadiq = p1.isCanonical && (['G6', 'G7', 'K_31', 'K_32', 'K_38'].includes(p1.uid) || (p1.generation >= 6 && !(p1.notes || '').includes('[Beta Research') && !(p1.notes || '').includes('[Beta Reference')));
+  const isOurDirectAfterSadiq = p1.isCanonical && !['N_361', 'N_360', 'N_359'].includes(p1.uid) && (['G6', 'G7', 'K_31', 'K_32', 'K_38'].includes(p1.uid) || (p1.generation >= 6 && !(p1.notes || '').includes('[Beta Research') && !(p1.notes || '').includes('[Beta Reference')));
   const ourDirectBanner = isOurDirectAfterSadiq && p1.generation <= 38 ? `
     <div style="background:linear-gradient(90deg,#065f46,#047857);color:#fef08a;padding:8px 12px;border-radius:10px;font-size:12.5px;font-weight:800;text-align:center;margin-bottom:12px;border:1.5px solid #c89b3c;box-shadow:0 3px 10px rgba(4,120,87,0.18);">
       ★ ${p1.uid === 'G6' ? 'DIRECT CONNECTION TO OUR JAFRI FAMILY TREE (Via Imam Moosa Kaazim → 466 Members)' : 'OUR DIRECT JAFRI FAMILY LINEAGE (From Imam Jafar Sadiq → Imam Moosa Kaazim)'}
