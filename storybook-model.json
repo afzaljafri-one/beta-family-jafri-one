@@ -20198,6 +20198,32 @@
       "sourcePages": [],
       "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
       "note": "Banu Qatadah Sharifs of Mecca (Wikipedia)"
+    },
+    "MAR_BETA_G1_OTHER": {
+      "marriageId": "MAR_BETA_G1_OTHER",
+      "partner1Uid": "G1",
+      "partner2Uid": null,
+      "marriageOrder": 2,
+      "marriageType": "beta_research",
+      "childrenUids": [
+        "G2_HASAN",
+        "G2_ABBAS",
+        "G2_HANAFIYYAH",
+        "G2_ALI_ABDULLAH",
+        "G2_ALI_JAFAR",
+        "G2_ALI_UTHMAN",
+        "G2_ALI_UBAYD",
+        "G2_ALI_ABUBAKR",
+        "G2_ALI_UMAR",
+        "G2_ALI_YAHYA",
+        "G2_ALI_MUHAMMAD_ASGHAR",
+        "G2_ALI_MUHSIN",
+        "G2_ALI_ZAYNAB",
+        "G2_ALI_KULTHUM"
+      ],
+      "sourcePages": [],
+      "verificationStatus": "Verified (Wikipedia / Classical Ansab)",
+      "note": "Other documented sons & daughters of Hazrat Ali (RA) (Umm al-Banin, Khawla bint Jafar, Layla bint Masud, etc.)"
     }
   },
   "verificationRegister": [
