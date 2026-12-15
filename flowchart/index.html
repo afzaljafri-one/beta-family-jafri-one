@@ -35,6 +35,8 @@
     .fc-card.branch-B { border-left: 5px solid #065f46; }
     .fc-card.branch-C { border-left: 5px solid #9a3412; }
     .fc-card.branch-Sadiq, .fc-card.branch-Ahl { border-left: 5px solid #5b21b6; }
+    .fc-card.our-jafri-line { border: 2.5px solid #047857 !important; border-left: 6px solid #047857 !important; background: linear-gradient(180deg, #ecfdf5 0%, #fef9c3 100%) !important; box-shadow: 0 4px 12px rgba(4,120,87,0.18); }
+    .fc-our-badge { display: block; background: #047857; color: #fef08a; font-size: 10px; font-weight: 800; padding: 3px 7px; border-radius: 6px; margin-bottom: 5px; letter-spacing: 0.03em; text-transform: uppercase; }
 
     .fc-card-top { display: flex; justify-content: space-between; font-size: 10px; font-weight: 700; color: #64748b; text-transform: uppercase; }
     .fc-card-name { font-size: 13px; font-weight: 700; color: #0f2342; margin: 3px 0 2px; line-height: 1.25; }
@@ -146,8 +148,21 @@
       }
     }
 
+    function isOurJafriLine(p) {
+      if (!p || !p.isCanonical) return false;
+      if (['G6', 'G7', 'K_31', 'K_32', 'K_38'].includes(p.uid)) return true;
+      if (p.generation < 6) return false;
+      const n = p.notes || '';
+      if (n.includes('[Beta Research') || n.includes('[Beta Reference')) return false;
+      return true;
+    }
+
     function getKids(uid) {
-      return (childrenMap.get(uid) || []).filter(c => MODEL.individuals[c]?.isCanonical);
+      const list = (childrenMap.get(uid) || []).filter(c => MODEL.individuals[c]?.isCanonical);
+      if (uid === 'G5_HUB' && MODEL.individuals['G6'] && !list.includes('G6')) {
+        return ['G6', ...list];
+      }
+      return list;
     }
 
     function renderColumns() {
@@ -159,9 +174,14 @@
           const kids = getKids(uid);
           const spouses = spousesMap.get(uid) || [];
           const isSel = col.selectedUid === uid;
+          const isOur = isOurJafriLine(p);
+          const ourBadge = uid === 'G6'
+            ? '<span class="fc-our-badge">★ CONNECTS TO OUR JAFRI FAMILY TREE (466 MEMBERS)</span>'
+            : (isOur ? '<span class="fc-our-badge">★ OUR DIRECT JAFRI FAMILY LINE</span>' : '');
           const link = p.slug ? `../p/${encodeURIComponent(p.slug)}/` : '#';
           return `
-            <div class="fc-card ${branchClass(p.originBranch)} ${isSel ? 'selected' : ''}" data-col="${idx}" data-uid="${esc(uid)}">
+            <div class="fc-card ${branchClass(p.originBranch)} ${isOur ? 'our-jafri-line' : ''} ${isSel ? 'selected' : ''}" data-col="${idx}" data-uid="${esc(uid)}">
+              ${ourBadge}
               <div class="fc-card-top"><span>Gen ${esc(p.generation)}</span><span>${esc(p.lineageId || '')}</span></div>
               <div class="fc-card-name">${esc(p.name)}</div>
               ${p.ur ? `<div class="fc-card-ur">${esc(p.ur)}</div>` : ''}
